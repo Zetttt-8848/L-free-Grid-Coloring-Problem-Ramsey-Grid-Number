@@ -1,0 +1,152 @@
+{
+  "status": "FINITE-CHECKED",
+  "scope": "Literal T14 facet geometry, central-floor arithmetic, and three inherited witnesses; no existence or Ramsey theorem",
+  "host": {
+    "cells": 91,
+    "directed_Ls": 364,
+    "facet_L_counts": [
+      286,
+      286,
+      286
+    ],
+    "facet_external_L_counts": [
+      78,
+      78,
+      78
+    ],
+    "host_population_by_facet_multiplicity": {
+      "0": 1,
+      "1": 33,
+      "2": 165,
+      "3": 165
+    },
+    "central_T11": {
+      "embedding": "(X,Y)->(X+2,Y+1)",
+      "cells": 55,
+      "directed_Ls": 165,
+      "equals_triple_facet_L_set": true
+    }
+  },
+  "integer_relaxation": {
+    "scope": "Aggregate count projection with existential labelled facet refinements; not an enumeration of colorings",
+    "accepted_integer_tuples": 76,
+    "accepted_tuples_by_total": {
+      "13": 1,
+      "14": 7,
+      "15": 22,
+      "16": 46
+    },
+    "accepted_tuples_with_individual_facet_refinement": 76,
+    "minimum_c_minus_39_plus_2t": 0,
+    "minimum_refined_central_slack": 0,
+    "minimum_central_count": 7,
+    "central_count_7_equality_types": [
+      [
+        16,
+        0,
+        0,
+        9,
+        7
+      ]
+    ],
+    "floors_for_totals_13_through_16": {
+      "13": 13,
+      "14": 11,
+      "15": 9,
+      "16": 7
+    }
+  },
+  "literal_T13": {
+    "proper": true,
+    "rainbow_count": 11
+  },
+  "literal_T14_witnesses": [
+    {
+      "label": "W0",
+      "word": "0100012012111000121112221212120221000002021112210021022121011210202210210210201201001122001",
+      "proper": true,
+      "rainbow_count": 17,
+      "facet_rainbow_counts": [
+        16,
+        17,
+        16
+      ],
+      "central_T11_rainbow_count": 16,
+      "noncentral_rainbow_count": 1,
+      "outside_facet_incidence": 2,
+      "rainbows_by_facet_multiplicity": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 16
+      },
+      "pairwise_intersection_counts": [
+        16,
+        16,
+        16
+      ],
+      "facet_floor_13_satisfied": true,
+      "exact_central_identity_rhs": 16
+    },
+    {
+      "label": "W1",
+      "word": "0010121100210220202121122000212120200011211111010110001220010022220202002011122201201201220",
+      "proper": true,
+      "rainbow_count": 17,
+      "facet_rainbow_counts": [
+        16,
+        17,
+        16
+      ],
+      "central_T11_rainbow_count": 16,
+      "noncentral_rainbow_count": 1,
+      "outside_facet_incidence": 2,
+      "rainbows_by_facet_multiplicity": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 16
+      },
+      "pairwise_intersection_counts": [
+        16,
+        16,
+        16
+      ],
+      "facet_floor_13_satisfied": true,
+      "exact_central_identity_rhs": 16
+    },
+    {
+      "label": "W2",
+      "word": "0012000011111002220221000111210101020210112211020221210002012012110202012120212001201120112",
+      "proper": true,
+      "rainbow_count": 17,
+      "facet_rainbow_counts": [
+        13,
+        15,
+        13
+      ],
+      "central_T11_rainbow_count": 9,
+      "noncentral_rainbow_count": 8,
+      "outside_facet_incidence": 10,
+      "rainbows_by_facet_multiplicity": {
+        "0": 0,
+        "1": 2,
+        "2": 6,
+        "3": 9
+      },
+      "pairwise_intersection_counts": [
+        11,
+        10,
+        12
+      ],
+      "facet_floor_13_satisfied": true,
+      "exact_central_identity_rhs": 9
+    }
+  ],
+  "negative_control": "All-zero T4 coloring contains a monochromatic L and is rejected",
+  "source_sha256": {
+    "triangle_literal_examples.json": "ab8f711d5d3f41ea6cfa45bbf06cd0d8b234a760c0ac209e2ca8f3dff9db0d71",
+    "order14_extension_minima.json": "c80d36a4f4de445074d4f352cdfa59c7c7759c6e95c6ea78cec22d7c52098496"
+  },
+  "script_sha256": "8da69c1c0466673095c37f49c78243376b3f0786e5c116032a8e2d5afe3d37d2"
+}

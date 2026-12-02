@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "normal_result_sha256": "ee2475f5f10a4ab5dc9b8ee237336222e81ff6758a1bb000b3c6ea49736b11e9",
+  "optimized_result_sha256": "ee2475f5f10a4ab5dc9b8ee237336222e81ff6758a1bb000b3c6ea49736b11e9",
+  "normal_and_optimized_result_byte_identical": true,
+  "optimized_stdout_json_equal": true,
+  "scope": "Determinism check for the independent verifier; no additional mathematical evidence"
+}

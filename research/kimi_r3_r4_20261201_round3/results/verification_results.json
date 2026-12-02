@@ -1,0 +1,142 @@
+{
+  "status": "PASS",
+  "scope": "Independent coordinate reconstruction and complete recomputation of three radius-two neighborhoods; no global nonexistence or full-square claim",
+  "central_T11_identity_checked": true,
+  "integer_relaxation_checked": {
+    "scope": "Aggregate count projection with existential labelled facet refinements; not an enumeration of colorings",
+    "accepted_integer_tuples": 76,
+    "accepted_tuples_by_total": {
+      "13": 1,
+      "14": 7,
+      "15": 22,
+      "16": 46
+    },
+    "accepted_tuples_with_individual_facet_refinement": 76,
+    "minimum_c_minus_39_plus_2t": 0,
+    "minimum_refined_central_slack": 0,
+    "minimum_central_count": 7,
+    "central_count_7_equality_types": [
+      [
+        16,
+        0,
+        0,
+        9,
+        7
+      ]
+    ],
+    "floors_for_totals_13_through_16": {
+      "13": 13,
+      "14": 11,
+      "15": 9,
+      "16": 7
+    }
+  },
+  "source_literals": {
+    "W0": {
+      "word": "0100012012111000121112221212120221000002021112210021022121011210202210210210201201001122001",
+      "rainbow_count": 17,
+      "facet_rainbow_counts": [
+        16,
+        17,
+        16
+      ],
+      "central_T11_rainbow_count": 16,
+      "rainbows_by_facet_multiplicity": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 16
+      },
+      "pairwise_intersection_counts": [
+        16,
+        16,
+        16
+      ]
+    },
+    "W1": {
+      "word": "0010121100210220202121122000212120200011211111010110001220010022220202002011122201201201220",
+      "rainbow_count": 17,
+      "facet_rainbow_counts": [
+        16,
+        17,
+        16
+      ],
+      "central_T11_rainbow_count": 16,
+      "rainbows_by_facet_multiplicity": {
+        "0": 0,
+        "1": 1,
+        "2": 0,
+        "3": 16
+      },
+      "pairwise_intersection_counts": [
+        16,
+        16,
+        16
+      ]
+    },
+    "W2": {
+      "word": "0012000011111002220221000111210101020210112211020221210002012012110202012120212001201120112",
+      "rainbow_count": 17,
+      "facet_rainbow_counts": [
+        13,
+        15,
+        13
+      ],
+      "central_T11_rainbow_count": 9,
+      "rainbows_by_facet_multiplicity": {
+        "0": 0,
+        "1": 2,
+        "2": 6,
+        "3": 9
+      },
+      "pairwise_intersection_counts": [
+        11,
+        10,
+        12
+      ]
+    }
+  },
+  "repair_recomputation": {
+    "checked_evaluations": 49689,
+    "proper_evaluations": 738,
+    "minimum_rainbow_count": 17,
+    "parent_candidate_occurrences_at_most_16": 0,
+    "unique_parent_candidates_at_most_16": 0,
+    "per_source": [
+      {
+        "source_witness": "W0",
+        "checked_evaluations": 16563,
+        "proper_evaluations": 233,
+        "minimum_rainbow_count": 17,
+        "parent_candidate_occurrences_at_most_16": 0
+      },
+      {
+        "source_witness": "W1",
+        "checked_evaluations": 16563,
+        "proper_evaluations": 215,
+        "minimum_rainbow_count": 17,
+        "parent_candidate_occurrences_at_most_16": 0
+      },
+      {
+        "source_witness": "W2",
+        "checked_evaluations": 16563,
+        "proper_evaluations": 290,
+        "minimum_rainbow_count": 17,
+        "parent_candidate_occurrences_at_most_16": 0
+      }
+    ]
+  },
+  "unrestricted_parent_status": "UNDECIDED",
+  "theorem_claim": "A checked parent would improve only the local T14 upper endpoint; no T15 or full-square consequence is automatic. Failed local repairs leave the unrestricted parent proposition undecided.",
+  "negative_control": "All-zero T4 coloring contains a monochromatic L and is rejected",
+  "input_sha256": {
+    "triangle_literal_examples.json": "ab8f711d5d3f41ea6cfa45bbf06cd0d8b234a760c0ac209e2ca8f3dff9db0d71",
+    "order14_extension_minima.json": "c80d36a4f4de445074d4f352cdfa59c7c7759c6e95c6ea78cec22d7c52098496",
+    "intersection_census": "de029c714ce5e9420060313e6039f25a7c5c16221bd9b0a424cc5150c2dcf518",
+    "repair_results": "e94410a97f2fc8e132885f5ebe7b68fc4fcca906d3c6bea0e4697ba4987b639e",
+    "radius2_parent_witness": null,
+    "intersection_census_script": "8da69c1c0466673095c37f49c78243376b3f0786e5c116032a8e2d5afe3d37d2",
+    "repair_radius2_script": "6b06bb57bbe173037acb62a748e1929253cb49fdca0c51a1f70bc7eac535dcbe",
+    "verifier": "ee2db0cfc8e992dba93394cfb83424def7ab596f3ed6ea4b7690c109085ffb5c"
+  }
+}
