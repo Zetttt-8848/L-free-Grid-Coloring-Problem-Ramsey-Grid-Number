@@ -4,7 +4,7 @@
   "not_checked": "Minimum-span refutations, exact e_k, exact C(n), and full-square Ramsey bounds",
   "input": "research/binary_source_spans_20261126/witnesses_k2_k16.json",
   "input_sha256": "03e229624c8919ec046769cc14ec4d575de25967c480d3e79776d44efb3069ea",
-  "self_test": "A synthetic monochromatic L was detected",
+  "self_test": "A synthetic monochromatic L and an invalid record were rejected",
   "witnesses_checked": 15,
   "source_cells_checked": 680,
   "L_triples_checked": 1257,
