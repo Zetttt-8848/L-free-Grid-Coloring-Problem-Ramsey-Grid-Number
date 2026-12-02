@@ -1,0 +1,25 @@
+[
+ {
+  "status": "EXHAUSTED",
+  "grid": null,
+  "calls": 9481,
+  "radius": 5
+ },
+ {
+  "status": "EXHAUSTED",
+  "grid": null,
+  "calls": 43225,
+  "radius": 6
+ },
+ {
+  "status": "EXHAUSTED",
+  "grid": null,
+  "calls": 188832,
+  "radius": 7
+ },
+ {
+  "status": "CUTOFF",
+  "calls": 500001,
+  "radius": 8
+ }
+]

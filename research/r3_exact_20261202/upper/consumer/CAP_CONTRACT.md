@@ -1,0 +1,5 @@
+# Follow-up decision and budget: host-triangle budgets
+
+The transfer keeps upper-cap multipliers optimized for the larger square. As the upper rule on each embedded triangle holds for *every* proper coloring of S137, any reassignment of nonnegative integer multipliers (and new translated triangles fitting the host) is sound. Measure the unconditional drop in the computed ceiling before spending SAT effort on a new local floor. This experiment adjusts prices on fixed small families and makes no optimality claim about the full relaxation.
+
+One process, 900 MiB, 180 seconds per refinement pass, 12 sweeps maximum. Reuse the pre-cap integer physical loads from the transfer; determine the minimum for each visited single-coordinate step using the discrete convex objective. Initial test must reproduce the uncapped residual/top-budget form of the inherited bound exactly. Include literal independent resummation after final pricing. Continue with residual line equality constraints on the improved prices if the gap persists. Record remaining gap versus hypothetical direct local input and highest loads. No change to lower weights, no floating-point result used as evidence.

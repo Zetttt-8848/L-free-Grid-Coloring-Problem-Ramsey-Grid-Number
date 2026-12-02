@@ -1,0 +1,78 @@
+{
+  "radius_two": [
+    {
+      "no_three_star": false,
+      "T10_floors": false,
+      "count": 77600
+    },
+    {
+      "no_three_star": false,
+      "T10_floors": true,
+      "count": 248388
+    },
+    {
+      "no_three_star": true,
+      "T10_floors": false,
+      "count": 6246
+    },
+    {
+      "no_three_star": true,
+      "T10_floors": true,
+      "count": 22374
+    }
+  ],
+  "radius_two_first_survivor": [
+    23,
+    34,
+    272,
+    276,
+    280,
+    284,
+    288,
+    292,
+    301,
+    324,
+    327,
+    330,
+    350,
+    360,
+    361,
+    362
+  ],
+  "samples_with_replacement": 100000,
+  "sample_results": [
+    {
+      "no_three_star": false,
+      "T10_floors": true,
+      "count": 570
+    },
+    {
+      "no_three_star": true,
+      "T10_floors": false,
+      "count": 3
+    },
+    {
+      "no_three_star": true,
+      "T10_floors": true,
+      "count": 13685
+    }
+  ],
+  "sample_first_survivor": [
+    12,
+    58,
+    84,
+    90,
+    101,
+    132,
+    193,
+    207,
+    210,
+    219,
+    227,
+    239,
+    244,
+    306,
+    332,
+    347
+  ]
+}

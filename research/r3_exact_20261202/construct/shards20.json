@@ -1,0 +1,51 @@
+{
+ "seed_sha256": "4bfc729a4d2a06a601a2b3f0f8b17153a4564f821219eab2b49aec7d99462557",
+ "radius": 20,
+ "root": [
+  [
+   14,
+   6
+  ],
+  [
+   17,
+   6
+  ],
+  [
+   17,
+   9
+  ]
+ ],
+ "results": {
+  "0": {
+   "status": "EXHAUSTED",
+   "nodes": 7159,
+   "node_cap": 8000000
+  },
+  "1": {
+   "status": "EXHAUSTED",
+   "nodes": 17035,
+   "node_cap": 8000000
+  },
+  "2": {
+   "status": "EXHAUSTED",
+   "nodes": 22657,
+   "node_cap": 8000000
+  },
+  "3": {
+   "status": "EXHAUSTED",
+   "nodes": 8425,
+   "node_cap": 8000000
+  },
+  "4": {
+   "status": "EXHAUSTED",
+   "nodes": 10737,
+   "node_cap": 8000000
+  },
+  "5": {
+   "status": "EXHAUSTED",
+   "nodes": 8787,
+   "node_cap": 8000000
+  }
+ },
+ "closed": true
+}

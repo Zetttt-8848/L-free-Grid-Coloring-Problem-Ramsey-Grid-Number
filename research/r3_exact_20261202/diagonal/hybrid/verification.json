@@ -1,0 +1,14 @@
+{
+  "k": 9,
+  "core_input_uncompressed_sha256": "b0584cddcb15a70c72ec2d8bdb53a34c2954a2e817d8f7fc525fb45d18211dbb",
+  "core_count": 601,
+  "eligible": 610,
+  "mask_search_nodes": 8332,
+  "replayed_unsat": 610,
+  "sat_full": 0,
+  "undecided": 0,
+  "untested": 0,
+  "replay_nodes": 6520,
+  "all_k_masks_excluded": true,
+  "physical_instance_sha256": "2e921f81abe1068bdb2d6f0e90aff4bd6367db7111a4d2e9326031dbf364c1d4"
+}

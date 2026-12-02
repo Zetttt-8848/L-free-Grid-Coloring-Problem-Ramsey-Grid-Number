@@ -1,0 +1,26 @@
+[
+ {
+  "status": "EXHAUSTED",
+  "grid": null,
+  "calls": 7,
+  "radius": 1
+ },
+ {
+  "status": "EXHAUSTED",
+  "grid": null,
+  "calls": 61,
+  "radius": 2
+ },
+ {
+  "status": "EXHAUSTED",
+  "grid": null,
+  "calls": 373,
+  "radius": 3
+ },
+ {
+  "status": "EXHAUSTED",
+  "grid": null,
+  "calls": 1961,
+  "radius": 4
+ }
+]

@@ -1,0 +1,67 @@
+{
+ "seed_sha256": "4bfc729a4d2a06a601a2b3f0f8b17153a4564f821219eab2b49aec7d99462557",
+ "brute_force_controls": 15,
+ "initial_defect": [
+  [
+   [
+    14,
+    6
+   ],
+   [
+    17,
+    6
+   ],
+   [
+    17,
+    9
+   ]
+  ]
+ ],
+ "levels": [
+  {
+   "radius": 13,
+   "nodes": 22207,
+   "status": "EXHAUSTED"
+  },
+  {
+   "radius": 14,
+   "nodes": 41441,
+   "status": "EXHAUSTED"
+  },
+  {
+   "radius": 15,
+   "nodes": 78675,
+   "status": "EXHAUSTED"
+  },
+  {
+   "radius": 16,
+   "nodes": 147937,
+   "status": "EXHAUSTED"
+  },
+  {
+   "radius": 17,
+   "nodes": 279869,
+   "status": "EXHAUSTED"
+  },
+  {
+   "radius": 18,
+   "nodes": 535017,
+   "status": "EXHAUSTED"
+  },
+  {
+   "radius": 19,
+   "nodes": 1038095,
+   "status": "EXHAUSTED"
+  },
+  {
+   "radius": 20,
+   "nodes": 2046975,
+   "status": "EXHAUSTED"
+  },
+  {
+   "radius": 21,
+   "nodes": 4000001,
+   "status": "CUTOFF"
+  }
+ ]
+}

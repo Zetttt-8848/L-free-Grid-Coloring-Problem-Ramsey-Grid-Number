@@ -1,0 +1,52 @@
+{
+  "host_Ls": 2870,
+  "defects": [
+    [
+      [
+        14,
+        6
+      ],
+      [
+        17,
+        6
+      ],
+      [
+        17,
+        9
+      ]
+    ]
+  ],
+  "forced_graph_edges": 739,
+  "four_cliques": 16,
+  "status": "PASS",
+  "seed_sha256": "4bfc729a4d2a06a601a2b3f0f8b17153a4564f821219eab2b49aec7d99462557",
+  "certificate_sha256": "b0584cddcb15a70c72ec2d8bdb53a34c2954a2e817d8f7fc525fb45d18211dbb",
+  "cores": 601,
+  "closed_budgets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "covering_nodes": 5088,
+  "transversal_search_nodes": 3980,
+  "split_diagonals_lower_bound": 9,
+  "one_transversal_at_lower_bound": [
+    8,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    6
+  ],
+  "next_transversal_search_nodes": 12,
+  "numerical_R3_change": false
+}

@@ -1,0 +1,26 @@
+[
+ {
+  "start": "translate-x",
+  "input_sha256": "40868b0316a4904aae28918e669a15f1632def29b8df40d699e41811d7d38489",
+  "radius": 16,
+  "status": "EXHAUSTED",
+  "nodes": 188103,
+  "cap": 500000
+ },
+ {
+  "start": "translate-y",
+  "input_sha256": "1a43a16b4e901672434a02e9d8d6cdf90d3fddcb4d7c422a25eb1ab2b881b8e9",
+  "radius": 16,
+  "status": "EXHAUSTED",
+  "nodes": 49151,
+  "cap": 500000
+ },
+ {
+  "start": "rectangle-new-row",
+  "input_sha256": "9f2d8aafb1a5fca466bfb1a89d5e374659a0a1b7e402abc3bafb924ef1539d0c",
+  "radius": 16,
+  "status": "EXHAUSTED",
+  "nodes": 51851,
+  "cap": 500000
+ }
+]

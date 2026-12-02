@@ -1,0 +1,13 @@
+{
+  "weighted_cliques": 8099,
+  "savings_horizontal_vertical_diagonal": [
+    92830591851,
+    92826777583,
+    95518806407
+  ],
+  "total_saving": 281176175841,
+  "ceiling_before": 1566139827268,
+  "ceiling_after": 1284963651427,
+  "margin": -305428476773,
+  "status": "FINITE-CHECKED after check_lines.py"
+}

@@ -1,0 +1,52 @@
+{
+ "seed_sha256": "4bfc729a4d2a06a601a2b3f0f8b17153a4564f821219eab2b49aec7d99462557",
+ "brute_force_controls": 15,
+ "initial_defect": [
+  [
+   [
+    14,
+    6
+   ],
+   [
+    17,
+    6
+   ],
+   [
+    17,
+    9
+   ]
+  ]
+ ],
+ "levels": [
+  {
+   "radius": 7,
+   "nodes": 543,
+   "status": "EXHAUSTED"
+  },
+  {
+   "radius": 8,
+   "nodes": 997,
+   "status": "EXHAUSTED"
+  },
+  {
+   "radius": 9,
+   "nodes": 1881,
+   "status": "EXHAUSTED"
+  },
+  {
+   "radius": 10,
+   "nodes": 3515,
+   "status": "EXHAUSTED"
+  },
+  {
+   "radius": 11,
+   "nodes": 6389,
+   "status": "EXHAUSTED"
+  },
+  {
+   "radius": 12,
+   "nodes": 11901,
+   "status": "EXHAUSTED"
+  }
+ ]
+}

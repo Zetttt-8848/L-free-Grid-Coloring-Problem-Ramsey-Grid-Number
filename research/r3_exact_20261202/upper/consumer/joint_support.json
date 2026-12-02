@@ -1,0 +1,12 @@
+{
+  "T14_rules": 480,
+  "distinct_images": 6,
+  "histogram_of_minimum_off_support_among_six": {
+    "13": 269,
+    "15": 207,
+    "14": 4
+  },
+  "min_off_support_among_all_rules_and_images": 13,
+  "joint_direct_gain_for_rhs_4": 0,
+  "scope": "Cardinality floor 15 intersected with all six off-support inequalities only; cheapest subset supplied by stable index tie-breaking."
+}

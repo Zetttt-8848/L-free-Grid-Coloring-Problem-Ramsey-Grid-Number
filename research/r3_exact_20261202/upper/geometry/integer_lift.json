@@ -1,0 +1,1436 @@
+{
+  "old": 242350277258,
+  "increment": 34168,
+  "improved_rules": [
+    {
+      "index": 2617,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        0
+      ],
+      "old": 157604,
+      "new": 157615,
+      "multiplicity": 162,
+      "gain": 1782
+    },
+    {
+      "index": 2619,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        1
+      ],
+      "old": 1360298,
+      "new": 1360309,
+      "multiplicity": 90,
+      "gain": 990
+    },
+    {
+      "index": 2620,
+      "order": 14,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 4740133,
+      "new": 4740144,
+      "multiplicity": 12,
+      "gain": 132
+    },
+    {
+      "index": 2624,
+      "order": 14,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 504751,
+      "new": 504762,
+      "multiplicity": 66,
+      "gain": 726
+    },
+    {
+      "index": 2630,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        1
+      ],
+      "old": 611679,
+      "new": 611690,
+      "multiplicity": 90,
+      "gain": 990
+    },
+    {
+      "index": 2631,
+      "order": 14,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 2155780,
+      "new": 2155791,
+      "multiplicity": 20,
+      "gain": 220
+    },
+    {
+      "index": 2633,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        1
+      ],
+      "old": 765798,
+      "new": 765809,
+      "multiplicity": 6,
+      "gain": 66
+    },
+    {
+      "index": 2641,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        0
+      ],
+      "old": 3961051,
+      "new": 3961062,
+      "multiplicity": 120,
+      "gain": 1320
+    },
+    {
+      "index": 2642,
+      "order": 14,
+      "subtriangle": [
+        11,
+        3,
+        0
+      ],
+      "old": 10836243,
+      "new": 10836247,
+      "multiplicity": 6,
+      "gain": 24
+    },
+    {
+      "index": 2644,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        0
+      ],
+      "old": 1119218,
+      "new": 1119229,
+      "multiplicity": 90,
+      "gain": 990
+    },
+    {
+      "index": 2645,
+      "order": 14,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 2802965,
+      "new": 2802976,
+      "multiplicity": 162,
+      "gain": 1782
+    },
+    {
+      "index": 2648,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        1
+      ],
+      "old": 760181,
+      "new": 760192,
+      "multiplicity": 162,
+      "gain": 1782
+    },
+    {
+      "index": 2652,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        0
+      ],
+      "old": 1047058,
+      "new": 1047069,
+      "multiplicity": 90,
+      "gain": 990
+    },
+    {
+      "index": 2654,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        1
+      ],
+      "old": 139933,
+      "new": 139944,
+      "multiplicity": 8,
+      "gain": 88
+    },
+    {
+      "index": 2664,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        0
+      ],
+      "old": 7366921,
+      "new": 7366932,
+      "multiplicity": 72,
+      "gain": 792
+    },
+    {
+      "index": 2665,
+      "order": 14,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 4621561,
+      "new": 4621572,
+      "multiplicity": 162,
+      "gain": 1782
+    },
+    {
+      "index": 2668,
+      "order": 14,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 307336,
+      "new": 307347,
+      "multiplicity": 162,
+      "gain": 1782
+    },
+    {
+      "index": 2693,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        1
+      ],
+      "old": 1969681,
+      "new": 1969692,
+      "multiplicity": 162,
+      "gain": 1782
+    },
+    {
+      "index": 2698,
+      "order": 14,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 614262,
+      "new": 614273,
+      "multiplicity": 72,
+      "gain": 792
+    },
+    {
+      "index": 2701,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        1
+      ],
+      "old": 518650,
+      "new": 518661,
+      "multiplicity": 72,
+      "gain": 792
+    },
+    {
+      "index": 2702,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        1
+      ],
+      "old": 2808336,
+      "new": 2808347,
+      "multiplicity": 72,
+      "gain": 792
+    },
+    {
+      "index": 2713,
+      "order": 14,
+      "subtriangle": [
+        11,
+        3,
+        0
+      ],
+      "old": 24661373,
+      "new": 24661377,
+      "multiplicity": 72,
+      "gain": 288
+    },
+    {
+      "index": 2714,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        0
+      ],
+      "old": 18146518,
+      "new": 18146529,
+      "multiplicity": 72,
+      "gain": 792
+    },
+    {
+      "index": 2716,
+      "order": 14,
+      "subtriangle": [
+        11,
+        3,
+        0
+      ],
+      "old": 5135225,
+      "new": 5135226,
+      "multiplicity": 30,
+      "gain": 30
+    },
+    {
+      "index": 2717,
+      "order": 14,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 36507794,
+      "new": 36507805,
+      "multiplicity": 42,
+      "gain": 462
+    },
+    {
+      "index": 2721,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        1
+      ],
+      "old": 6473900,
+      "new": 6473911,
+      "multiplicity": 72,
+      "gain": 792
+    },
+    {
+      "index": 2765,
+      "order": 14,
+      "subtriangle": [
+        11,
+        1,
+        0
+      ],
+      "old": 15060861,
+      "new": 15060865,
+      "multiplicity": 30,
+      "gain": 120
+    },
+    {
+      "index": 2766,
+      "order": 14,
+      "subtriangle": [
+        12,
+        2,
+        0
+      ],
+      "old": 8545875,
+      "new": 8545881,
+      "multiplicity": 72,
+      "gain": 432
+    },
+    {
+      "index": 2769,
+      "order": 14,
+      "subtriangle": [
+        11,
+        0,
+        0
+      ],
+      "old": 14763430,
+      "new": 14763435,
+      "multiplicity": 72,
+      "gain": 360
+    },
+    {
+      "index": 2774,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        0
+      ],
+      "old": 15493039,
+      "new": 15493050,
+      "multiplicity": 72,
+      "gain": 792
+    },
+    {
+      "index": 2776,
+      "order": 14,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 5107083,
+      "new": 5107094,
+      "multiplicity": 30,
+      "gain": 330
+    },
+    {
+      "index": 2782,
+      "order": 14,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 795359,
+      "new": 795370,
+      "multiplicity": 72,
+      "gain": 792
+    },
+    {
+      "index": 2806,
+      "order": 14,
+      "subtriangle": [
+        11,
+        0,
+        0
+      ],
+      "old": 5484963,
+      "new": 5484967,
+      "multiplicity": 72,
+      "gain": 288
+    },
+    {
+      "index": 2807,
+      "order": 14,
+      "subtriangle": [
+        12,
+        0,
+        0
+      ],
+      "old": 11733000,
+      "new": 11733006,
+      "multiplicity": 30,
+      "gain": 180
+    },
+    {
+      "index": 2811,
+      "order": 14,
+      "subtriangle": [
+        11,
+        0,
+        0
+      ],
+      "old": 1621917,
+      "new": 1621921,
+      "multiplicity": 72,
+      "gain": 288
+    },
+    {
+      "index": 2813,
+      "order": 14,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 33457271,
+      "new": 33457282,
+      "multiplicity": 72,
+      "gain": 792
+    },
+    {
+      "index": 2814,
+      "order": 14,
+      "subtriangle": [
+        11,
+        0,
+        0
+      ],
+      "old": 25698497,
+      "new": 25698501,
+      "multiplicity": 42,
+      "gain": 168
+    },
+    {
+      "index": 2820,
+      "order": 14,
+      "subtriangle": [
+        12,
+        0,
+        0
+      ],
+      "old": 13720963,
+      "new": 13720965,
+      "multiplicity": 72,
+      "gain": 144
+    },
+    {
+      "index": 2821,
+      "order": 14,
+      "subtriangle": [
+        11,
+        3,
+        0
+      ],
+      "old": 4217081,
+      "new": 4217085,
+      "multiplicity": 30,
+      "gain": 120
+    },
+    {
+      "index": 2824,
+      "order": 14,
+      "subtriangle": [
+        11,
+        3,
+        0
+      ],
+      "old": 4213770,
+      "new": 4213775,
+      "multiplicity": 72,
+      "gain": 360
+    },
+    {
+      "index": 2828,
+      "order": 14,
+      "subtriangle": [
+        11,
+        0,
+        0
+      ],
+      "old": 1968582,
+      "new": 1968587,
+      "multiplicity": 30,
+      "gain": 150
+    },
+    {
+      "index": 2829,
+      "order": 14,
+      "subtriangle": [
+        12,
+        0,
+        0
+      ],
+      "old": 5309400,
+      "new": 5309406,
+      "multiplicity": 42,
+      "gain": 252
+    },
+    {
+      "index": 2893,
+      "order": 14,
+      "subtriangle": [
+        12,
+        0,
+        0
+      ],
+      "old": 58884663,
+      "new": 58884665,
+      "multiplicity": 18,
+      "gain": 36
+    },
+    {
+      "index": 2894,
+      "order": 14,
+      "subtriangle": [
+        12,
+        2,
+        0
+      ],
+      "old": 1986638,
+      "new": 1986640,
+      "multiplicity": 8,
+      "gain": 16
+    },
+    {
+      "index": 2895,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        0
+      ],
+      "old": 148179863,
+      "new": 148179874,
+      "multiplicity": 18,
+      "gain": 198
+    },
+    {
+      "index": 2898,
+      "order": 14,
+      "subtriangle": [
+        12,
+        0,
+        0
+      ],
+      "old": 109183525,
+      "new": 109183531,
+      "multiplicity": 12,
+      "gain": 72
+    },
+    {
+      "index": 2900,
+      "order": 14,
+      "subtriangle": [
+        11,
+        0,
+        0
+      ],
+      "old": 30621789,
+      "new": 30621793,
+      "multiplicity": 18,
+      "gain": 72
+    },
+    {
+      "index": 2901,
+      "order": 14,
+      "subtriangle": [
+        12,
+        0,
+        0
+      ],
+      "old": 38998075,
+      "new": 38998081,
+      "multiplicity": 18,
+      "gain": 108
+    },
+    {
+      "index": 2902,
+      "order": 14,
+      "subtriangle": [
+        11,
+        3,
+        0
+      ],
+      "old": 27997123,
+      "new": 27997127,
+      "multiplicity": 18,
+      "gain": 72
+    },
+    {
+      "index": 2904,
+      "order": 14,
+      "subtriangle": [
+        11,
+        3,
+        0
+      ],
+      "old": 2221072,
+      "new": 2221075,
+      "multiplicity": 8,
+      "gain": 24
+    },
+    {
+      "index": 2906,
+      "order": 14,
+      "subtriangle": [
+        12,
+        0,
+        0
+      ],
+      "old": 801463,
+      "new": 801465,
+      "multiplicity": 18,
+      "gain": 36
+    },
+    {
+      "index": 2908,
+      "order": 14,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 161236108,
+      "new": 161236119,
+      "multiplicity": 18,
+      "gain": 198
+    },
+    {
+      "index": 2909,
+      "order": 14,
+      "subtriangle": [
+        12,
+        2,
+        0
+      ],
+      "old": 83647763,
+      "new": 83647765,
+      "multiplicity": 18,
+      "gain": 36
+    },
+    {
+      "index": 2910,
+      "order": 14,
+      "subtriangle": [
+        11,
+        3,
+        0
+      ],
+      "old": 42937554,
+      "new": 42937559,
+      "multiplicity": 18,
+      "gain": 90
+    },
+    {
+      "index": 2914,
+      "order": 14,
+      "subtriangle": [
+        12,
+        0,
+        0
+      ],
+      "old": 68738863,
+      "new": 68738865,
+      "multiplicity": 18,
+      "gain": 36
+    },
+    {
+      "index": 2915,
+      "order": 14,
+      "subtriangle": [
+        12,
+        0,
+        0
+      ],
+      "old": 96420588,
+      "new": 96420590,
+      "multiplicity": 12,
+      "gain": 24
+    },
+    {
+      "index": 2919,
+      "order": 14,
+      "subtriangle": [
+        11,
+        0,
+        0
+      ],
+      "old": 7879575,
+      "new": 7879579,
+      "multiplicity": 12,
+      "gain": 48
+    },
+    {
+      "index": 2920,
+      "order": 14,
+      "subtriangle": [
+        12,
+        0,
+        0
+      ],
+      "old": 25421238,
+      "new": 25421240,
+      "multiplicity": 18,
+      "gain": 36
+    },
+    {
+      "index": 2922,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        0
+      ],
+      "old": 24830953,
+      "new": 24830964,
+      "multiplicity": 6,
+      "gain": 66
+    },
+    {
+      "index": 2925,
+      "order": 14,
+      "subtriangle": [
+        12,
+        0,
+        0
+      ],
+      "old": 101403325,
+      "new": 101403331,
+      "multiplicity": 18,
+      "gain": 108
+    },
+    {
+      "index": 2926,
+      "order": 14,
+      "subtriangle": [
+        11,
+        1,
+        0
+      ],
+      "old": 31395819,
+      "new": 31395822,
+      "multiplicity": 6,
+      "gain": 18
+    },
+    {
+      "index": 2927,
+      "order": 14,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 17571985,
+      "new": 17571996,
+      "multiplicity": 18,
+      "gain": 198
+    },
+    {
+      "index": 2934,
+      "order": 14,
+      "subtriangle": [
+        11,
+        1,
+        0
+      ],
+      "old": 25475786,
+      "new": 25475789,
+      "multiplicity": 6,
+      "gain": 18
+    },
+    {
+      "index": 2936,
+      "order": 14,
+      "subtriangle": [
+        11,
+        1,
+        0
+      ],
+      "old": 25005852,
+      "new": 25005853,
+      "multiplicity": 6,
+      "gain": 6
+    },
+    {
+      "index": 2938,
+      "order": 14,
+      "subtriangle": [
+        12,
+        2,
+        0
+      ],
+      "old": 35488200,
+      "new": 35488206,
+      "multiplicity": 18,
+      "gain": 108
+    },
+    {
+      "index": 2942,
+      "order": 14,
+      "subtriangle": [
+        11,
+        3,
+        0
+      ],
+      "old": 21056871,
+      "new": 21056875,
+      "multiplicity": 18,
+      "gain": 72
+    },
+    {
+      "index": 2952,
+      "order": 14,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 87955906,
+      "new": 87955917,
+      "multiplicity": 12,
+      "gain": 132
+    },
+    {
+      "index": 2957,
+      "order": 14,
+      "subtriangle": [
+        12,
+        1,
+        0
+      ],
+      "old": 102487938,
+      "new": 102487940,
+      "multiplicity": 6,
+      "gain": 12
+    },
+    {
+      "index": 2959,
+      "order": 14,
+      "subtriangle": [
+        12,
+        0,
+        0
+      ],
+      "old": 82270025,
+      "new": 82270031,
+      "multiplicity": 18,
+      "gain": 108
+    },
+    {
+      "index": 2963,
+      "order": 14,
+      "subtriangle": [
+        12,
+        1,
+        0
+      ],
+      "old": 98357188,
+      "new": 98357190,
+      "multiplicity": 6,
+      "gain": 12
+    },
+    {
+      "index": 2968,
+      "order": 14,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 23145115,
+      "new": 23145126,
+      "multiplicity": 18,
+      "gain": 198
+    },
+    {
+      "index": 2971,
+      "order": 14,
+      "subtriangle": [
+        11,
+        0,
+        0
+      ],
+      "old": 30463246,
+      "new": 30463251,
+      "multiplicity": 18,
+      "gain": 90
+    },
+    {
+      "index": 2973,
+      "order": 14,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 37404874,
+      "new": 37404885,
+      "multiplicity": 12,
+      "gain": 132
+    },
+    {
+      "index": 2975,
+      "order": 14,
+      "subtriangle": [
+        12,
+        0,
+        0
+      ],
+      "old": 31527363,
+      "new": 31527365,
+      "multiplicity": 6,
+      "gain": 12
+    },
+    {
+      "index": 2977,
+      "order": 14,
+      "subtriangle": [
+        11,
+        0,
+        0
+      ],
+      "old": 6995274,
+      "new": 6995279,
+      "multiplicity": 12,
+      "gain": 60
+    },
+    {
+      "index": 2978,
+      "order": 14,
+      "subtriangle": [
+        11,
+        0,
+        0
+      ],
+      "old": 26862847,
+      "new": 26862851,
+      "multiplicity": 12,
+      "gain": 48
+    },
+    {
+      "index": 2979,
+      "order": 14,
+      "subtriangle": [
+        11,
+        3,
+        0
+      ],
+      "old": 402787,
+      "new": 402791,
+      "multiplicity": 18,
+      "gain": 72
+    },
+    {
+      "index": 2980,
+      "order": 14,
+      "subtriangle": [
+        11,
+        3,
+        0
+      ],
+      "old": 17158856,
+      "new": 17158861,
+      "multiplicity": 8,
+      "gain": 40
+    },
+    {
+      "index": 3024,
+      "order": 14,
+      "subtriangle": [
+        11,
+        3,
+        3
+      ],
+      "old": 3836529,
+      "new": 3836533,
+      "multiplicity": 6,
+      "gain": 24
+    },
+    {
+      "index": 3026,
+      "order": 14,
+      "subtriangle": [
+        12,
+        2,
+        0
+      ],
+      "old": 41447600,
+      "new": 41447606,
+      "multiplicity": 8,
+      "gain": 48
+    },
+    {
+      "index": 3030,
+      "order": 14,
+      "subtriangle": [
+        12,
+        0,
+        0
+      ],
+      "old": 24901013,
+      "new": 24901015,
+      "multiplicity": 18,
+      "gain": 36
+    },
+    {
+      "index": 3032,
+      "order": 14,
+      "subtriangle": [
+        12,
+        0,
+        0
+      ],
+      "old": 16453900,
+      "new": 16453906,
+      "multiplicity": 18,
+      "gain": 108
+    },
+    {
+      "index": 3033,
+      "order": 14,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 34897970,
+      "new": 34897981,
+      "multiplicity": 18,
+      "gain": 198
+    },
+    {
+      "index": 3034,
+      "order": 14,
+      "subtriangle": [
+        12,
+        2,
+        0
+      ],
+      "old": 4638775,
+      "new": 4638781,
+      "multiplicity": 18,
+      "gain": 108
+    },
+    {
+      "index": 3036,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        0
+      ],
+      "old": 20172533,
+      "new": 20172544,
+      "multiplicity": 18,
+      "gain": 198
+    },
+    {
+      "index": 3037,
+      "order": 14,
+      "subtriangle": [
+        12,
+        2,
+        2
+      ],
+      "old": 6921413,
+      "new": 6921415,
+      "multiplicity": 18,
+      "gain": 36
+    },
+    {
+      "index": 3038,
+      "order": 14,
+      "subtriangle": [
+        12,
+        2,
+        2
+      ],
+      "old": 13883100,
+      "new": 13883106,
+      "multiplicity": 8,
+      "gain": 48
+    },
+    {
+      "index": 3040,
+      "order": 14,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 1638237,
+      "new": 1638248,
+      "multiplicity": 18,
+      "gain": 198
+    },
+    {
+      "index": 3041,
+      "order": 14,
+      "subtriangle": [
+        11,
+        3,
+        3
+      ],
+      "old": 2014287,
+      "new": 2014291,
+      "multiplicity": 12,
+      "gain": 48
+    },
+    {
+      "index": 3066,
+      "order": 14,
+      "subtriangle": [
+        11,
+        3,
+        3
+      ],
+      "old": 16619438,
+      "new": 16619445,
+      "multiplicity": 12,
+      "gain": 84
+    },
+    {
+      "index": 3068,
+      "order": 14,
+      "subtriangle": [
+        11,
+        0,
+        0
+      ],
+      "old": 4859526,
+      "new": 4859529,
+      "multiplicity": 12,
+      "gain": 36
+    },
+    {
+      "index": 3069,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        0
+      ],
+      "old": 117704399,
+      "new": 117704410,
+      "multiplicity": 6,
+      "gain": 66
+    },
+    {
+      "index": 3070,
+      "order": 14,
+      "subtriangle": [
+        11,
+        1,
+        1
+      ],
+      "old": 7421952,
+      "new": 7421954,
+      "multiplicity": 12,
+      "gain": 24
+    },
+    {
+      "index": 3071,
+      "order": 14,
+      "subtriangle": [
+        11,
+        3,
+        0
+      ],
+      "old": 11926123,
+      "new": 11926127,
+      "multiplicity": 12,
+      "gain": 48
+    },
+    {
+      "index": 3072,
+      "order": 14,
+      "subtriangle": [
+        12,
+        2,
+        2
+      ],
+      "old": 21560913,
+      "new": 21560915,
+      "multiplicity": 6,
+      "gain": 12
+    },
+    {
+      "index": 3075,
+      "order": 14,
+      "subtriangle": [
+        13,
+        1,
+        1
+      ],
+      "old": 7592790,
+      "new": 7592801,
+      "multiplicity": 6,
+      "gain": 66
+    },
+    {
+      "index": 3077,
+      "order": 14,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 37912864,
+      "new": 37912875,
+      "multiplicity": 6,
+      "gain": 66
+    },
+    {
+      "index": 3078,
+      "order": 14,
+      "subtriangle": [
+        12,
+        0,
+        0
+      ],
+      "old": 7823688,
+      "new": 7823690,
+      "multiplicity": 6,
+      "gain": 12
+    },
+    {
+      "index": 3080,
+      "order": 14,
+      "subtriangle": [
+        12,
+        2,
+        0
+      ],
+      "old": 56512163,
+      "new": 56512165,
+      "multiplicity": 12,
+      "gain": 24
+    },
+    {
+      "index": 3081,
+      "order": 14,
+      "subtriangle": [
+        11,
+        3,
+        3
+      ],
+      "old": 10693969,
+      "new": 10693973,
+      "multiplicity": 6,
+      "gain": 24
+    },
+    {
+      "index": 3083,
+      "order": 14,
+      "subtriangle": [
+        11,
+        3,
+        0
+      ],
+      "old": 9598622,
+      "new": 9598627,
+      "multiplicity": 6,
+      "gain": 30
+    },
+    {
+      "index": 3088,
+      "order": 15,
+      "subtriangle": [
+        11,
+        4,
+        0
+      ],
+      "old": 3720308,
+      "new": 3720310,
+      "multiplicity": 72,
+      "gain": 144
+    },
+    {
+      "index": 3090,
+      "order": 15,
+      "subtriangle": [
+        13,
+        1,
+        0
+      ],
+      "old": 2778867,
+      "new": 2778879,
+      "multiplicity": 72,
+      "gain": 864
+    },
+    {
+      "index": 3095,
+      "order": 16,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 525866,
+      "new": 525877,
+      "multiplicity": 18,
+      "gain": 198
+    },
+    {
+      "index": 3096,
+      "order": 16,
+      "subtriangle": [
+        13,
+        3,
+        3
+      ],
+      "old": 1622398,
+      "new": 1622399,
+      "multiplicity": 18,
+      "gain": 18
+    },
+    {
+      "index": 3097,
+      "order": 16,
+      "subtriangle": [
+        13,
+        2,
+        0
+      ],
+      "old": 16079298,
+      "new": 16079309,
+      "multiplicity": 6,
+      "gain": 66
+    },
+    {
+      "index": 3099,
+      "order": 16,
+      "subtriangle": [
+        13,
+        0,
+        0
+      ],
+      "old": 2124825,
+      "new": 2124836,
+      "multiplicity": 18,
+      "gain": 198
+    },
+    {
+      "index": 3101,
+      "order": 16,
+      "subtriangle": [
+        13,
+        1,
+        0
+      ],
+      "old": 8347600,
+      "new": 8347611,
+      "multiplicity": 6,
+      "gain": 66
+    },
+    {
+      "index": 3102,
+      "order": 16,
+      "subtriangle": [
+        13,
+        1,
+        0
+      ],
+      "old": 678140,
+      "new": 678151,
+      "multiplicity": 6,
+      "gain": 66
+    },
+    {
+      "index": 3105,
+      "order": 16,
+      "subtriangle": [
+        13,
+        2,
+        0
+      ],
+      "old": 3408617,
+      "new": 3408628,
+      "multiplicity": 6,
+      "gain": 66
+    }
+  ]
+}

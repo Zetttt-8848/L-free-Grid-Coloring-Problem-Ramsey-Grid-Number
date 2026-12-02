@@ -1,0 +1,12 @@
+{
+  "conditional": false,
+  "test_words": 543,
+  "totals_HVD": [
+    103946064986,
+    103793628483,
+    104873737505
+  ],
+  "ceiling_on_independent_saving": 312613430974,
+  "required_strict_saving": 586604652615,
+  "status": "local line assignments; per-line relaxation domain only"
+}

@@ -1,0 +1,16 @@
+{
+  "T14_rules": 480,
+  "baseline_J_T14": 240504735218,
+  "distinct_support_images": 6,
+  "direct_J_gain_by_rhs": {
+    "4": 0,
+    "5": 0,
+    "6": 0
+  },
+  "improved_rules_by_rhs": {
+    "4": 0,
+    "5": 0,
+    "6": 0
+  },
+  "scope": "best one-image lift after joint cardinality floor per vector; no repacking or reoptimization"
+}

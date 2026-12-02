@@ -1,0 +1,3 @@
+# Extend the five-tier consumer at side 137
+
+The five-tier certificate still has strictly negative margin. Retain its coefficients as a feasible control and allow five more physical (order, dilation) groups to change. For any proper S137 the lower bound and upper charges are recomputed using the same group placements and clique inequalities. Test the ten active tiers twice at one worker, each capped at 90 seconds and 1 GiB. A higher exact margin gives a better comparison for new shared-cell or local rules. Only a strictly positive certified margin can move UB. A second run must reproduce the exact integers. The lower endpoint remains 21.

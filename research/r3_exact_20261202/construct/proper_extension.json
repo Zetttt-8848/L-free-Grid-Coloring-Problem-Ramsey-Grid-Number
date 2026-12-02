@@ -1,0 +1,29 @@
+{
+ "seed_sha256": "4bfc729a4d2a06a601a2b3f0f8b17153a4564f821219eab2b49aec7d99462557",
+ "minimum_allzero_edits_controls": {
+  "2": 1,
+  "3": 2
+ },
+ "levels": [
+  {
+   "radius": 27,
+   "status": "EXHAUSTED",
+   "nodes": 2740009
+  },
+  {
+   "radius": 28,
+   "status": "EXHAUSTED",
+   "nodes": 4578535
+  },
+  {
+   "radius": 29,
+   "status": "EXHAUSTED",
+   "nodes": 7651595
+  },
+  {
+   "radius": 30,
+   "status": "CUTOFF",
+   "nodes": 8000001
+  }
+ ]
+}
