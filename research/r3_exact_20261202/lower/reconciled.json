@@ -1,0 +1,46 @@
+{
+  "2": {
+    "complete_branches": 210,
+    "proper_squares": 0,
+    "labeled_projection_histogram": {
+      "0": 171,
+      "6": 39
+    },
+    "nonrigid_free_sets": [],
+    "cpp_search_nodes": 46878,
+    "cpp_completion_nodes": 270
+  },
+  "3": {
+    "complete_branches": 1330,
+    "proper_squares": 0,
+    "labeled_projection_histogram": {
+      "0": 969,
+      "6": 357,
+      "12": 4
+    },
+    "nonrigid_free_sets": [
+      [
+        2,
+        14,
+        17
+      ],
+      [
+        8,
+        14,
+        18
+      ],
+      [
+        12,
+        14,
+        20
+      ],
+      [
+        12,
+        17,
+        20
+      ]
+    ],
+    "cpp_search_nodes": 399382,
+    "cpp_completion_nodes": 3114
+  }
+}

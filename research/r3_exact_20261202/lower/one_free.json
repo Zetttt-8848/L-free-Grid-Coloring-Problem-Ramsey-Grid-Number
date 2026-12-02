@@ -1,0 +1,281 @@
+{
+  "seed_sha256": "4bfc729a4d2a06a601a2b3f0f8b17153a4564f821219eab2b49aec7d99462557",
+  "rows_per_case": 1,
+  "start": 0,
+  "case_count": 21,
+  "records": [
+    {
+      "free_rows": [
+        0
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 91,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.174
+    },
+    {
+      "free_rows": [
+        1
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 91,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.168
+    },
+    {
+      "free_rows": [
+        2
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 91,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.208
+    },
+    {
+      "free_rows": [
+        3
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 93,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.155
+    },
+    {
+      "free_rows": [
+        4
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 94,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.144
+    },
+    {
+      "free_rows": [
+        5
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 91,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.129
+    },
+    {
+      "free_rows": [
+        6
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 115,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.127
+    },
+    {
+      "free_rows": [
+        7
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 91,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.126
+    },
+    {
+      "free_rows": [
+        8
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 97,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.13
+    },
+    {
+      "free_rows": [
+        9
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 99,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.129
+    },
+    {
+      "free_rows": [
+        10
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 71,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.18
+    },
+    {
+      "free_rows": [
+        11
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 339,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.149
+    },
+    {
+      "free_rows": [
+        12
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 193,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.161
+    },
+    {
+      "free_rows": [
+        13
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.182
+    },
+    {
+      "free_rows": [
+        14
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 157,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.151
+    },
+    {
+      "free_rows": [
+        15
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.164
+    },
+    {
+      "free_rows": [
+        16
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 154,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.168
+    },
+    {
+      "free_rows": [
+        17
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 157,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.133
+    },
+    {
+      "free_rows": [
+        18
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.144
+    },
+    {
+      "free_rows": [
+        19
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.139
+    },
+    {
+      "free_rows": [
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 151,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.173
+    }
+  ]
+}

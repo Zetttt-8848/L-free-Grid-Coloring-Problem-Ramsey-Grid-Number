@@ -1,0 +1,2948 @@
+{
+  "seed_sha256": "4bfc729a4d2a06a601a2b3f0f8b17153a4564f821219eab2b49aec7d99462557",
+  "rows_per_case": 2,
+  "start": 0,
+  "case_count": 210,
+  "records": [
+    {
+      "free_rows": [
+        0,
+        1
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 91,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.145
+    },
+    {
+      "free_rows": [
+        0,
+        2
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 91,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.138
+    },
+    {
+      "free_rows": [
+        0,
+        3
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 93,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.189
+    },
+    {
+      "free_rows": [
+        0,
+        4
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 94,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.158
+    },
+    {
+      "free_rows": [
+        0,
+        5
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 91,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.172
+    },
+    {
+      "free_rows": [
+        0,
+        6
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 115,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.125
+    },
+    {
+      "free_rows": [
+        0,
+        7
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 91,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.139
+    },
+    {
+      "free_rows": [
+        0,
+        8
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 97,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.147
+    },
+    {
+      "free_rows": [
+        0,
+        9
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 99,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.131
+    },
+    {
+      "free_rows": [
+        0,
+        10
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 71,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.236
+    },
+    {
+      "free_rows": [
+        0,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 343,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.198
+    },
+    {
+      "free_rows": [
+        0,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 193,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.15
+    },
+    {
+      "free_rows": [
+        0,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.129
+    },
+    {
+      "free_rows": [
+        0,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 156,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.192
+    },
+    {
+      "free_rows": [
+        0,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.176
+    },
+    {
+      "free_rows": [
+        0,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 154,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.184
+    },
+    {
+      "free_rows": [
+        0,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 156,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.183
+    },
+    {
+      "free_rows": [
+        0,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.175
+    },
+    {
+      "free_rows": [
+        0,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.122
+    },
+    {
+      "free_rows": [
+        0,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 151,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.12
+    },
+    {
+      "free_rows": [
+        1,
+        2
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 91,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.137
+    },
+    {
+      "free_rows": [
+        1,
+        3
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 93,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.153
+    },
+    {
+      "free_rows": [
+        1,
+        4
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 94,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.121
+    },
+    {
+      "free_rows": [
+        1,
+        5
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 91,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.125
+    },
+    {
+      "free_rows": [
+        1,
+        6
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 115,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.122
+    },
+    {
+      "free_rows": [
+        1,
+        7
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 91,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.118
+    },
+    {
+      "free_rows": [
+        1,
+        8
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 97,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.133
+    },
+    {
+      "free_rows": [
+        1,
+        9
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 99,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.161
+    },
+    {
+      "free_rows": [
+        1,
+        10
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 71,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.151
+    },
+    {
+      "free_rows": [
+        1,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 358,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.182
+    },
+    {
+      "free_rows": [
+        1,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 193,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.13
+    },
+    {
+      "free_rows": [
+        1,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.127
+    },
+    {
+      "free_rows": [
+        1,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 156,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.12
+    },
+    {
+      "free_rows": [
+        1,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.136
+    },
+    {
+      "free_rows": [
+        1,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 154,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.151
+    },
+    {
+      "free_rows": [
+        1,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 156,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.161
+    },
+    {
+      "free_rows": [
+        1,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.122
+    },
+    {
+      "free_rows": [
+        1,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.144
+    },
+    {
+      "free_rows": [
+        1,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 151,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.121
+    },
+    {
+      "free_rows": [
+        2,
+        3
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 93,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.123
+    },
+    {
+      "free_rows": [
+        2,
+        4
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 94,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.13
+    },
+    {
+      "free_rows": [
+        2,
+        5
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 91,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.145
+    },
+    {
+      "free_rows": [
+        2,
+        6
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 115,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.166
+    },
+    {
+      "free_rows": [
+        2,
+        7
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 91,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.12
+    },
+    {
+      "free_rows": [
+        2,
+        8
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 97,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.149
+    },
+    {
+      "free_rows": [
+        2,
+        9
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 99,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.176
+    },
+    {
+      "free_rows": [
+        2,
+        10
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 73,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.178
+    },
+    {
+      "free_rows": [
+        2,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 359,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.125
+    },
+    {
+      "free_rows": [
+        2,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 193,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.131
+    },
+    {
+      "free_rows": [
+        2,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.128
+    },
+    {
+      "free_rows": [
+        2,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 156,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.129
+    },
+    {
+      "free_rows": [
+        2,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.137
+    },
+    {
+      "free_rows": [
+        2,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 154,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.125
+    },
+    {
+      "free_rows": [
+        2,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 156,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.137
+    },
+    {
+      "free_rows": [
+        2,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.186
+    },
+    {
+      "free_rows": [
+        2,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.169
+    },
+    {
+      "free_rows": [
+        2,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 151,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.187
+    },
+    {
+      "free_rows": [
+        3,
+        4
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 96,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.168
+    },
+    {
+      "free_rows": [
+        3,
+        5
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 93,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.181
+    },
+    {
+      "free_rows": [
+        3,
+        6
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 121,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.152
+    },
+    {
+      "free_rows": [
+        3,
+        7
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 93,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.181
+    },
+    {
+      "free_rows": [
+        3,
+        8
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 99,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.153
+    },
+    {
+      "free_rows": [
+        3,
+        9
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 101,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.139
+    },
+    {
+      "free_rows": [
+        3,
+        10
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 72,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.128
+    },
+    {
+      "free_rows": [
+        3,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 346,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.147
+    },
+    {
+      "free_rows": [
+        3,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 204,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.157
+    },
+    {
+      "free_rows": [
+        3,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 153,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.165
+    },
+    {
+      "free_rows": [
+        3,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 163,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.138
+    },
+    {
+      "free_rows": [
+        3,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 152,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.157
+    },
+    {
+      "free_rows": [
+        3,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 161,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.12
+    },
+    {
+      "free_rows": [
+        3,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 163,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.12
+    },
+    {
+      "free_rows": [
+        3,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 152,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.154
+    },
+    {
+      "free_rows": [
+        3,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 152,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.119
+    },
+    {
+      "free_rows": [
+        3,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 158,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.184
+    },
+    {
+      "free_rows": [
+        4,
+        5
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 94,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.152
+    },
+    {
+      "free_rows": [
+        4,
+        6
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 118,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.156
+    },
+    {
+      "free_rows": [
+        4,
+        7
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 94,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.178
+    },
+    {
+      "free_rows": [
+        4,
+        8
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 100,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.179
+    },
+    {
+      "free_rows": [
+        4,
+        9
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 102,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.115
+    },
+    {
+      "free_rows": [
+        4,
+        10
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 71,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.118
+    },
+    {
+      "free_rows": [
+        4,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 370,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.147
+    },
+    {
+      "free_rows": [
+        4,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 203,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.143
+    },
+    {
+      "free_rows": [
+        4,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 152,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.133
+    },
+    {
+      "free_rows": [
+        4,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 163,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.124
+    },
+    {
+      "free_rows": [
+        4,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 152,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.114
+    },
+    {
+      "free_rows": [
+        4,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 161,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.127
+    },
+    {
+      "free_rows": [
+        4,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 163,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.12
+    },
+    {
+      "free_rows": [
+        4,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 152,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.133
+    },
+    {
+      "free_rows": [
+        4,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 152,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.119
+    },
+    {
+      "free_rows": [
+        4,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 160,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.119
+    },
+    {
+      "free_rows": [
+        5,
+        6
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 115,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.142
+    },
+    {
+      "free_rows": [
+        5,
+        7
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 91,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.194
+    },
+    {
+      "free_rows": [
+        5,
+        8
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 97,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.126
+    },
+    {
+      "free_rows": [
+        5,
+        9
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 99,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.126
+    },
+    {
+      "free_rows": [
+        5,
+        10
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 71,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.13
+    },
+    {
+      "free_rows": [
+        5,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 343,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.127
+    },
+    {
+      "free_rows": [
+        5,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 193,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.129
+    },
+    {
+      "free_rows": [
+        5,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.152
+    },
+    {
+      "free_rows": [
+        5,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 156,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.136
+    },
+    {
+      "free_rows": [
+        5,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.162
+    },
+    {
+      "free_rows": [
+        5,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 154,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.145
+    },
+    {
+      "free_rows": [
+        5,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 156,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.129
+    },
+    {
+      "free_rows": [
+        5,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.117
+    },
+    {
+      "free_rows": [
+        5,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.118
+    },
+    {
+      "free_rows": [
+        5,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 151,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.122
+    },
+    {
+      "free_rows": [
+        6,
+        7
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 115,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.147
+    },
+    {
+      "free_rows": [
+        6,
+        8
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 121,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.133
+    },
+    {
+      "free_rows": [
+        6,
+        9
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 124,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.201
+    },
+    {
+      "free_rows": [
+        6,
+        10
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 68,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.126
+    },
+    {
+      "free_rows": [
+        6,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 360,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.117
+    },
+    {
+      "free_rows": [
+        6,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 268,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.117
+    },
+    {
+      "free_rows": [
+        6,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 198,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.151
+    },
+    {
+      "free_rows": [
+        6,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 208,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.112
+    },
+    {
+      "free_rows": [
+        6,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 196,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.11
+    },
+    {
+      "free_rows": [
+        6,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 208,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.113
+    },
+    {
+      "free_rows": [
+        6,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 207,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.114
+    },
+    {
+      "free_rows": [
+        6,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 196,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.115
+    },
+    {
+      "free_rows": [
+        6,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 196,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.123
+    },
+    {
+      "free_rows": [
+        6,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 208,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.159
+    },
+    {
+      "free_rows": [
+        7,
+        8
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 97,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.121
+    },
+    {
+      "free_rows": [
+        7,
+        9
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 99,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.122
+    },
+    {
+      "free_rows": [
+        7,
+        10
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 72,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.113
+    },
+    {
+      "free_rows": [
+        7,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 339,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.167
+    },
+    {
+      "free_rows": [
+        7,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 190,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.111
+    },
+    {
+      "free_rows": [
+        7,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.112
+    },
+    {
+      "free_rows": [
+        7,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 156,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.115
+    },
+    {
+      "free_rows": [
+        7,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.135
+    },
+    {
+      "free_rows": [
+        7,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 154,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.114
+    },
+    {
+      "free_rows": [
+        7,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 156,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.121
+    },
+    {
+      "free_rows": [
+        7,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.126
+    },
+    {
+      "free_rows": [
+        7,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.127
+    },
+    {
+      "free_rows": [
+        7,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 151,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.126
+    },
+    {
+      "free_rows": [
+        8,
+        9
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 108,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.121
+    },
+    {
+      "free_rows": [
+        8,
+        10
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 80,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.116
+    },
+    {
+      "free_rows": [
+        8,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 371,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.117
+    },
+    {
+      "free_rows": [
+        8,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 195,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.13
+    },
+    {
+      "free_rows": [
+        8,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.14
+    },
+    {
+      "free_rows": [
+        8,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 158,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.155
+    },
+    {
+      "free_rows": [
+        8,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.244
+    },
+    {
+      "free_rows": [
+        8,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 154,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.161
+    },
+    {
+      "free_rows": [
+        8,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 160,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.115
+    },
+    {
+      "free_rows": [
+        8,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.117
+    },
+    {
+      "free_rows": [
+        8,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 145,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.123
+    },
+    {
+      "free_rows": [
+        8,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 151,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.134
+    },
+    {
+      "free_rows": [
+        9,
+        10
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 71,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.125
+    },
+    {
+      "free_rows": [
+        9,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 368,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.127
+    },
+    {
+      "free_rows": [
+        9,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 205,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.138
+    },
+    {
+      "free_rows": [
+        9,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 155,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.122
+    },
+    {
+      "free_rows": [
+        9,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 168,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.157
+    },
+    {
+      "free_rows": [
+        9,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 157,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.149
+    },
+    {
+      "free_rows": [
+        9,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 169,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.138
+    },
+    {
+      "free_rows": [
+        9,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 168,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.145
+    },
+    {
+      "free_rows": [
+        9,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 157,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.173
+    },
+    {
+      "free_rows": [
+        9,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 157,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.147
+    },
+    {
+      "free_rows": [
+        9,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 164,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.183
+    },
+    {
+      "free_rows": [
+        10,
+        11
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 190,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.14
+    },
+    {
+      "free_rows": [
+        10,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 193,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.132
+    },
+    {
+      "free_rows": [
+        10,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 191,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.124
+    },
+    {
+      "free_rows": [
+        10,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 203,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.124
+    },
+    {
+      "free_rows": [
+        10,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 248,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.159
+    },
+    {
+      "free_rows": [
+        10,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 191,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.114
+    },
+    {
+      "free_rows": [
+        10,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 211,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.133
+    },
+    {
+      "free_rows": [
+        10,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 218,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.163
+    },
+    {
+      "free_rows": [
+        10,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 202,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.148
+    },
+    {
+      "free_rows": [
+        10,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 191,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.139
+    },
+    {
+      "free_rows": [
+        11,
+        12
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 188,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.135
+    },
+    {
+      "free_rows": [
+        11,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 186,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.126
+    },
+    {
+      "free_rows": [
+        11,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 198,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.117
+    },
+    {
+      "free_rows": [
+        11,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 243,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.188
+    },
+    {
+      "free_rows": [
+        11,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 186,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.257
+    },
+    {
+      "free_rows": [
+        11,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 206,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.146
+    },
+    {
+      "free_rows": [
+        11,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 212,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.178
+    },
+    {
+      "free_rows": [
+        11,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 197,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.123
+    },
+    {
+      "free_rows": [
+        11,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 186,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.133
+    },
+    {
+      "free_rows": [
+        12,
+        13
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 189,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.179
+    },
+    {
+      "free_rows": [
+        12,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 201,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.181
+    },
+    {
+      "free_rows": [
+        12,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 257,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.173
+    },
+    {
+      "free_rows": [
+        12,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 189,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.179
+    },
+    {
+      "free_rows": [
+        12,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 210,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.132
+    },
+    {
+      "free_rows": [
+        12,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 212,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.15
+    },
+    {
+      "free_rows": [
+        12,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 200,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.178
+    },
+    {
+      "free_rows": [
+        12,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 189,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.173
+    },
+    {
+      "free_rows": [
+        13,
+        14
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 199,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.158
+    },
+    {
+      "free_rows": [
+        13,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 244,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.124
+    },
+    {
+      "free_rows": [
+        13,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 187,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.172
+    },
+    {
+      "free_rows": [
+        13,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 207,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.12
+    },
+    {
+      "free_rows": [
+        13,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 213,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.117
+    },
+    {
+      "free_rows": [
+        13,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 197,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.115
+    },
+    {
+      "free_rows": [
+        13,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 187,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.12
+    },
+    {
+      "free_rows": [
+        14,
+        15
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 254,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.161
+    },
+    {
+      "free_rows": [
+        14,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 198,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.123
+    },
+    {
+      "free_rows": [
+        14,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 208,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.196
+    },
+    {
+      "free_rows": [
+        14,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 224,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.129
+    },
+    {
+      "free_rows": [
+        14,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 207,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.133
+    },
+    {
+      "free_rows": [
+        14,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 198,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.15
+    },
+    {
+      "free_rows": [
+        15,
+        16
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 244,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.121
+    },
+    {
+      "free_rows": [
+        15,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 269,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.177
+    },
+    {
+      "free_rows": [
+        15,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 245,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.119
+    },
+    {
+      "free_rows": [
+        15,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 266,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.149
+    },
+    {
+      "free_rows": [
+        15,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 244,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.176
+    },
+    {
+      "free_rows": [
+        16,
+        17
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 206,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.123
+    },
+    {
+      "free_rows": [
+        16,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 214,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.151
+    },
+    {
+      "free_rows": [
+        16,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 199,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.126
+    },
+    {
+      "free_rows": [
+        16,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 188,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.147
+    },
+    {
+      "free_rows": [
+        17,
+        18
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 229,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.125
+    },
+    {
+      "free_rows": [
+        17,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 213,
+        "extension": 1,
+        "cell": 1
+      },
+      "elapsed": 0.171
+    },
+    {
+      "free_rows": [
+        17,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 206,
+        "extension": 1,
+        "cell": 3
+      },
+      "elapsed": 0.188
+    },
+    {
+      "free_rows": [
+        18,
+        19
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 225,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.16
+    },
+    {
+      "free_rows": [
+        18,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 214,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.151
+    },
+    {
+      "free_rows": [
+        19,
+        20
+      ],
+      "status": "EXHAUSTED",
+      "witness": null,
+      "counts": {
+        "row": 199,
+        "extension": 0,
+        "cell": 0
+      },
+      "elapsed": 0.183
+    }
+  ]
+}
