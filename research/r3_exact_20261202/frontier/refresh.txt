@@ -1,0 +1,23 @@
+Snapshot pinned on 2026-11-26
+HEAD   codex/r3-exact-checkpoints-20261202 5226efedc4ef78a7c383b042611d7987a669dd90  (1 uncommitted entries)
+       contains pinned research checkpoint: True
+Checkpoint origin/codex/swarm-r3-r4-20261126 pinned at b3bff411258547dffe522865dc4df3c27ca2235a
+NEW    origin/codex/archive-english-main-20261113 c12a74cbcb0e (NOT in checkpoint)
+NEW    origin/codex/archive-english-research-20261113 d320ad9bbccd (NOT in checkpoint)
+NEW    origin/codex/research-handoff-20261202 5226efedc4ef (NOT in checkpoint)
+NEW    origin/codex/swarm-r3-r4-20261126 3679a030cb38 (NOT in checkpoint)
+NEW    origin/kimi/r3-r4-research-20261201 f3d1d23abe97 (NOT in checkpoint)
+NEW    origin/kimi/r3-r4-research-20261201-round2 5ee312742a4d (NOT in checkpoint)
+NEW    origin/kimi/r3-r4-research-20261201-round3 f42b8577ef5d (NOT in checkpoint)
+NEW    origin/kimi/r3-r4-research-20261201-round4 9e8892e94936 (NOT in checkpoint)
+
+STALE - treat the affected lines of references/state.md as unverified:
+  - origin/codex/archive-english-main-20261113: unpinned remote branch at c12a74cbcb0e with commits outside the pinned checkpoint; inspect before relying on state.md.
+  - origin/codex/archive-english-research-20261113: unpinned remote branch at d320ad9bbccd with commits outside the pinned checkpoint; inspect before relying on state.md.
+  - origin/codex/research-handoff-20261202: unpinned remote branch at 5226efedc4ef with commits outside the pinned checkpoint; inspect before relying on state.md.
+  - origin/codex/swarm-r3-r4-20261126: unpinned remote branch at 3679a030cb38 with commits outside the pinned checkpoint; inspect before relying on state.md.
+  - origin/kimi/r3-r4-research-20261201: unpinned remote branch at f3d1d23abe97 with commits outside the pinned checkpoint; inspect before relying on state.md.
+  - origin/kimi/r3-r4-research-20261201-round2: unpinned remote branch at 5ee312742a4d with commits outside the pinned checkpoint; inspect before relying on state.md.
+  - origin/kimi/r3-r4-research-20261201-round3: unpinned remote branch at f42b8577ef5d with commits outside the pinned checkpoint; inspect before relying on state.md.
+  - origin/kimi/r3-r4-research-20261201-round4: unpinned remote branch at 9e8892e94936 with commits outside the pinned checkpoint; inspect before relying on state.md.
+  - The research checkpoint ref has moved: the baseline in state.md must be re-derived from the changed files listed above.
