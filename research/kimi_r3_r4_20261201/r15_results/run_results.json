@@ -1,0 +1,47 @@
+{
+  "status": "UNDECIDED",
+  "theorem_claim": "None; unchecked UNSAT proofs do not establish r_15 >= 17",
+  "branch_coverage": "Extreme L is bichromatic or rainbow after palette permutation",
+  "results": [
+    {
+      "n": 15,
+      "budget": 16,
+      "branch": "bichromatic",
+      "conflict_budget": 20000,
+      "variables": 8050,
+      "clauses": 37688,
+      "directed_L_count": 455,
+      "cnf": "T15_B16_bichromatic.cnf",
+      "cnf_sha256": "38895d1c8ef41d9dba0a54f2cb57727584ab2bad7a1c44960f6050d53cddebef",
+      "solver_return": "UNKNOWN",
+      "solver_stats": {
+        "restarts": 1324,
+        "conflicts": 20000,
+        "decisions": 72920,
+        "propagations": 22333776
+      },
+      "status": "UNDECIDED",
+      "elapsed_seconds": 1.844
+    },
+    {
+      "n": 15,
+      "budget": 16,
+      "branch": "rainbow",
+      "conflict_budget": 20000,
+      "variables": 8050,
+      "clauses": 37686,
+      "directed_L_count": 455,
+      "cnf": "T15_B16_rainbow.cnf",
+      "cnf_sha256": "dc9171554b4f2c7ee12f70fa5af4e99e2e99d6769c6671a102614c994267bc1b",
+      "solver_return": "UNKNOWN",
+      "solver_stats": {
+        "restarts": 1583,
+        "conflicts": 20001,
+        "decisions": 80105,
+        "propagations": 24206689
+      },
+      "status": "UNDECIDED",
+      "elapsed_seconds": 2.015
+    }
+  ]
+}

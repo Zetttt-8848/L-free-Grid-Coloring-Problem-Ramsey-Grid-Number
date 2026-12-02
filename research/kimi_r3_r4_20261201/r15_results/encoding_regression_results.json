@@ -1,0 +1,96 @@
+{
+  "status": "PASS",
+  "scope": "Exhaustive CNF assignment tests only; not an order-15 result",
+  "indicator": {
+    "cases": 54,
+    "accepted_assignments": 24
+  },
+  "counters": [
+    {
+      "budget": -1,
+      "assignments_enumerated": 16,
+      "accepted_flag_words": 0
+    },
+    {
+      "budget": 0,
+      "assignments_enumerated": 16,
+      "accepted_flag_words": 1
+    },
+    {
+      "budget": 2,
+      "assignments_enumerated": 4096,
+      "accepted_flag_words": 11
+    }
+  ],
+  "branch_coverage": {
+    "proper_extreme_words": 24,
+    "palette_permutations_per_word": 6,
+    "accepted_words": {
+      "bichromatic": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "rainbow": [
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  "witness_regressions": {
+    "formerly_omitted_extreme_word": [
+      0,
+      1,
+      0
+    ],
+    "formerly_omitted_witness_colors": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "one_rainbow_witness_colors": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      2
+    ],
+    "one_rainbow_witness_count": 1,
+    "zero_budget_rejects_one_rainbow": true,
+    "one_budget_accepts_one_rainbow": true
+  }
+}

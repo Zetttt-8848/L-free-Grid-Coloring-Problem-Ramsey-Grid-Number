@@ -1,0 +1,159 @@
+{
+  "status": "PASS",
+  "scope": "Small-order encoder regression; not an order-15 proof",
+  "records": [
+    {
+      "n": 4,
+      "brute_minimum": 0,
+      "proper_colorings_enumerated": 450,
+      "budget": -1,
+      "expected_any_SAT": false,
+      "observed_any_SAT": false,
+      "branches": [
+        {
+          "branch": "bichromatic",
+          "return": "UNSAT"
+        },
+        {
+          "branch": "rainbow",
+          "return": "UNSAT"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "brute_minimum": 0,
+      "proper_colorings_enumerated": 450,
+      "budget": 0,
+      "expected_any_SAT": true,
+      "observed_any_SAT": true,
+      "branches": [
+        {
+          "branch": "bichromatic",
+          "return": "SAT"
+        },
+        {
+          "branch": "rainbow",
+          "return": "UNSAT"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "brute_minimum": 0,
+      "proper_colorings_enumerated": 17316,
+      "budget": -1,
+      "expected_any_SAT": false,
+      "observed_any_SAT": false,
+      "branches": [
+        {
+          "branch": "bichromatic",
+          "return": "UNSAT"
+        },
+        {
+          "branch": "rainbow",
+          "return": "UNSAT"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "brute_minimum": 0,
+      "proper_colorings_enumerated": 17316,
+      "budget": 0,
+      "expected_any_SAT": true,
+      "observed_any_SAT": true,
+      "branches": [
+        {
+          "branch": "bichromatic",
+          "return": "SAT"
+        },
+        {
+          "branch": "rainbow",
+          "return": "UNSAT"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "brute_minimum": 0,
+      "proper_colorings_enumerated": 1175640,
+      "budget": -1,
+      "expected_any_SAT": false,
+      "observed_any_SAT": false,
+      "branches": [
+        {
+          "branch": "bichromatic",
+          "return": "UNSAT"
+        },
+        {
+          "branch": "rainbow",
+          "return": "UNSAT"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "brute_minimum": 0,
+      "proper_colorings_enumerated": 1175640,
+      "budget": 0,
+      "expected_any_SAT": true,
+      "observed_any_SAT": true,
+      "branches": [
+        {
+          "branch": "bichromatic",
+          "return": "SAT"
+        },
+        {
+          "branch": "rainbow",
+          "return": "UNSAT"
+        }
+      ]
+    }
+  ],
+  "positive_budget_cases": [
+    {
+      "n": 4,
+      "budget": 0,
+      "branch": "rainbow",
+      "conflict_budget": 5000,
+      "variables": 22,
+      "clauses": 103,
+      "directed_L_count": 4,
+      "cnf": "T4_B0_rainbow.cnf",
+      "cnf_sha256": "b560967cd3566bbecaeac0d7e15bf4273c7213f59e02aac23f503ddd320f6b4d",
+      "solver_return": "UNSAT",
+      "solver_stats": {
+        "restarts": 0,
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 11
+      },
+      "status": "UNSAT_BARE_REGRESSION",
+      "elapsed_seconds": 0.0
+    },
+    {
+      "n": 4,
+      "budget": 1,
+      "branch": "rainbow",
+      "conflict_budget": 5000,
+      "variables": 26,
+      "clauses": 113,
+      "directed_L_count": 4,
+      "cnf": "T4_B1_rainbow.cnf",
+      "cnf_sha256": "1fbd7c1b0fece487d91dc87b4ecd4b6154418d901f0e34c45d9d12f4ca46c2f2",
+      "solver_return": "SAT",
+      "solver_stats": {
+        "restarts": 0,
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 17
+      },
+      "status": "SAT_MODEL_VALIDATED",
+      "witness": "T4_B1_rainbow_witness.json",
+      "witness_sha256": "c93c33fbe265d41b07cec1d3ad86230b8f245069d54a5725c1b02115f6064660",
+      "rainbow_count": 1,
+      "elapsed_seconds": 0.0
+    }
+  ]
+}

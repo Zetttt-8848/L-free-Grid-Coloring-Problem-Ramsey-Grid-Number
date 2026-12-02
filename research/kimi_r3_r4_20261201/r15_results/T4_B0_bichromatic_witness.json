@@ -1,0 +1,41 @@
+{
+  "n": 4,
+  "budget": 0,
+  "branch": "bichromatic",
+  "cells": [
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ]
+  ],
+  "colors": [
+    0,
+    0,
+    1,
+    0,
+    2,
+    1
+  ],
+  "rainbow_count": 0,
+  "cnf_sha256": "6d9d8a42c1fda6a7873fcdb2a65e8ddf79c7e336b898f72bcb7df9abaffd36db"
+}
