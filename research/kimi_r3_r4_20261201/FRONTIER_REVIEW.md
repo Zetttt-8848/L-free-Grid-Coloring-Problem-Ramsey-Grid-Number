@@ -28,9 +28,12 @@ Read in full from the base or governing local skill copies:
 - PR 20 summary and changed-file inventory.
 
 The PR 20 theorem reports and certificates are the authorities for inherited
-claims. This review does not assert that every proof object or every historical
-package has been independently audited. The previous Kimi packages are being
-checked separately for route duplication before WP2 is activated.
+claims. The connector returned no GitHub reviews, no PR comments, and no commit
+status checks for PR 20; its "reviewed in repository" label therefore refers to
+the in-process evidence described by the base, not to a visible GitHub review.
+This review does not assert that every proof object or every historical package
+has been independently audited. The previous Kimi packages are being checked
+separately for route duplication before WP2 is activated.
 
 ## Inherited numerical checkpoint, not a result of this round
 

@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-01",
+  "base_commit": "3679a030cb3858168945efd9d5b4569ebe37cb35",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "c99_compiler_available": false
+  },
+  "r3_side138": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python research/r3_side138_20261126/verify.py",
+    "status": "PASS",
+    "theorem": "R_3(L) <= 138",
+    "square_side": 138,
+    "J_lower": 999999932278,
+    "V_upper": 998339965644,
+    "margin": 1659966634,
+    "rules": 3108,
+    "upper_caps": 23,
+    "allowlisted_patches": 39,
+    "checked_square_witnesses": 26345,
+    "checked_vendored_inputs": 9,
+    "upstream_cross_checked": 9,
+    "verify_seconds_reported_by_checker": 89.1,
+    "verify_py_sha256": "8b4c34836e1f2087612fc4ca3eb8412d1629965cb35a5c50737c3e3407c0e59c",
+    "certificate_sha256": "46489be57d00b0bcbb1da8f73e9dad317ad70ebd1a12e057ffe490f3e8ea5598"
+  },
+  "r4_mcf_minimax": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 python research/r4_mcf_minimax_20261126/verify.py",
+    "status": "TIMEOUT",
+    "last_completed_stage": "Verified window_tables/{G,H,p}.txt SHA-256, correlations, excess, and 401 coverages",
+    "interpretation": "Local execution limit only; neither acceptance nor refutation of the inherited theorem"
+  },
+  "binary_source_spans": {
+    "pure_python_command": "PYTHONDONTWRITEBYTECODE=1 python research/binary_source_spans_20261126/verify.py --pure-python",
+    "pure_python_status": "TIMEOUT",
+    "default_command": "PYTHONDONTWRITEBYTECODE=1 python research/binary_source_spans_20261126/verify.py",
+    "default_status": "ENVIRONMENT_LIMIT",
+    "completed_stages": [
+      "SHA-256 digests and SAT/UNSAT self-diagnostics",
+      "All 15 optimal proper binary-source colorings in witnesses_k2_k16.json"
+    ],
+    "default_stop_reason": "No C99 compiler found; the checker requested --pure-python",
+    "complete_refutation_tree_check": false,
+    "witnesses_sha256": "03e229624c8919ec046769cc14ec4d575de25967c480d3e79776d44efb3069ea"
+  },
+  "english_only": {
+    "command": "python scripts/check_english_only.py",
+    "status": "PASS",
+    "tracked_files": 1504,
+    "violations": 0,
+    "scope_note": "Local git index contains the unmodified base archive plus the initial two files of this research package"
+  }
+}
