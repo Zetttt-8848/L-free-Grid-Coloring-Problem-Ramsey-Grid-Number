@@ -1,0 +1,59 @@
+{
+  "status": "UNDECIDED",
+  "theorem_claim": "None without independent witness or complete checked UNSAT proofs",
+  "branch_coverage": "Extreme L is bichromatic with any repeated-corner position or normalized rainbow",
+  "results": [
+    {
+      "n": 14,
+      "budget": 16,
+      "facet_floor": 13,
+      "branch": "bichromatic",
+      "conflict_budget": 20000,
+      "variables": 17615,
+      "clauses": 73820,
+      "directed_L_count": 364,
+      "facet_L_counts": [
+        286,
+        286,
+        286
+      ],
+      "cnf": "T14_B16_F13_bichromatic.cnf",
+      "cnf_sha256": "59d3076b51b75f74b0ea1e08a8a8cceaa785988df9ae41c7f95dad59d2ed50c1",
+      "solver_return": "UNKNOWN",
+      "solver_stats": {
+        "restarts": 1652,
+        "conflicts": 20001,
+        "decisions": 99770,
+        "propagations": 42958915
+      },
+      "status": "UNDECIDED",
+      "elapsed_seconds": 3.266
+    },
+    {
+      "n": 14,
+      "budget": 16,
+      "facet_floor": 13,
+      "branch": "rainbow",
+      "conflict_budget": 20000,
+      "variables": 17615,
+      "clauses": 73818,
+      "directed_L_count": 364,
+      "facet_L_counts": [
+        286,
+        286,
+        286
+      ],
+      "cnf": "T14_B16_F13_rainbow.cnf",
+      "cnf_sha256": "c792924eba11d029f233fbc0e3c0c4be839742c229e45e66f405e273e4a55594",
+      "solver_return": "UNKNOWN",
+      "solver_stats": {
+        "restarts": 1074,
+        "conflicts": 20000,
+        "decisions": 72490,
+        "propagations": 34551402
+      },
+      "status": "UNDECIDED",
+      "elapsed_seconds": 2.703
+    }
+  ]
+}

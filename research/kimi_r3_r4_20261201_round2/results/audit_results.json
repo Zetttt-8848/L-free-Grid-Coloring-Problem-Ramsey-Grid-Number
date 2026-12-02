@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "scope": "Saved-record and CNF-hash audit only; not a SAT witness check or UNSAT proof check",
+  "run_status": "UNDECIDED",
+  "observations": [
+    {
+      "branch": "bichromatic",
+      "solver_return": "UNKNOWN",
+      "conflicts": 20001,
+      "variables": 17615,
+      "clauses": 73820,
+      "cnf_sha256": "59d3076b51b75f74b0ea1e08a8a8cceaa785988df9ae41c7f95dad59d2ed50c1",
+      "elapsed_seconds": 3.266
+    },
+    {
+      "branch": "rainbow",
+      "solver_return": "UNKNOWN",
+      "conflicts": 20000,
+      "variables": 17615,
+      "clauses": 73818,
+      "cnf_sha256": "c792924eba11d029f233fbc0e3c0c4be839742c229e45e66f405e273e4a55594",
+      "elapsed_seconds": 2.703
+    }
+  ],
+  "regression_status": "PASS",
+  "ordinary_and_optimized_regression_json_equal": true,
+  "witness_or_proof_files_present": false,
+  "input_sha256": {
+    "near_extremal_14.py": "d9e9b979cc4ec2d8407ca6fc2338f2188e047a8aaa192f8dd8901f101d159d98",
+    "test_near_extremal_14.py": "48621db3fcce0f78ef0b517b627c2221242852cd8c7658ce83f93eff71fa6121",
+    "verify_parent_witness.py": "9cfe63bc3438fbad626bfbb709ee16469c84eeb88dbaf1025c3abb71593c2a47",
+    "audit_results.py": "065470b37dcf14054bbb9b050acd1fb21464ecf828bee5c7fb978144a3a8da75",
+    "results/run_results.json": "5b6800e5b690b7a706a74d784b80fd09c039f90452c356f721b5b76ce4cbfa7a",
+    "results/regression_results.json": "aef6cf1c1504e9a40bc56c5ae848cd76caf2aee26d9c5057235a2f5da597a60f",
+    "results/regression_results_optimized.json": "e0d5e3d6bda2316e3ee39022c044c98fe8031b2f7d7eaa4bd0b5a8f28b80badb"
+  },
+  "run_results_sha256": "5b6800e5b690b7a706a74d784b80fd09c039f90452c356f721b5b76ce4cbfa7a",
+  "regression_results_sha256": "aef6cf1c1504e9a40bc56c5ae848cd76caf2aee26d9c5057235a2f5da597a60f",
+  "regression_results_optimized_sha256": "e0d5e3d6bda2316e3ee39022c044c98fe8031b2f7d7eaa4bd0b5a8f28b80badb",
+  "theorem_claim": "None"
+}

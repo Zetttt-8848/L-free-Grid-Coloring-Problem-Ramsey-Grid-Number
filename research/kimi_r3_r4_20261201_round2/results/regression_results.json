@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "scope": "Facet geometry and lower-counter regressions; not a T14 existence result",
+  "geometry": {
+    "host_cells": 91,
+    "host_directed_Ls": 364,
+    "facets": [
+      {
+        "translation": [
+          1,
+          0,
+          0
+        ],
+        "cells": 78,
+        "directed_Ls": 286,
+        "outside_host_Ls": 78
+      },
+      {
+        "translation": [
+          0,
+          1,
+          0
+        ],
+        "cells": 78,
+        "directed_Ls": 286,
+        "outside_host_Ls": 78
+      },
+      {
+        "translation": [
+          0,
+          0,
+          1
+        ],
+        "cells": 78,
+        "directed_Ls": 286,
+        "outside_host_Ls": 78
+      }
+    ]
+  },
+  "lower_counters": [
+    {
+      "floor": 0,
+      "assignments_enumerated": 16,
+      "accepted_flag_words": 16
+    },
+    {
+      "floor": 2,
+      "assignments_enumerated": 4096,
+      "accepted_flag_words": 11
+    }
+  ],
+  "small_parent_control": {
+    "n": 5,
+    "colors": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      0,
+      0,
+      2,
+      1
+    ],
+    "rainbow_count": 2,
+    "facet_rainbow_counts": [
+      1,
+      1,
+      1
+    ],
+    "positive_floor": 1,
+    "negative_floor": 2
+  }
+}
