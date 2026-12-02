@@ -1,0 +1,9 @@
+{
+  "solver.py": true,
+  "verifier.py": true,
+  "repair.py": true,
+  "hs_repair.py": true,
+  "benchmark.py": true,
+  "extension_benchmark.py": true,
+  "inputs/paper20.json": true
+}

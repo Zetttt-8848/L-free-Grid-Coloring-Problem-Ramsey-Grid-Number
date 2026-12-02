@@ -1,0 +1,31 @@
+{
+  "status": "TIMEOUT",
+  "grid": null,
+  "process_seconds": 4.029018000001088,
+  "wall_limit_seconds": 4.0,
+  "argv": [
+    "C:\\Users\\ZhuanZ\\anaconda3\\python.exe",
+    "-X",
+    "utf8",
+    "C:\\WFLA\\College Applications\\Application Essays\\Activities\\Geology\\lfree_sat\\solver.py",
+    "--n",
+    "20",
+    "--solver",
+    "g4",
+    "--order",
+    "row",
+    "--seed",
+    "0",
+    "--budget-conflicts",
+    "20000",
+    "--output",
+    "C:\\WFLA\\College Applications\\Application Essays\\Activities\\Geology\\lfree_sat\\results\\scout01\\n20_g4_degree_s0.json",
+    "--order",
+    "degree"
+  ],
+  "n": 20,
+  "k": 3,
+  "variant": "degree",
+  "seed": 0,
+  "solver": "g4"
+}

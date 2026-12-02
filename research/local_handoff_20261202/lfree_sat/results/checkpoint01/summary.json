@@ -1,0 +1,77 @@
+{
+  "rows": [
+    {
+      "kind": "old",
+      "repeat": 2,
+      "process_seconds": 10.50241530011408,
+      "elapsed_seconds": 10.072854099911638,
+      "core_count": 300,
+      "solve_seconds": 0.08192209945991635,
+      "hitman_seconds": 0.358548199175857,
+      "trace_matches": true
+    },
+    {
+      "kind": "throttled",
+      "repeat": 2,
+      "process_seconds": 0.7131808999693021,
+      "elapsed_seconds": 0.4231834999518469,
+      "core_count": 300,
+      "solve_seconds": 0.03964499884750694,
+      "hitman_seconds": 0.2617048997199163,
+      "trace_matches": true
+    },
+    {
+      "kind": "throttled",
+      "repeat": 0,
+      "process_seconds": 0.7515342000406235,
+      "elapsed_seconds": 0.3304507000138983,
+      "core_count": 300,
+      "solve_seconds": 0.025754699599929154,
+      "hitman_seconds": 0.20982400083448738,
+      "trace_matches": true
+    },
+    {
+      "kind": "old",
+      "repeat": 1,
+      "process_seconds": 9.745903500006534,
+      "elapsed_seconds": 9.397435200051405,
+      "core_count": 300,
+      "solve_seconds": 0.06621919968165457,
+      "hitman_seconds": 0.34409240051172674,
+      "trace_matches": true
+    },
+    {
+      "kind": "old",
+      "repeat": 0,
+      "process_seconds": 8.430181599920616,
+      "elapsed_seconds": 8.176223900052719,
+      "core_count": 300,
+      "solve_seconds": 0.06124989956151694,
+      "hitman_seconds": 0.2965788001893088,
+      "trace_matches": true
+    },
+    {
+      "kind": "throttled",
+      "repeat": 1,
+      "process_seconds": 0.5892730000196025,
+      "elapsed_seconds": 0.31559090001974255,
+      "core_count": 300,
+      "solve_seconds": 0.02565990062430501,
+      "hitman_seconds": 0.19506519997958094,
+      "trace_matches": true
+    }
+  ],
+  "source_hashes": {
+    "hs_repair.py": "a6cbdccdc2471fef8aefcfe51c62db36edba1d944bd97ceb20aee471b9b971e8",
+    "repair.py": "9bf1606f7619443536f473c7aa1ad97358bf539736c1638df7d31d905baba064",
+    "solver.py": "3458ea55c1de84810c47ed90239dbdb37e1567792f42e5ec166f136d3b279592",
+    "checkpoint_benchmark.py": "34692a32b2b6bcc5b584df14b56e2dd5e5d56d77b4659450847096e34a454907",
+    "benchmark.py": "fc864fa9c3c72cf71eaf7d55ddb146ab28b3a88ce6f20e6b576e232ea9b94318",
+    "results/candidate01/source/hs_repair.py": "a739a09976ba008205aea28a90e98cde621f777c41f44f83714449d96677b277",
+    "results/candidate01/source/repair.py": "9bf1606f7619443536f473c7aa1ad97358bf539736c1638df7d31d905baba064",
+    "results/candidate01/source/solver.py": "3458ea55c1de84810c47ed90239dbdb37e1567792f42e5ec166f136d3b279592",
+    "results/local_holdout01/n21_s5_w1000.json": "8683b0402552e91fba332e0fabb14cfff925bfce7cf4d3ff2c6cd13b21538fda"
+  },
+  "sources_unchanged": true,
+  "scope": "Same 300 search rounds; measures recording overhead only"
+}

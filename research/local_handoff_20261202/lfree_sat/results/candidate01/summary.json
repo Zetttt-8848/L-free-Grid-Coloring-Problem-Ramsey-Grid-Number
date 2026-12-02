@@ -1,0 +1,123 @@
+{
+  "rows": [
+    {
+      "source_candidate": "results/local_holdout01/n21_s7_w1000.json",
+      "source_violations": 2,
+      "method": "random",
+      "status": "TIMEOUT",
+      "process_seconds": 12.019153599976562,
+      "remaining_frozen": 38,
+      "hitting_set_size": null,
+      "core_count": null,
+      "rounds_completed": 54,
+      "conflicts_last_checkpoint": 199458
+    },
+    {
+      "source_candidate": "results/local_holdout01/n21_s5_w1000.json",
+      "source_violations": 2,
+      "method": "phase",
+      "status": "TIMEOUT",
+      "process_seconds": 12.032560900086537,
+      "remaining_frozen": null,
+      "hitting_set_size": null,
+      "core_count": null,
+      "rounds_completed": 0,
+      "conflicts_last_checkpoint": null
+    },
+    {
+      "source_candidate": "results/local_holdout01/n21_s7_w1000.json",
+      "source_violations": 2,
+      "method": "blocked",
+      "status": "TIMEOUT",
+      "process_seconds": 12.017766400007531,
+      "remaining_frozen": 36,
+      "hitting_set_size": null,
+      "core_count": null,
+      "rounds_completed": 57,
+      "conflicts_last_checkpoint": 280433
+    },
+    {
+      "source_candidate": "results/local_holdout01/n21_s5_w1000.json",
+      "source_violations": 2,
+      "method": "random",
+      "status": "TIMEOUT",
+      "process_seconds": 12.031648400006816,
+      "remaining_frozen": 30,
+      "hitting_set_size": null,
+      "core_count": null,
+      "rounds_completed": 57,
+      "conflicts_last_checkpoint": 273705
+    },
+    {
+      "source_candidate": "results/local_holdout01/n21_s7_w1000.json",
+      "source_violations": 2,
+      "method": "phase",
+      "status": "TIMEOUT",
+      "process_seconds": 12.026437899912708,
+      "remaining_frozen": null,
+      "hitting_set_size": null,
+      "core_count": null,
+      "rounds_completed": 0,
+      "conflicts_last_checkpoint": null
+    },
+    {
+      "source_candidate": "results/local_holdout01/n21_s7_w1000.json",
+      "source_violations": 2,
+      "method": "hs",
+      "status": "TIMEOUT",
+      "process_seconds": 12.028149600024335,
+      "remaining_frozen": 438,
+      "hitting_set_size": 3,
+      "core_count": 363,
+      "rounds_completed": 363,
+      "conflicts_last_checkpoint": 28
+    },
+    {
+      "source_candidate": "results/local_holdout01/n21_s5_w1000.json",
+      "source_violations": 2,
+      "method": "blocked",
+      "status": "TIMEOUT",
+      "process_seconds": 12.028926400002092,
+      "remaining_frozen": 26,
+      "hitting_set_size": null,
+      "core_count": null,
+      "rounds_completed": 54,
+      "conflicts_last_checkpoint": 313388
+    },
+    {
+      "source_candidate": "results/local_holdout01/n21_s5_w1000.json",
+      "source_violations": 2,
+      "method": "hs",
+      "status": "TIMEOUT",
+      "process_seconds": 12.023752500070259,
+      "remaining_frozen": 438,
+      "hitting_set_size": 3,
+      "core_count": 355,
+      "rounds_completed": 355,
+      "conflicts_last_checkpoint": 22
+    }
+  ],
+  "source_hashes": {
+    "solver.py": "3458ea55c1de84810c47ed90239dbdb37e1567792f42e5ec166f136d3b279592",
+    "repair.py": "9bf1606f7619443536f473c7aa1ad97358bf539736c1638df7d31d905baba064",
+    "hs_repair.py": "a739a09976ba008205aea28a90e98cde621f777c41f44f83714449d96677b277",
+    "verifier.py": "03050532c99e369113da29dcf933a34ed700fedbdf80e6ad7b262c0b747fc4e5",
+    "benchmark.py": "616e100622657b0ddcea266e406e6823f4f0aa0b1edfcc016c7fa3e57514a5b5",
+    "candidate_benchmark.py": "ec0c9753453c1aa3b45bd5aaacbcd58e5b97a1a03b7b025c2fb7aa1e7b712700",
+    "results/local_holdout01/n21_s5_w1000.json": "8683b0402552e91fba332e0fabb14cfff925bfce7cf4d3ff2c6cd13b21538fda",
+    "results/local_holdout01/n21_s7_w1000.json": "3de8f10a26b9af60cc79a77443193e035a1db840146564f16efb6385023f732a"
+  },
+  "sources_unchanged": true,
+  "wall_limit_seconds": 12.0,
+  "scope": "Exploratory frontier repair of selected near-solutions",
+  "argv": [
+    "candidate_benchmark.py",
+    "--inputs",
+    "results/local_holdout01/n21_s5_w1000.json",
+    "results/local_holdout01/n21_s7_w1000.json",
+    "--seconds",
+    "12",
+    "--run-id",
+    "candidate01"
+  ]
+}

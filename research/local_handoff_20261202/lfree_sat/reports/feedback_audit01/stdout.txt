@@ -1,0 +1,1 @@
+{"verdict": "PASS: saved residuals, source/witness integrity, core entailment and trace accounting", "workers_checked": 39, "stored_cores": 47181, "unique_core_entailments_checked": 46889, "valid_witnesses_checked": 3, "new_21_grid_found": false}

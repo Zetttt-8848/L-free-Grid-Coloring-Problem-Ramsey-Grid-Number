@@ -1,0 +1,2936 @@
+[
+  {
+    "group": "sat",
+    "source": "lfree_sat/archive_sources.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/archive_sources.py",
+    "bytes": 1514
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/benchmark.py",
+    "bytes": 7375
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/candidate_benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/candidate_benchmark.py",
+    "bytes": 4193
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/checkpoint_benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/checkpoint_benchmark.py",
+    "bytes": 2606
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/core_feedback.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/core_feedback.py",
+    "bytes": 9739
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/core_feedback_fast.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/core_feedback_fast.py",
+    "bytes": 11935
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/evidence_audit.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/evidence_audit.py",
+    "bytes": 4720
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/extension_benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/extension_benchmark.py",
+    "bytes": 6017
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/feedback_benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/feedback_benchmark.py",
+    "bytes": 6451
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/feedback_evidence_audit.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/feedback_evidence_audit.py",
+    "bytes": 20198
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/guided_search.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/guided_search.py",
+    "bytes": 16188
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/hs_repair.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/hs_repair.py",
+    "bytes": 16312
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/inputs/paper-page13.png",
+    "destination": "research/local_handoff_20261202/lfree_sat/inputs/paper-page13.png",
+    "bytes": 97732
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/inputs/paper20.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/inputs/paper20.json",
+    "bytes": 4910
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/local_benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/local_benchmark.py",
+    "bytes": 2515
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/local_search.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/local_search.py",
+    "bytes": 13348
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/property.md",
+    "destination": "research/local_handoff_20261202/lfree_sat/property.md",
+    "bytes": 5469
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/README.md",
+    "destination": "research/local_handoff_20261202/lfree_sat/README.md",
+    "bytes": 6261
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/repair.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/repair.py",
+    "bytes": 17403
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/reports/audit01/manifest.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/reports/audit01/manifest.json",
+    "bytes": 81784
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/reports/audit01/stdout.txt",
+    "destination": "research/local_handoff_20261202/lfree_sat/reports/audit01/stdout.txt",
+    "bytes": 488
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/reports/audit01/verification.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/reports/audit01/verification.json",
+    "bytes": 88156
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/reports/audit01-contract.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/reports/audit01-contract.json",
+    "bytes": 24075
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/reports/feedback_audit01/manifest.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/reports/feedback_audit01/manifest.json",
+    "bytes": 38270
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/reports/feedback_audit01/stdout.txt",
+    "destination": "research/local_handoff_20261202/lfree_sat/reports/feedback_audit01/stdout.txt",
+    "bytes": 248
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/reports/feedback_audit01/verification.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/reports/feedback_audit01/verification.json",
+    "bytes": 39749
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/reports/feedback_audit01-contract.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/reports/feedback_audit01-contract.json",
+    "bytes": 12035
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/reports/phase1.md",
+    "destination": "research/local_handoff_20261202/lfree_sat/reports/phase1.md",
+    "bytes": 13342
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/reports/phase2.md",
+    "destination": "research/local_handoff_20261202/lfree_sat/reports/phase2.md",
+    "bytes": 11408
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/requirements.txt",
+    "destination": "research/local_handoff_20261202/lfree_sat/requirements.txt",
+    "bytes": 22
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate01/n21_s5_w1000_blocked.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate01/n21_s5_w1000_blocked.json",
+    "bytes": 185932
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate01/n21_s5_w1000_hs.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate01/n21_s5_w1000_hs.json",
+    "bytes": 1446190
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate01/n21_s5_w1000_phase.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate01/n21_s5_w1000_phase.json",
+    "bytes": 862
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate01/n21_s5_w1000_random.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate01/n21_s5_w1000_random.json",
+    "bytes": 190719
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate01/n21_s7_w1000_blocked.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate01/n21_s7_w1000_blocked.json",
+    "bytes": 181824
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate01/n21_s7_w1000_hs.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate01/n21_s7_w1000_hs.json",
+    "bytes": 1465390
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate01/n21_s7_w1000_phase.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate01/n21_s7_w1000_phase.json",
+    "bytes": 862
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate01/n21_s7_w1000_random.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate01/n21_s7_w1000_random.json",
+    "bytes": 193980
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate01/source/benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate01/source/benchmark.py",
+    "bytes": 5800
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate01/source/candidate_benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate01/source/candidate_benchmark.py",
+    "bytes": 4022
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate01/source/hs_repair.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate01/source/hs_repair.py",
+    "bytes": 12429
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate01/source/repair.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate01/source/repair.py",
+    "bytes": 17403
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate01/source/results/local_holdout01/n21_s5_w1000.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate01/source/results/local_holdout01/n21_s5_w1000.json",
+    "bytes": 103418
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate01/source/results/local_holdout01/n21_s7_w1000.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate01/source/results/local_holdout01/n21_s7_w1000.json",
+    "bytes": 103746
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate01/source/solver.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate01/source/solver.py",
+    "bytes": 7197
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate01/source/verifier.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate01/source/verifier.py",
+    "bytes": 6051
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate01/source_verification.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate01/source_verification.json",
+    "bytes": 264
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate01/summary.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate01/summary.json",
+    "bytes": 4234
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate02/n21_s5_w1000_hs.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate02/n21_s5_w1000_hs.json",
+    "bytes": 8561670
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate02/n21_s5_w1000_hs.trace.jsonl",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate02/n21_s5_w1000_hs.trace.jsonl",
+    "bytes": 1908373
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate02/n21_s7_w1000_hs.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate02/n21_s7_w1000_hs.json",
+    "bytes": 6741390
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate02/n21_s7_w1000_hs.trace.jsonl",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate02/n21_s7_w1000_hs.trace.jsonl",
+    "bytes": 1498410
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate02/source/benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate02/source/benchmark.py",
+    "bytes": 7234
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate02/source/candidate_benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate02/source/candidate_benchmark.py",
+    "bytes": 4084
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate02/source/hs_repair.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate02/source/hs_repair.py",
+    "bytes": 14967
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate02/source/repair.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate02/source/repair.py",
+    "bytes": 17403
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate02/source/results/local_holdout01/n21_s5_w1000.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate02/source/results/local_holdout01/n21_s5_w1000.json",
+    "bytes": 103418
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate02/source/results/local_holdout01/n21_s7_w1000.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate02/source/results/local_holdout01/n21_s7_w1000.json",
+    "bytes": 103746
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate02/source/solver.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate02/source/solver.py",
+    "bytes": 7197
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate02/source/verifier.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate02/source/verifier.py",
+    "bytes": 6051
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate02/source_verification.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate02/source_verification.json",
+    "bytes": 264
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/candidate02/summary.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/candidate02/summary.json",
+    "bytes": 1995
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/checkpoint01/old_0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/checkpoint01/old_0.json",
+    "bytes": 1187273
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/checkpoint01/old_1.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/checkpoint01/old_1.json",
+    "bytes": 1187255
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/checkpoint01/old_2.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/checkpoint01/old_2.json",
+    "bytes": 1187212
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/checkpoint01/source/benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/checkpoint01/source/benchmark.py",
+    "bytes": 7234
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/checkpoint01/source/checkpoint_benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/checkpoint01/source/checkpoint_benchmark.py",
+    "bytes": 2606
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/checkpoint01/source/hs_repair.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/checkpoint01/source/hs_repair.py",
+    "bytes": 14967
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/checkpoint01/source/repair.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/checkpoint01/source/repair.py",
+    "bytes": 17403
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/checkpoint01/source/results/candidate01/source/hs_repair.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/checkpoint01/source/results/candidate01/source/hs_repair.py",
+    "bytes": 12429
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/checkpoint01/source/results/candidate01/source/repair.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/checkpoint01/source/results/candidate01/source/repair.py",
+    "bytes": 17403
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/checkpoint01/source/results/candidate01/source/solver.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/checkpoint01/source/results/candidate01/source/solver.py",
+    "bytes": 7197
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/checkpoint01/source/results/local_holdout01/n21_s5_w1000.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/checkpoint01/source/results/local_holdout01/n21_s5_w1000.json",
+    "bytes": 103418
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/checkpoint01/source/solver.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/checkpoint01/source/solver.py",
+    "bytes": 7197
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/checkpoint01/source_verification.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/checkpoint01/source_verification.json",
+    "bytes": 337
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/checkpoint01/summary.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/checkpoint01/summary.json",
+    "bytes": 2841
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/checkpoint01/throttled_0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/checkpoint01/throttled_0.json",
+    "bytes": 1187715
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/checkpoint01/throttled_0.trace.jsonl",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/checkpoint01/throttled_0.trace.jsonl",
+    "bytes": 282518
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/checkpoint01/throttled_1.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/checkpoint01/throttled_1.json",
+    "bytes": 1187731
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/checkpoint01/throttled_1.trace.jsonl",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/checkpoint01/throttled_1.trace.jsonl",
+    "bytes": 282533
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/checkpoint01/throttled_2.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/checkpoint01/throttled_2.json",
+    "bytes": 1187786
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/checkpoint01/throttled_2.trace.jsonl",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/checkpoint01/throttled_2.trace.jsonl",
+    "bytes": 282591
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_blocked_bottom_left_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_blocked_bottom_left_s0.json",
+    "bytes": 147074
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_blocked_bottom_right_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_blocked_bottom_right_s0.json",
+    "bytes": 144469
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_blocked_top_left_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_blocked_top_left_s0.json",
+    "bytes": 7121
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_blocked_top_left_s0.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_blocked_top_left_s0.witness.json",
+    "bytes": 4601
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_blocked_top_right_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_blocked_top_right_s0.json",
+    "bytes": 136623
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_hs_bottom_left_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_hs_bottom_left_s0.json",
+    "bytes": 1052534
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_hs_bottom_right_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_hs_bottom_right_s0.json",
+    "bytes": 948101
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_hs_top_left_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_hs_top_left_s0.json",
+    "bytes": 7561
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_hs_top_left_s0.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_hs_top_left_s0.witness.json",
+    "bytes": 4596
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_hs_top_right_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_hs_top_right_s0.json",
+    "bytes": 1561689
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_phase_bottom_left_s0.hint.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_phase_bottom_left_s0.hint.json",
+    "bytes": 1250
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_phase_bottom_left_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_phase_bottom_left_s0.json",
+    "bytes": 838
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_phase_bottom_right_s0.hint.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_phase_bottom_right_s0.hint.json",
+    "bytes": 1250
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_phase_bottom_right_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_phase_bottom_right_s0.json",
+    "bytes": 841
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_phase_top_left_s0.hint.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_phase_top_left_s0.hint.json",
+    "bytes": 1250
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_phase_top_left_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_phase_top_left_s0.json",
+    "bytes": 6086
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_phase_top_left_s0.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_phase_top_left_s0.witness.json",
+    "bytes": 4599
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_phase_top_right_s0.hint.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_phase_top_right_s0.hint.json",
+    "bytes": 1250
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_phase_top_right_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_phase_top_right_s0.json",
+    "bytes": 831
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_random_bottom_left_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_random_bottom_left_s0.json",
+    "bytes": 162009
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_random_bottom_right_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_random_bottom_right_s0.json",
+    "bytes": 164116
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_random_top_left_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_random_top_left_s0.json",
+    "bytes": 7119
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_random_top_left_s0.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_random_top_left_s0.witness.json",
+    "bytes": 4600
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/n20_random_top_right_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/n20_random_top_right_s0.json",
+    "bytes": 151926
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/source/benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/source/benchmark.py",
+    "bytes": 5800
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/source/extension_benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/source/extension_benchmark.py",
+    "bytes": 5844
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/source/hs_repair.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/source/hs_repair.py",
+    "bytes": 12429
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/source/inputs/paper20.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/source/inputs/paper20.json",
+    "bytes": 4910
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/source/repair.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/source/repair.py",
+    "bytes": 17403
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/source/solver.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/source/solver.py",
+    "bytes": 7197
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/source/verifier.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/source/verifier.py",
+    "bytes": 6051
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/source19.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/source19.json",
+    "bytes": 4072
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/source_verification.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/source_verification.json",
+    "bytes": 188
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension01/summary.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension01/summary.json",
+    "bytes": 6132
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/n20_hs_bottom_left_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/n20_hs_bottom_left_s0.json",
+    "bytes": 8740450
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/n20_hs_bottom_left_s0.trace.jsonl",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/n20_hs_bottom_left_s0.trace.jsonl",
+    "bytes": 2084171
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/n20_hs_bottom_right_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/n20_hs_bottom_right_s0.json",
+    "bytes": 8129080
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/n20_hs_bottom_right_s0.trace.jsonl",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/n20_hs_bottom_right_s0.trace.jsonl",
+    "bytes": 2007778
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/n20_hs_greedy_bottom_left_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/n20_hs_greedy_bottom_left_s0.json",
+    "bytes": 3637786
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/n20_hs_greedy_bottom_left_s0.trace.jsonl",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/n20_hs_greedy_bottom_left_s0.trace.jsonl",
+    "bytes": 936706
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/n20_hs_greedy_bottom_right_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/n20_hs_greedy_bottom_right_s0.json",
+    "bytes": 3480020
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/n20_hs_greedy_bottom_right_s0.trace.jsonl",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/n20_hs_greedy_bottom_right_s0.trace.jsonl",
+    "bytes": 913430
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/n20_hs_greedy_top_left_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/n20_hs_greedy_top_left_s0.json",
+    "bytes": 8243
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/n20_hs_greedy_top_left_s0.trace.jsonl",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/n20_hs_greedy_top_left_s0.trace.jsonl",
+    "bytes": 492
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/n20_hs_greedy_top_left_s0.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/n20_hs_greedy_top_left_s0.witness.json",
+    "bytes": 4603
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/n20_hs_greedy_top_right_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/n20_hs_greedy_top_right_s0.json",
+    "bytes": 4959215
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/n20_hs_greedy_top_right_s0.trace.jsonl",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/n20_hs_greedy_top_right_s0.trace.jsonl",
+    "bytes": 956094
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/n20_hs_top_left_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/n20_hs_top_left_s0.json",
+    "bytes": 8180
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/n20_hs_top_left_s0.trace.jsonl",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/n20_hs_top_left_s0.trace.jsonl",
+    "bytes": 492
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/n20_hs_top_left_s0.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/n20_hs_top_left_s0.witness.json",
+    "bytes": 4596
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/n20_hs_top_right_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/n20_hs_top_right_s0.json",
+    "bytes": 8232249
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/n20_hs_top_right_s0.trace.jsonl",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/n20_hs_top_right_s0.trace.jsonl",
+    "bytes": 1626317
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/source/benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/source/benchmark.py",
+    "bytes": 7375
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/source/extension_benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/source/extension_benchmark.py",
+    "bytes": 6017
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/source/hs_repair.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/source/hs_repair.py",
+    "bytes": 16312
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/source/inputs/paper20.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/source/inputs/paper20.json",
+    "bytes": 4910
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/source/repair.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/source/repair.py",
+    "bytes": 17403
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/source/solver.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/source/solver.py",
+    "bytes": 7197
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/source/verifier.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/source/verifier.py",
+    "bytes": 6051
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/source19.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/source19.json",
+    "bytes": 4072
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/source_verification.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/source_verification.json",
+    "bytes": 188
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/extension02/summary.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/extension02/summary.json",
+    "bytes": 3666
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/n21_s10_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/n21_s10_feedback.json",
+    "bytes": 511577
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/n21_s10_local.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/n21_s10_local.json",
+    "bytes": 42961
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/n21_s10_no_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/n21_s10_no_feedback.json",
+    "bytes": 896245
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/n21_s11_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/n21_s11_feedback.json",
+    "bytes": 422738
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/n21_s11_local.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/n21_s11_local.json",
+    "bytes": 41603
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/n21_s11_no_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/n21_s11_no_feedback.json",
+    "bytes": 1095466
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/n21_s12_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/n21_s12_feedback.json",
+    "bytes": 459887
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/n21_s12_local.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/n21_s12_local.json",
+    "bytes": 42059
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/n21_s12_no_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/n21_s12_no_feedback.json",
+    "bytes": 976649
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/n21_s13_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/n21_s13_feedback.json",
+    "bytes": 483985
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/n21_s13_local.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/n21_s13_local.json",
+    "bytes": 41664
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/n21_s13_no_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/n21_s13_no_feedback.json",
+    "bytes": 1084732
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/source/benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/source/benchmark.py",
+    "bytes": 7375
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/source/core_feedback.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/source/core_feedback.py",
+    "bytes": 9739
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/source/feedback_benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/source/feedback_benchmark.py",
+    "bytes": 6339
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/source/guided_search.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/source/guided_search.py",
+    "bytes": 15953
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/source/input_s10.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/source/input_s10.json",
+    "bytes": 1379
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/source/input_s11.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/source/input_s11.json",
+    "bytes": 1379
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/source/input_s12.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/source/input_s12.json",
+    "bytes": 1379
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/source/input_s13.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/source/input_s13.json",
+    "bytes": 1379
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/source/local_search.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/source/local_search.py",
+    "bytes": 13348
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/source/solver.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/source/solver.py",
+    "bytes": 7197
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/source/verifier.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/source/verifier.py",
+    "bytes": 6051
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/summary.csv",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/summary.csv",
+    "bytes": 2185
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension01/summary.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension01/summary.json",
+    "bytes": 9953
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/n21_s14_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/n21_s14_feedback.json",
+    "bytes": 998229
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/n21_s14_local.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/n21_s14_local.json",
+    "bytes": 59341
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/n21_s14_no_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/n21_s14_no_feedback.json",
+    "bytes": 1853336
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/n21_s15_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/n21_s15_feedback.json",
+    "bytes": 895188
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/n21_s15_local.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/n21_s15_local.json",
+    "bytes": 58898
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/n21_s15_no_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/n21_s15_no_feedback.json",
+    "bytes": 1903165
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/n21_s16_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/n21_s16_feedback.json",
+    "bytes": 1033767
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/n21_s16_local.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/n21_s16_local.json",
+    "bytes": 60312
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/n21_s16_no_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/n21_s16_no_feedback.json",
+    "bytes": 1999439
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/n21_s17_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/n21_s17_feedback.json",
+    "bytes": 1021200
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/n21_s17_local.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/n21_s17_local.json",
+    "bytes": 58554
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/n21_s17_no_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/n21_s17_no_feedback.json",
+    "bytes": 1820921
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/source/benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/source/benchmark.py",
+    "bytes": 7375
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/source/core_feedback.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/source/core_feedback.py",
+    "bytes": 9739
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/source/core_feedback_fast.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/source/core_feedback_fast.py",
+    "bytes": 11935
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/source/feedback_benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/source/feedback_benchmark.py",
+    "bytes": 6451
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/source/guided_search.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/source/guided_search.py",
+    "bytes": 16188
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/source/input_s14.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/source/input_s14.json",
+    "bytes": 1379
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/source/input_s15.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/source/input_s15.json",
+    "bytes": 1379
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/source/input_s16.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/source/input_s16.json",
+    "bytes": 1379
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/source/input_s17.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/source/input_s17.json",
+    "bytes": 1379
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/source/local_search.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/source/local_search.py",
+    "bytes": 13348
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/source/solver.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/source/solver.py",
+    "bytes": 7197
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/source/verifier.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/source/verifier.py",
+    "bytes": 6051
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/summary.csv",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/summary.csv",
+    "bytes": 2207
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_extension02/summary.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_extension02/summary.json",
+    "bytes": 10102
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_frontier01/n21_s5_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_frontier01/n21_s5_feedback.json",
+    "bytes": 839160
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_frontier01/n21_s5_local.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_frontier01/n21_s5_local.json",
+    "bytes": 58661
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_frontier01/n21_s5_no_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_frontier01/n21_s5_no_feedback.json",
+    "bytes": 1976632
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_frontier01/n21_s7_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_frontier01/n21_s7_feedback.json",
+    "bytes": 930546
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_frontier01/n21_s7_local.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_frontier01/n21_s7_local.json",
+    "bytes": 56822
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_frontier01/n21_s7_no_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_frontier01/n21_s7_no_feedback.json",
+    "bytes": 1904203
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_frontier01/source/benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_frontier01/source/benchmark.py",
+    "bytes": 7375
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_frontier01/source/core_feedback.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_frontier01/source/core_feedback.py",
+    "bytes": 9739
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_frontier01/source/core_feedback_fast.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_frontier01/source/core_feedback_fast.py",
+    "bytes": 11935
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_frontier01/source/feedback_benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_frontier01/source/feedback_benchmark.py",
+    "bytes": 6451
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_frontier01/source/guided_search.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_frontier01/source/guided_search.py",
+    "bytes": 16188
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_frontier01/source/input_s5.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_frontier01/source/input_s5.json",
+    "bytes": 1502
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_frontier01/source/input_s7.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_frontier01/source/input_s7.json",
+    "bytes": 1502
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_frontier01/source/local_search.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_frontier01/source/local_search.py",
+    "bytes": 13348
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_frontier01/source/solver.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_frontier01/source/solver.py",
+    "bytes": 7197
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_frontier01/source/verifier.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_frontier01/source/verifier.py",
+    "bytes": 6051
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_frontier01/summary.csv",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_frontier01/summary.csv",
+    "bytes": 1223
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_frontier01/summary.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_frontier01/summary.json",
+    "bytes": 5886
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_pilot_s5.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_pilot_s5.json",
+    "bytes": 112437
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/n17_s20_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/n17_s20_feedback.json",
+    "bytes": 594694
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/n17_s20_local.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/n17_s20_local.json",
+    "bytes": 51914
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/n17_s20_no_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/n17_s20_no_feedback.json",
+    "bytes": 1649344
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/n17_s21_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/n17_s21_feedback.json",
+    "bytes": 715702
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/n17_s21_local.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/n17_s21_local.json",
+    "bytes": 5021
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/n17_s21_local.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/n17_s21_local.witness.json",
+    "bytes": 3322
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/n17_s21_no_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/n17_s21_no_feedback.json",
+    "bytes": 81594
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/n17_s21_no_feedback.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/n17_s21_no_feedback.witness.json",
+    "bytes": 3328
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/n17_s22_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/n17_s22_feedback.json",
+    "bytes": 670350
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/n17_s22_local.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/n17_s22_local.json",
+    "bytes": 47903
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/n17_s22_local.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/n17_s22_local.witness.json",
+    "bytes": 3322
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/n17_s22_no_feedback.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/n17_s22_no_feedback.json",
+    "bytes": 1325096
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/source/benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/source/benchmark.py",
+    "bytes": 7375
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/source/core_feedback.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/source/core_feedback.py",
+    "bytes": 9739
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/source/core_feedback_fast.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/source/core_feedback_fast.py",
+    "bytes": 11935
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/source/feedback_benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/source/feedback_benchmark.py",
+    "bytes": 6451
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/source/guided_search.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/source/guided_search.py",
+    "bytes": 16188
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/source/input_s20.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/source/input_s20.json",
+    "bytes": 1037
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/source/input_s21.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/source/input_s21.json",
+    "bytes": 1037
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/source/input_s22.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/source/input_s22.json",
+    "bytes": 1037
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/source/local_search.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/source/local_search.py",
+    "bytes": 13348
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/source/solver.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/source/solver.py",
+    "bytes": 7197
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/source/verifier.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/source/verifier.py",
+    "bytes": 6051
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/summary.csv",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/summary.csv",
+    "bytes": 1776
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/feedback_random17/summary.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/feedback_random17/summary.json",
+    "bytes": 8047
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local01/n21_s0_w0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local01/n21_s0_w0.json",
+    "bytes": 13426
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local01/n21_s0_w1000.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local01/n21_s0_w1000.json",
+    "bytes": 18992
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local01/n21_s1_w0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local01/n21_s1_w0.json",
+    "bytes": 11620
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local01/n21_s1_w1000.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local01/n21_s1_w1000.json",
+    "bytes": 16840
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local01/n21_s2_w0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local01/n21_s2_w0.json",
+    "bytes": 11439
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local01/n21_s2_w1000.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local01/n21_s2_w1000.json",
+    "bytes": 17023
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local01/n21_s3_w0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local01/n21_s3_w0.json",
+    "bytes": 11618
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local01/n21_s3_w1000.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local01/n21_s3_w1000.json",
+    "bytes": 17199
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local01/source/benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local01/source/benchmark.py",
+    "bytes": 5206
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local01/source/inputs/paper20.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local01/source/inputs/paper20.json",
+    "bytes": 4910
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local01/source/local_benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local01/source/local_benchmark.py",
+    "bytes": 2515
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local01/source/local_search.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local01/source/local_search.py",
+    "bytes": 13348
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local01/source/verifier.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local01/source/verifier.py",
+    "bytes": 6051
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local01/source_verification.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local01/source_verification.json",
+    "bytes": 143
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local01/summary.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local01/summary.json",
+    "bytes": 2704
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local_holdout01/n21_s4_w0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local_holdout01/n21_s4_w0.json",
+    "bytes": 11991
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local_holdout01/n21_s4_w1000.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local_holdout01/n21_s4_w1000.json",
+    "bytes": 102842
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local_holdout01/n21_s5_w0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local_holdout01/n21_s5_w0.json",
+    "bytes": 12002
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local_holdout01/n21_s5_w1000.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local_holdout01/n21_s5_w1000.json",
+    "bytes": 103418
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local_holdout01/n21_s6_w0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local_holdout01/n21_s6_w0.json",
+    "bytes": 10910
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local_holdout01/n21_s6_w1000.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local_holdout01/n21_s6_w1000.json",
+    "bytes": 102973
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local_holdout01/n21_s7_w0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local_holdout01/n21_s7_w0.json",
+    "bytes": 12362
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local_holdout01/n21_s7_w1000.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local_holdout01/n21_s7_w1000.json",
+    "bytes": 103746
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local_holdout01/source/benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local_holdout01/source/benchmark.py",
+    "bytes": 5206
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local_holdout01/source/inputs/paper20.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local_holdout01/source/inputs/paper20.json",
+    "bytes": 4910
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local_holdout01/source/local_benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local_holdout01/source/local_benchmark.py",
+    "bytes": 2515
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local_holdout01/source/local_search.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local_holdout01/source/local_search.py",
+    "bytes": 13348
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local_holdout01/source/verifier.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local_holdout01/source/verifier.py",
+    "bytes": 6051
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local_holdout01/source_verification.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local_holdout01/source_verification.json",
+    "bytes": 143
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/local_holdout01/summary.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/local_holdout01/summary.json",
+    "bytes": 2746
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_degree_s1.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_degree_s1.json",
+    "bytes": 4437
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_degree_s1.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_degree_s1.witness.json",
+    "bytes": 2972
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_degree_s2.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_degree_s2.json",
+    "bytes": 4435
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_degree_s2.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_degree_s2.witness.json",
+    "bytes": 2972
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_degree_s3.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_degree_s3.json",
+    "bytes": 4437
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_degree_s3.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_degree_s3.witness.json",
+    "bytes": 2972
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_degree_s4.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_degree_s4.json",
+    "bytes": 4436
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_degree_s4.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_degree_s4.witness.json",
+    "bytes": 2972
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_degree_s5.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_degree_s5.json",
+    "bytes": 4437
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_degree_s5.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_degree_s5.witness.json",
+    "bytes": 2972
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_exact_s1.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_exact_s1.json",
+    "bytes": 4403
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_exact_s1.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_exact_s1.witness.json",
+    "bytes": 2971
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_exact_s2.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_exact_s2.json",
+    "bytes": 4404
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_exact_s2.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_exact_s2.witness.json",
+    "bytes": 2971
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_exact_s3.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_exact_s3.json",
+    "bytes": 4404
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_exact_s3.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_exact_s3.witness.json",
+    "bytes": 2971
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_exact_s4.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_exact_s4.json",
+    "bytes": 4405
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_exact_s4.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_exact_s4.witness.json",
+    "bytes": 2971
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_exact_s5.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_exact_s5.json",
+    "bytes": 4404
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_exact_s5.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_exact_s5.witness.json",
+    "bytes": 2971
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_precedence_s1.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_precedence_s1.json",
+    "bytes": 4450
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_precedence_s1.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_precedence_s1.witness.json",
+    "bytes": 2976
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_precedence_s2.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_precedence_s2.json",
+    "bytes": 4450
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_precedence_s2.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_precedence_s2.witness.json",
+    "bytes": 2976
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_precedence_s3.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_precedence_s3.json",
+    "bytes": 4449
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_precedence_s3.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_precedence_s3.witness.json",
+    "bytes": 2976
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_precedence_s4.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_precedence_s4.json",
+    "bytes": 4449
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_precedence_s4.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_precedence_s4.witness.json",
+    "bytes": 2976
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_precedence_s5.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_precedence_s5.json",
+    "bytes": 4449
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_precedence_s5.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_precedence_s5.witness.json",
+    "bytes": 2976
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_weak_s1.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_weak_s1.json",
+    "bytes": 4417
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_weak_s1.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_weak_s1.witness.json",
+    "bytes": 2970
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_weak_s2.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_weak_s2.json",
+    "bytes": 4418
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_weak_s2.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_weak_s2.witness.json",
+    "bytes": 2970
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_weak_s3.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_weak_s3.json",
+    "bytes": 4418
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_weak_s3.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_weak_s3.witness.json",
+    "bytes": 2970
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_weak_s4.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_weak_s4.json",
+    "bytes": 4417
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_weak_s4.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_weak_s4.witness.json",
+    "bytes": 2970
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_weak_s5.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_weak_s5.json",
+    "bytes": 4418
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n16_g4_weak_s5.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n16_g4_weak_s5.witness.json",
+    "bytes": 2970
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_degree_s1.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_degree_s1.json",
+    "bytes": 720
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_degree_s2.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_degree_s2.json",
+    "bytes": 720
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_degree_s3.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_degree_s3.json",
+    "bytes": 720
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_degree_s4.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_degree_s4.json",
+    "bytes": 719
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_degree_s5.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_degree_s5.json",
+    "bytes": 720
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_exact_s1.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_exact_s1.json",
+    "bytes": 686
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_exact_s2.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_exact_s2.json",
+    "bytes": 687
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_exact_s3.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_exact_s3.json",
+    "bytes": 687
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_exact_s4.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_exact_s4.json",
+    "bytes": 687
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_exact_s5.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_exact_s5.json",
+    "bytes": 687
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_precedence_s1.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_precedence_s1.json",
+    "bytes": 730
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_precedence_s2.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_precedence_s2.json",
+    "bytes": 730
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_precedence_s3.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_precedence_s3.json",
+    "bytes": 4793
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_precedence_s3.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_precedence_s3.witness.json",
+    "bytes": 3320
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_precedence_s4.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_precedence_s4.json",
+    "bytes": 730
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_precedence_s5.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_precedence_s5.json",
+    "bytes": 730
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_weak_s1.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_weak_s1.json",
+    "bytes": 700
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_weak_s2.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_weak_s2.json",
+    "bytes": 700
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_weak_s3.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_weak_s3.json",
+    "bytes": 700
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_weak_s4.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_weak_s4.json",
+    "bytes": 699
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n17_g4_weak_s5.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n17_g4_weak_s5.json",
+    "bytes": 700
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n18_g4_degree_s1.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n18_g4_degree_s1.json",
+    "bytes": 720
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n18_g4_degree_s2.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n18_g4_degree_s2.json",
+    "bytes": 720
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n18_g4_degree_s3.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n18_g4_degree_s3.json",
+    "bytes": 720
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n18_g4_degree_s4.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n18_g4_degree_s4.json",
+    "bytes": 720
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n18_g4_degree_s5.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n18_g4_degree_s5.json",
+    "bytes": 720
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n18_g4_exact_s1.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n18_g4_exact_s1.json",
+    "bytes": 687
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n18_g4_exact_s2.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n18_g4_exact_s2.json",
+    "bytes": 687
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n18_g4_exact_s3.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n18_g4_exact_s3.json",
+    "bytes": 687
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n18_g4_exact_s4.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n18_g4_exact_s4.json",
+    "bytes": 687
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n18_g4_exact_s5.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n18_g4_exact_s5.json",
+    "bytes": 687
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n18_g4_precedence_s1.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n18_g4_precedence_s1.json",
+    "bytes": 730
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n18_g4_precedence_s2.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n18_g4_precedence_s2.json",
+    "bytes": 730
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n18_g4_precedence_s3.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n18_g4_precedence_s3.json",
+    "bytes": 730
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n18_g4_precedence_s4.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n18_g4_precedence_s4.json",
+    "bytes": 730
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n18_g4_precedence_s5.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n18_g4_precedence_s5.json",
+    "bytes": 730
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n18_g4_weak_s1.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n18_g4_weak_s1.json",
+    "bytes": 700
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n18_g4_weak_s2.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n18_g4_weak_s2.json",
+    "bytes": 699
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n18_g4_weak_s3.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n18_g4_weak_s3.json",
+    "bytes": 700
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n18_g4_weak_s4.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n18_g4_weak_s4.json",
+    "bytes": 700
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/n18_g4_weak_s5.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/n18_g4_weak_s5.json",
+    "bytes": 700
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/source/benchmark.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/source/benchmark.py",
+    "bytes": 5206
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/source/repair.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/source/repair.py",
+    "bytes": 13309
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/source/solver.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/source/solver.py",
+    "bytes": 7028
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/source/verifier.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/source/verifier.py",
+    "bytes": 6051
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/source_verification.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/source_verification.json",
+    "bytes": 96
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/summary.csv",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/summary.csv",
+    "bytes": 3998
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/paired01/summary.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/paired01/summary.json",
+    "bytes": 20757
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n16_cadical195_degree_precedence_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n16_cadical195_degree_precedence_s0.json",
+    "bytes": 1398
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n16_cadical195_degree_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n16_cadical195_degree_s0.json",
+    "bytes": 1339
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n16_cadical195_exact_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n16_cadical195_exact_s0.json",
+    "bytes": 1302
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n16_cadical195_precedence_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n16_cadical195_precedence_s0.json",
+    "bytes": 1349
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n16_cadical195_weak_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n16_cadical195_weak_s0.json",
+    "bytes": 1316
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n16_g4_degree_precedence_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n16_g4_degree_precedence_s0.json",
+    "bytes": 4405
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n16_g4_degree_precedence_s0.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n16_g4_degree_precedence_s0.witness.json",
+    "bytes": 2982
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n16_g4_degree_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n16_g4_degree_s0.json",
+    "bytes": 4347
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n16_g4_degree_s0.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n16_g4_degree_s0.witness.json",
+    "bytes": 2971
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n16_g4_exact_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n16_g4_exact_s0.json",
+    "bytes": 4313
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n16_g4_exact_s0.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n16_g4_exact_s0.witness.json",
+    "bytes": 2970
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n16_g4_precedence_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n16_g4_precedence_s0.json",
+    "bytes": 4358
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n16_g4_precedence_s0.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n16_g4_precedence_s0.witness.json",
+    "bytes": 2975
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n16_g4_weak_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n16_g4_weak_s0.json",
+    "bytes": 4325
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n16_g4_weak_s0.witness.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n16_g4_weak_s0.witness.json",
+    "bytes": 2969
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n18_cadical195_degree_precedence_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n18_cadical195_degree_precedence_s0.json",
+    "bytes": 1395
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n18_cadical195_degree_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n18_cadical195_degree_s0.json",
+    "bytes": 1339
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n18_cadical195_exact_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n18_cadical195_exact_s0.json",
+    "bytes": 1301
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n18_cadical195_precedence_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n18_cadical195_precedence_s0.json",
+    "bytes": 1351
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n18_cadical195_weak_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n18_cadical195_weak_s0.json",
+    "bytes": 1316
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n18_g4_degree_precedence_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n18_g4_degree_precedence_s0.json",
+    "bytes": 768
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n18_g4_degree_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n18_g4_degree_s0.json",
+    "bytes": 713
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n18_g4_exact_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n18_g4_exact_s0.json",
+    "bytes": 680
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n18_g4_precedence_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n18_g4_precedence_s0.json",
+    "bytes": 723
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n18_g4_weak_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n18_g4_weak_s0.json",
+    "bytes": 693
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n20_cadical195_degree_precedence_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n20_cadical195_degree_precedence_s0.json",
+    "bytes": 1395
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n20_cadical195_degree_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n20_cadical195_degree_s0.json",
+    "bytes": 1340
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n20_cadical195_exact_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n20_cadical195_exact_s0.json",
+    "bytes": 1302
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n20_cadical195_precedence_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n20_cadical195_precedence_s0.json",
+    "bytes": 1349
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n20_cadical195_weak_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n20_cadical195_weak_s0.json",
+    "bytes": 1316
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n20_g4_degree_precedence_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n20_g4_degree_precedence_s0.json",
+    "bytes": 768
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n20_g4_degree_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n20_g4_degree_s0.json",
+    "bytes": 713
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n20_g4_exact_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n20_g4_exact_s0.json",
+    "bytes": 680
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n20_g4_precedence_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n20_g4_precedence_s0.json",
+    "bytes": 724
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/n20_g4_weak_s0.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/n20_g4_weak_s0.json",
+    "bytes": 693
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/summary.csv",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/summary.csv",
+    "bytes": 2769
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/results/scout01/summary.json",
+    "destination": "research/local_handoff_20261202/lfree_sat/results/scout01/summary.json",
+    "bytes": 11583
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/run_audit.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/run_audit.py",
+    "bytes": 2806
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/run_feedback_audit.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/run_feedback_audit.py",
+    "bytes": 2969
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/solver.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/solver.py",
+    "bytes": 7197
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/tests/test_blocked.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/tests/test_blocked.py",
+    "bytes": 5592
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/tests/test_checkpoint.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/tests/test_checkpoint.py",
+    "bytes": 7499
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/tests/test_core_feedback.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/tests/test_core_feedback.py",
+    "bytes": 7240
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/tests/test_core_feedback_fast.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/tests/test_core_feedback_fast.py",
+    "bytes": 7685
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/tests/test_encoding.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/tests/test_encoding.py",
+    "bytes": 9614
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/tests/test_feedback_evidence_audit.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/tests/test_feedback_evidence_audit.py",
+    "bytes": 6667
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/tests/test_guided_search.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/tests/test_guided_search.py",
+    "bytes": 10774
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/tests/test_recovery.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/tests/test_recovery.py",
+    "bytes": 6899
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/tests/test_repair.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/tests/test_repair.py",
+    "bytes": 9681
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/tests/test_strategies.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/tests/test_strategies.py",
+    "bytes": 1390
+  },
+  {
+    "group": "sat",
+    "source": "lfree_sat/verifier.py",
+    "destination": "research/local_handoff_20261202/lfree_sat/verifier.py",
+    "bytes": 6051
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T15_B16_bichromatic.cnf",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T15_B16_bichromatic.cnf",
+    "bytes": 620719
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T15_B16_bichromatic_variables.json",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T15_B16_bichromatic_variables.json",
+    "bytes": 181774
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T15_B16_rainbow.cnf",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T15_B16_rainbow.cnf",
+    "bytes": 620692
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T15_B16_rainbow_variables.json",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T15_B16_rainbow_variables.json",
+    "bytes": 181770
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T4_B-1_bichromatic.cnf",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T4_B-1_bichromatic.cnf",
+    "bytes": 1262
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T4_B-1_bichromatic_variables.json",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T4_B-1_bichromatic_variables.json",
+    "bytes": 972
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T4_B-1_rainbow.cnf",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T4_B-1_rainbow.cnf",
+    "bytes": 1239
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T4_B-1_rainbow_variables.json",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T4_B-1_rainbow_variables.json",
+    "bytes": 968
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T4_B0_bichromatic.cnf",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T4_B0_bichromatic.cnf",
+    "bytes": 1283
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T4_B0_bichromatic_variables.json",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T4_B0_bichromatic_variables.json",
+    "bytes": 971
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T4_B0_rainbow.cnf",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T4_B0_rainbow.cnf",
+    "bytes": 1260
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T4_B0_rainbow_variables.json",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T4_B0_rainbow_variables.json",
+    "bytes": 967
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T4_B1_rainbow.cnf",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T4_B1_rainbow.cnf",
+    "bytes": 1374
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T4_B1_rainbow_variables.json",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T4_B1_rainbow_variables.json",
+    "bytes": 1034
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T5_B-1_bichromatic.cnf",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T5_B-1_bichromatic.cnf",
+    "bytes": 3001
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T5_B-1_bichromatic_variables.json",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T5_B-1_bichromatic_variables.json",
+    "bytes": 1614
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T5_B-1_rainbow.cnf",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T5_B-1_rainbow.cnf",
+    "bytes": 2978
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T5_B-1_rainbow_variables.json",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T5_B-1_rainbow_variables.json",
+    "bytes": 1610
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T5_B0_bichromatic.cnf",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T5_B0_bichromatic.cnf",
+    "bytes": 3058
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T5_B0_bichromatic_variables.json",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T5_B0_bichromatic_variables.json",
+    "bytes": 1613
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T5_B0_rainbow.cnf",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T5_B0_rainbow.cnf",
+    "bytes": 3035
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T5_B0_rainbow_variables.json",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T5_B0_rainbow_variables.json",
+    "bytes": 1609
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T6_B-1_bichromatic.cnf",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T6_B-1_bichromatic.cnf",
+    "bytes": 5861
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T6_B-1_bichromatic_variables.json",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T6_B-1_bichromatic_variables.json",
+    "bytes": 2571
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T6_B-1_rainbow.cnf",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T6_B-1_rainbow.cnf",
+    "bytes": 5838
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T6_B-1_rainbow_variables.json",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T6_B-1_rainbow_variables.json",
+    "bytes": 2567
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T6_B0_bichromatic.cnf",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T6_B0_bichromatic.cnf",
+    "bytes": 5978
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T6_B0_bichromatic_variables.json",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T6_B0_bichromatic_variables.json",
+    "bytes": 2570
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T6_B0_rainbow.cnf",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T6_B0_rainbow.cnf",
+    "bytes": 5955
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201/r15_results/T6_B0_rainbow_variables.json",
+    "destination": "research/kimi_r3_r4_20261201/r15_results/T6_B0_rainbow_variables.json",
+    "bytes": 2566
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201_round2/results/T14_B16_F13_bichromatic.cnf",
+    "destination": "research/kimi_r3_r4_20261201_round2/results/T14_B16_F13_bichromatic.cnf",
+    "bytes": 1273658
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201_round2/results/T14_B16_F13_bichromatic_variables.json",
+    "destination": "research/kimi_r3_r4_20261201_round2/results/T14_B16_F13_bichromatic_variables.json",
+    "bytes": 591671
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201_round2/results/T14_B16_F13_rainbow.cnf",
+    "destination": "research/kimi_r3_r4_20261201_round2/results/T14_B16_F13_rainbow.cnf",
+    "bytes": 1273631
+  },
+  {
+    "group": "frontier",
+    "source": "research/kimi_r3_r4_20261201_round2/results/T14_B16_F13_rainbow_variables.json",
+    "destination": "research/kimi_r3_r4_20261201_round2/results/T14_B16_F13_rainbow_variables.json",
+    "bytes": 591667
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/audit_158_20261114/CertificateBoundary.lean",
+    "destination": "research/audit_158_20261114/CertificateBoundary.lean",
+    "bytes": 1811
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/audit_158_20261114/independent_score.json",
+    "destination": "research/audit_158_20261114/independent_score.json",
+    "bytes": 183
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/audit_158_20261114/independent_score.py",
+    "destination": "research/audit_158_20261114/independent_score.py",
+    "bytes": 3346
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/audit_158_20261114/manifest.json",
+    "destination": "research/audit_158_20261114/manifest.json",
+    "bytes": 1366
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/audit_158_20261114/patch.cnf",
+    "destination": "research/audit_158_20261114/patch.cnf",
+    "bytes": 198011
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/audit_158_20261114/patch.drat",
+    "destination": "research/audit_158_20261114/patch.drat",
+    "bytes": 17097459
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/audit_158_20261114/patch_proofs/17_0.rup.xz",
+    "destination": "research/audit_158_20261114/patch_proofs/17_0.rup.xz",
+    "bytes": 1449108
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/audit_158_20261114/patch_proofs/18_0.rup.xz",
+    "destination": "research/audit_158_20261114/patch_proofs/18_0.rup.xz",
+    "bytes": 168784
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/audit_158_20261114/patch_proofs/18_105.rup.xz",
+    "destination": "research/audit_158_20261114/patch_proofs/18_105.rup.xz",
+    "bytes": 98888
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/audit_158_20261114/patch_proofs/18_21.rup.xz",
+    "destination": "research/audit_158_20261114/patch_proofs/18_21.rup.xz",
+    "bytes": 209476
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/audit_158_20261114/patch_proofs/18_42.rup.xz",
+    "destination": "research/audit_158_20261114/patch_proofs/18_42.rup.xz",
+    "bytes": 170160
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/audit_158_20261114/patch_proofs/18_63.rup.xz",
+    "destination": "research/audit_158_20261114/patch_proofs/18_63.rup.xz",
+    "bytes": 126396
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/audit_158_20261114/patch_proofs/18_84.rup.xz",
+    "destination": "research/audit_158_20261114/patch_proofs/18_84.rup.xz",
+    "bytes": 162852
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/audit_158_20261114/REVIEW.md",
+    "destination": "research/audit_158_20261114/REVIEW.md",
+    "bytes": 5888
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/audit_158_20261114/verify_patches_windows.py",
+    "destination": "research/audit_158_20261114/verify_patches_windows.py",
+    "bytes": 1396
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/boundary_certificates_20261115/LOCAL_RAINBOW_MINIMA.md",
+    "destination": "research/local_handoff_20261202/audit_158_dependency_snapshot/research/boundary_certificates_20261115/LOCAL_RAINBOW_MINIMA.md",
+    "bytes": 11307
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/boundary_certificates_20261115/README.md",
+    "destination": "research/local_handoff_20261202/audit_158_dependency_snapshot/research/boundary_certificates_20261115/README.md",
+    "bytes": 18725
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/boundary_certificates_20261115/SQUARE_PATCHES.md",
+    "destination": "research/local_handoff_20261202/audit_158_dependency_snapshot/research/boundary_certificates_20261115/SQUARE_PATCHES.md",
+    "bytes": 2991
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/boundary_certificates_20261115/THREE_COLOR_WEIGHTED.md",
+    "destination": "research/local_handoff_20261202/audit_158_dependency_snapshot/research/boundary_certificates_20261115/THREE_COLOR_WEIGHTED.md",
+    "bytes": 6087
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/boundary_certificates_20261115/triangle_grid_catalogs.json.xz",
+    "destination": "research/local_handoff_20261202/audit_158_dependency_snapshot/research/boundary_certificates_20261115/triangle_grid_catalogs.json.xz",
+    "bytes": 49316
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/boundary_certificates_20261115/triangle_grid_certificate.json",
+    "destination": "research/local_handoff_20261202/audit_158_dependency_snapshot/research/boundary_certificates_20261115/triangle_grid_certificate.json",
+    "bytes": 299101
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/boundary_certificates_20261115/verify_square_patches.py",
+    "destination": "research/local_handoff_20261202/audit_158_dependency_snapshot/research/boundary_certificates_20261115/verify_square_patches.py",
+    "bytes": 4508
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/boundary_certificates_20261115/verify_triangle_grid.py",
+    "destination": "research/local_handoff_20261202/audit_158_dependency_snapshot/research/boundary_certificates_20261115/verify_triangle_grid.py",
+    "bytes": 7891
+  },
+  {
+    "group": "coord",
+    "source": "research/r4_coordination_20261114/AGENT_HANDOFF.md",
+    "destination": "research/r4_coordination_20261114/AGENT_HANDOFF.md",
+    "bytes": 20104
+  },
+  {
+    "group": "coord",
+    "source": "research/r4_coordination_20261114/CLAUDE_ACK_v2.md",
+    "destination": "research/r4_coordination_20261114/CLAUDE_ACK_v2.md",
+    "bytes": 942
+  },
+  {
+    "group": "coord",
+    "source": "research/r4_coordination_20261114/CLAUDE_RESPONSE_v1.md",
+    "destination": "research/r4_coordination_20261114/CLAUDE_RESPONSE_v1.md",
+    "bytes": 15406
+  },
+  {
+    "group": "coord",
+    "source": "research/r4_coordination_20261114/CLAUDE_ROUND1_PROMPT.md",
+    "destination": "research/r4_coordination_20261114/CLAUDE_ROUND1_PROMPT.md",
+    "bytes": 5467
+  },
+  {
+    "group": "coord",
+    "source": "research/r4_coordination_20261114/CODEX_ACCEPTANCE_v2.md",
+    "destination": "research/r4_coordination_20261114/CODEX_ACCEPTANCE_v2.md",
+    "bytes": 5594
+  },
+  {
+    "group": "coord",
+    "source": "research/r4_coordination_20261114/CODEX_ROUND1_READY.md",
+    "destination": "research/r4_coordination_20261114/CODEX_ROUND1_READY.md",
+    "bytes": 2582
+  },
+  {
+    "group": "claude",
+    "source": "research/r4_grid_compatibility_20261114/ROUND1_REPORT.md",
+    "destination": "research/local_handoff_20261202/claude_ternary_overlay/research/r4_grid_compatibility_20261114/ROUND1_REPORT.md",
+    "bytes": 5681
+  },
+  {
+    "group": "claude",
+    "source": "research/r4_grid_compatibility_20261114/siege/index.md",
+    "destination": "research/local_handoff_20261202/claude_ternary_overlay/research/r4_grid_compatibility_20261114/siege/index.md",
+    "bytes": 7225
+  },
+  {
+    "group": "claude",
+    "source": "research/r4_grid_compatibility_20261114/siege/ledger.md",
+    "destination": "research/local_handoff_20261202/claude_ternary_overlay/research/r4_grid_compatibility_20261114/siege/ledger.md",
+    "bytes": 13995
+  },
+  {
+    "group": "claude",
+    "source": "research/r4_grid_compatibility_20261114/siege/notes.md",
+    "destination": "research/local_handoff_20261202/claude_ternary_overlay/research/r4_grid_compatibility_20261114/siege/notes.md",
+    "bytes": 4166
+  },
+  {
+    "group": "claude",
+    "source": "research/r4_grid_compatibility_20261114/siege/round5_q1.answer.md",
+    "destination": "research/local_handoff_20261202/claude_ternary_overlay/research/r4_grid_compatibility_20261114/siege/round5_q1.answer.md",
+    "bytes": 8243
+  },
+  {
+    "group": "claude",
+    "source": "research/r4_grid_compatibility_20261114/siege/round5_q2.answer.md",
+    "destination": "research/local_handoff_20261202/claude_ternary_overlay/research/r4_grid_compatibility_20261114/siege/round5_q2.answer.md",
+    "bytes": 16083
+  },
+  {
+    "group": "claude",
+    "source": "research/r4_grid_compatibility_20261114/siege/round5_q3.answer.md",
+    "destination": "research/local_handoff_20261202/claude_ternary_overlay/research/r4_grid_compatibility_20261114/siege/round5_q3.answer.md",
+    "bytes": 19136
+  },
+  {
+    "group": "claude",
+    "source": "research/r4_grid_compatibility_20261114/siege/round5_q4.answer.md",
+    "destination": "research/local_handoff_20261202/claude_ternary_overlay/research/r4_grid_compatibility_20261114/siege/round5_q4.answer.md",
+    "bytes": 737
+  },
+  {
+    "group": "claude",
+    "source": "research/r4_grid_compatibility_20261114/siege/round5_q5.answer.md",
+    "destination": "research/local_handoff_20261202/claude_ternary_overlay/research/r4_grid_compatibility_20261114/siege/round5_q5.answer.md",
+    "bytes": 13423
+  },
+  {
+    "group": "claude",
+    "source": "research/r4_grid_compatibility_20261114/siege/round5_q6.answer.md",
+    "destination": "research/local_handoff_20261202/claude_ternary_overlay/research/r4_grid_compatibility_20261114/siege/round5_q6.answer.md",
+    "bytes": 11825
+  },
+  {
+    "group": "claude",
+    "source": "research/r4_grid_compatibility_20261114/siege/state.md",
+    "destination": "research/local_handoff_20261202/claude_ternary_overlay/research/r4_grid_compatibility_20261114/siege/state.md",
+    "bytes": 2886
+  },
+  {
+    "group": "ub",
+    "source": "research/upper_bounds_20261114/pr11_review/rainbow_crosscheck.py",
+    "destination": "research/local_handoff_20261202/claude_upper_bounds_overlay/research/upper_bounds_20261114/pr11_review/rainbow_crosscheck.py",
+    "bytes": 3180
+  },
+  {
+    "group": "root-edits",
+    "source": ".agents/skills/directed-l-grid-research/references/repository-map.md",
+    "destination": "research/local_handoff_20261202/legacy_working_tree/.agents/skills/directed-l-grid-research/references/repository-map.md",
+    "bytes": 15231
+  },
+  {
+    "group": "root-edits",
+    "source": ".agents/skills/directed-l-grid-research/references/routes.md",
+    "destination": "research/local_handoff_20261202/legacy_working_tree/.agents/skills/directed-l-grid-research/references/routes.md",
+    "bytes": 17338
+  },
+  {
+    "group": "root-edits",
+    "source": ".agents/skills/directed-l-grid-research/SKILL.md",
+    "destination": "research/local_handoff_20261202/legacy_working_tree/.agents/skills/directed-l-grid-research/SKILL.md",
+    "bytes": 13005
+  },
+  {
+    "group": "root-edits",
+    "source": "docs/RESEARCH_SKILL_REVIEW.md",
+    "destination": "research/local_handoff_20261202/legacy_working_tree/docs/RESEARCH_SKILL_REVIEW.md",
+    "bytes": 9759
+  },
+  {
+    "group": "root-edits",
+    "source": "docs/RESEARCH_SKILL_SOURCE_INDEX.json",
+    "destination": "research/local_handoff_20261202/legacy_working_tree/docs/RESEARCH_SKILL_SOURCE_INDEX.json",
+    "bytes": 1693795
+  },
+  {
+    "group": "root-edits",
+    "source": "README.md",
+    "destination": "research/local_handoff_20261202/legacy_working_tree/README.md",
+    "bytes": 6838
+  }
+]

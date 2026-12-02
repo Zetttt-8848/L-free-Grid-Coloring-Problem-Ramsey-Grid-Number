@@ -1,0 +1,4827 @@
+{
+  "status": "HEURISTIC_NEAR_SOLUTION",
+  "method": "weighted_cell_min_conflicts",
+  "n": 21,
+  "k": 3,
+  "orientation": "paper-lower-left",
+  "seed": 5,
+  "source_n": 20,
+  "anchor": "bottom_left",
+  "offset": [
+    1,
+    0
+  ],
+  "noise": 0.05,
+  "weight_interval": 1000,
+  "weight_updates": 500,
+  "steps_requested": 500000,
+  "steps": 500000,
+  "best_step": 197804,
+  "initial_violations": 47,
+  "best_violations": 2,
+  "final_violations": 17,
+  "triples": 2870,
+  "grid": [
+    [
+      2,
+      1,
+      1,
+      0,
+      1,
+      0,
+      2,
+      1,
+      1,
+      0,
+      1,
+      2,
+      1,
+      0,
+      1,
+      1,
+      1,
+      2,
+      0,
+      2,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      2,
+      1,
+      2,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      2,
+      0,
+      1,
+      0,
+      2,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      2,
+      1,
+      0,
+      2,
+      1,
+      0,
+      2,
+      1,
+      1,
+      2,
+      2,
+      0,
+      0,
+      2,
+      1,
+      2,
+      2,
+      0,
+      1
+    ],
+    [
+      0,
+      2,
+      2,
+      0,
+      0,
+      2,
+      1,
+      2,
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      2,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      1,
+      0,
+      2,
+      2,
+      1,
+      0,
+      2,
+      2,
+      0,
+      1,
+      0,
+      2,
+      2,
+      1,
+      1,
+      1,
+      2,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      1,
+      2,
+      2,
+      1,
+      1,
+      0,
+      2,
+      0,
+      2,
+      0,
+      2,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      2,
+      2,
+      1,
+      1,
+      0,
+      0,
+      2,
+      1,
+      0,
+      2,
+      1,
+      2,
+      1,
+      0,
+      2,
+      1,
+      0,
+      0,
+      2
+    ],
+    [
+      1,
+      2,
+      0,
+      2,
+      1,
+      0,
+      0,
+      2,
+      2,
+      1,
+      0,
+      1,
+      2,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      2
+    ],
+    [
+      2,
+      0,
+      1,
+      0,
+      1,
+      0,
+      2,
+      2,
+      1,
+      1,
+      2,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      2,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      2,
+      2,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      2,
+      0,
+      2,
+      2,
+      0,
+      2,
+      1,
+      2,
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      2,
+      0,
+      2,
+      0,
+      2,
+      0,
+      1,
+      0,
+      2,
+      2,
+      1,
+      1,
+      1,
+      2,
+      1,
+      0,
+      2,
+      0,
+      1,
+      0
+    ],
+    [
+      2,
+      0,
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      0,
+      2,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      2,
+      2,
+      2
+    ],
+    [
+      0,
+      1,
+      2,
+      1,
+      2,
+      0,
+      2,
+      2,
+      1,
+      2,
+      1,
+      0,
+      0,
+      2,
+      2,
+      2,
+      0,
+      0,
+      1,
+      0,
+      2
+    ],
+    [
+      1,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      1,
+      1,
+      0,
+      0,
+      0,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      0,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      1,
+      1,
+      2,
+      2,
+      0,
+      1,
+      0,
+      0,
+      2,
+      2,
+      2,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      1,
+      2,
+      0,
+      2,
+      1,
+      1,
+      2,
+      0,
+      1,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      1,
+      0,
+      0,
+      2,
+      2,
+      1
+    ],
+    [
+      1,
+      2,
+      0,
+      0,
+      1,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      2,
+      0,
+      0,
+      2,
+      2,
+      1,
+      1
+    ],
+    [
+      2,
+      0,
+      1,
+      1,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      2,
+      0,
+      1,
+      2,
+      2,
+      1,
+      1,
+      0
+    ]
+  ],
+  "trace": [
+    {
+      "step": 0,
+      "event": "initial",
+      "violations": 47,
+      "best_violations": 47,
+      "weighted_violations": 47,
+      "maximum_weight": 1
+    },
+    {
+      "step": 1,
+      "event": "improvement",
+      "violations": 46,
+      "best_violations": 46,
+      "weighted_violations": 46,
+      "maximum_weight": 1
+    },
+    {
+      "step": 4,
+      "event": "improvement",
+      "violations": 44,
+      "best_violations": 44,
+      "weighted_violations": 44,
+      "maximum_weight": 1
+    },
+    {
+      "step": 5,
+      "event": "improvement",
+      "violations": 42,
+      "best_violations": 42,
+      "weighted_violations": 42,
+      "maximum_weight": 1
+    },
+    {
+      "step": 6,
+      "event": "improvement",
+      "violations": 39,
+      "best_violations": 39,
+      "weighted_violations": 39,
+      "maximum_weight": 1
+    },
+    {
+      "step": 7,
+      "event": "improvement",
+      "violations": 38,
+      "best_violations": 38,
+      "weighted_violations": 38,
+      "maximum_weight": 1
+    },
+    {
+      "step": 8,
+      "event": "improvement",
+      "violations": 36,
+      "best_violations": 36,
+      "weighted_violations": 36,
+      "maximum_weight": 1
+    },
+    {
+      "step": 9,
+      "event": "improvement",
+      "violations": 35,
+      "best_violations": 35,
+      "weighted_violations": 35,
+      "maximum_weight": 1
+    },
+    {
+      "step": 10,
+      "event": "improvement",
+      "violations": 34,
+      "best_violations": 34,
+      "weighted_violations": 34,
+      "maximum_weight": 1
+    },
+    {
+      "step": 11,
+      "event": "improvement",
+      "violations": 33,
+      "best_violations": 33,
+      "weighted_violations": 33,
+      "maximum_weight": 1
+    },
+    {
+      "step": 15,
+      "event": "improvement",
+      "violations": 29,
+      "best_violations": 29,
+      "weighted_violations": 29,
+      "maximum_weight": 1
+    },
+    {
+      "step": 16,
+      "event": "improvement",
+      "violations": 28,
+      "best_violations": 28,
+      "weighted_violations": 28,
+      "maximum_weight": 1
+    },
+    {
+      "step": 18,
+      "event": "improvement",
+      "violations": 27,
+      "best_violations": 27,
+      "weighted_violations": 27,
+      "maximum_weight": 1
+    },
+    {
+      "step": 24,
+      "event": "improvement",
+      "violations": 24,
+      "best_violations": 24,
+      "weighted_violations": 24,
+      "maximum_weight": 1
+    },
+    {
+      "step": 28,
+      "event": "improvement",
+      "violations": 23,
+      "best_violations": 23,
+      "weighted_violations": 23,
+      "maximum_weight": 1
+    },
+    {
+      "step": 38,
+      "event": "improvement",
+      "violations": 21,
+      "best_violations": 21,
+      "weighted_violations": 21,
+      "maximum_weight": 1
+    },
+    {
+      "step": 39,
+      "event": "improvement",
+      "violations": 20,
+      "best_violations": 20,
+      "weighted_violations": 20,
+      "maximum_weight": 1
+    },
+    {
+      "step": 51,
+      "event": "improvement",
+      "violations": 19,
+      "best_violations": 19,
+      "weighted_violations": 19,
+      "maximum_weight": 1
+    },
+    {
+      "step": 54,
+      "event": "improvement",
+      "violations": 18,
+      "best_violations": 18,
+      "weighted_violations": 18,
+      "maximum_weight": 1
+    },
+    {
+      "step": 55,
+      "event": "improvement",
+      "violations": 17,
+      "best_violations": 17,
+      "weighted_violations": 17,
+      "maximum_weight": 1
+    },
+    {
+      "step": 60,
+      "event": "improvement",
+      "violations": 16,
+      "best_violations": 16,
+      "weighted_violations": 16,
+      "maximum_weight": 1
+    },
+    {
+      "step": 72,
+      "event": "improvement",
+      "violations": 15,
+      "best_violations": 15,
+      "weighted_violations": 15,
+      "maximum_weight": 1
+    },
+    {
+      "step": 78,
+      "event": "improvement",
+      "violations": 14,
+      "best_violations": 14,
+      "weighted_violations": 14,
+      "maximum_weight": 1
+    },
+    {
+      "step": 106,
+      "event": "improvement",
+      "violations": 13,
+      "best_violations": 13,
+      "weighted_violations": 13,
+      "maximum_weight": 1
+    },
+    {
+      "step": 184,
+      "event": "improvement",
+      "violations": 12,
+      "best_violations": 12,
+      "weighted_violations": 12,
+      "maximum_weight": 1
+    },
+    {
+      "step": 672,
+      "event": "improvement",
+      "violations": 11,
+      "best_violations": 11,
+      "weighted_violations": 11,
+      "maximum_weight": 1
+    },
+    {
+      "step": 1000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 11,
+      "weighted_violations": 24,
+      "maximum_weight": 2
+    },
+    {
+      "step": 1407,
+      "event": "improvement",
+      "violations": 10,
+      "best_violations": 10,
+      "weighted_violations": 13,
+      "maximum_weight": 2
+    },
+    {
+      "step": 2000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 10,
+      "weighted_violations": 24,
+      "maximum_weight": 3
+    },
+    {
+      "step": 3000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 10,
+      "weighted_violations": 31,
+      "maximum_weight": 3
+    },
+    {
+      "step": 4000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 10,
+      "weighted_violations": 26,
+      "maximum_weight": 3
+    },
+    {
+      "step": 4375,
+      "event": "improvement",
+      "violations": 9,
+      "best_violations": 9,
+      "weighted_violations": 10,
+      "maximum_weight": 3
+    },
+    {
+      "step": 4496,
+      "event": "improvement",
+      "violations": 8,
+      "best_violations": 8,
+      "weighted_violations": 9,
+      "maximum_weight": 3
+    },
+    {
+      "step": 5000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 8,
+      "weighted_violations": 23,
+      "maximum_weight": 3
+    },
+    {
+      "step": 6000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 8,
+      "weighted_violations": 30,
+      "maximum_weight": 3
+    },
+    {
+      "step": 7000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 8,
+      "weighted_violations": 21,
+      "maximum_weight": 3
+    },
+    {
+      "step": 8000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 8,
+      "weighted_violations": 27,
+      "maximum_weight": 3
+    },
+    {
+      "step": 9000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 8,
+      "weighted_violations": 32,
+      "maximum_weight": 3
+    },
+    {
+      "step": 10000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 8,
+      "weighted_violations": 24,
+      "maximum_weight": 3
+    },
+    {
+      "step": 11000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 8,
+      "weighted_violations": 29,
+      "maximum_weight": 4
+    },
+    {
+      "step": 12000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 8,
+      "weighted_violations": 38,
+      "maximum_weight": 4
+    },
+    {
+      "step": 13000,
+      "event": "reweight",
+      "violations": 19,
+      "best_violations": 8,
+      "weighted_violations": 40,
+      "maximum_weight": 4
+    },
+    {
+      "step": 14000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 8,
+      "weighted_violations": 36,
+      "maximum_weight": 4
+    },
+    {
+      "step": 15000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 8,
+      "weighted_violations": 32,
+      "maximum_weight": 4
+    },
+    {
+      "step": 16000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 8,
+      "weighted_violations": 21,
+      "maximum_weight": 4
+    },
+    {
+      "step": 17000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 8,
+      "weighted_violations": 29,
+      "maximum_weight": 4
+    },
+    {
+      "step": 18000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 8,
+      "weighted_violations": 27,
+      "maximum_weight": 4
+    },
+    {
+      "step": 19000,
+      "event": "reweight",
+      "violations": 21,
+      "best_violations": 8,
+      "weighted_violations": 46,
+      "maximum_weight": 4
+    },
+    {
+      "step": 20000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 8,
+      "weighted_violations": 33,
+      "maximum_weight": 5
+    },
+    {
+      "step": 21000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 8,
+      "weighted_violations": 21,
+      "maximum_weight": 5
+    },
+    {
+      "step": 22000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 8,
+      "weighted_violations": 29,
+      "maximum_weight": 5
+    },
+    {
+      "step": 23000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 8,
+      "weighted_violations": 30,
+      "maximum_weight": 5
+    },
+    {
+      "step": 24000,
+      "event": "reweight",
+      "violations": 19,
+      "best_violations": 8,
+      "weighted_violations": 43,
+      "maximum_weight": 5
+    },
+    {
+      "step": 25000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 8,
+      "weighted_violations": 34,
+      "maximum_weight": 5
+    },
+    {
+      "step": 26000,
+      "event": "reweight",
+      "violations": 21,
+      "best_violations": 8,
+      "weighted_violations": 45,
+      "maximum_weight": 5
+    },
+    {
+      "step": 27000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 8,
+      "weighted_violations": 31,
+      "maximum_weight": 5
+    },
+    {
+      "step": 28000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 8,
+      "weighted_violations": 34,
+      "maximum_weight": 5
+    },
+    {
+      "step": 29000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 8,
+      "weighted_violations": 25,
+      "maximum_weight": 5
+    },
+    {
+      "step": 30000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 8,
+      "weighted_violations": 35,
+      "maximum_weight": 5
+    },
+    {
+      "step": 31000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 8,
+      "weighted_violations": 28,
+      "maximum_weight": 5
+    },
+    {
+      "step": 32000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 8,
+      "weighted_violations": 27,
+      "maximum_weight": 5
+    },
+    {
+      "step": 33000,
+      "event": "reweight",
+      "violations": 20,
+      "best_violations": 8,
+      "weighted_violations": 48,
+      "maximum_weight": 5
+    },
+    {
+      "step": 34000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 8,
+      "weighted_violations": 29,
+      "maximum_weight": 5
+    },
+    {
+      "step": 35000,
+      "event": "reweight",
+      "violations": 21,
+      "best_violations": 8,
+      "weighted_violations": 47,
+      "maximum_weight": 5
+    },
+    {
+      "step": 36000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 8,
+      "weighted_violations": 33,
+      "maximum_weight": 5
+    },
+    {
+      "step": 37000,
+      "event": "reweight",
+      "violations": 17,
+      "best_violations": 8,
+      "weighted_violations": 44,
+      "maximum_weight": 5
+    },
+    {
+      "step": 38000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 8,
+      "weighted_violations": 38,
+      "maximum_weight": 5
+    },
+    {
+      "step": 39000,
+      "event": "reweight",
+      "violations": 22,
+      "best_violations": 8,
+      "weighted_violations": 51,
+      "maximum_weight": 5
+    },
+    {
+      "step": 40000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 8,
+      "weighted_violations": 34,
+      "maximum_weight": 5
+    },
+    {
+      "step": 41000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 8,
+      "weighted_violations": 34,
+      "maximum_weight": 6
+    },
+    {
+      "step": 42000,
+      "event": "reweight",
+      "violations": 21,
+      "best_violations": 8,
+      "weighted_violations": 47,
+      "maximum_weight": 6
+    },
+    {
+      "step": 43000,
+      "event": "reweight",
+      "violations": 18,
+      "best_violations": 8,
+      "weighted_violations": 42,
+      "maximum_weight": 6
+    },
+    {
+      "step": 44000,
+      "event": "reweight",
+      "violations": 23,
+      "best_violations": 8,
+      "weighted_violations": 56,
+      "maximum_weight": 6
+    },
+    {
+      "step": 45000,
+      "event": "reweight",
+      "violations": 19,
+      "best_violations": 8,
+      "weighted_violations": 43,
+      "maximum_weight": 6
+    },
+    {
+      "step": 46000,
+      "event": "reweight",
+      "violations": 21,
+      "best_violations": 8,
+      "weighted_violations": 52,
+      "maximum_weight": 6
+    },
+    {
+      "step": 47000,
+      "event": "reweight",
+      "violations": 26,
+      "best_violations": 8,
+      "weighted_violations": 57,
+      "maximum_weight": 6
+    },
+    {
+      "step": 48000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 8,
+      "weighted_violations": 38,
+      "maximum_weight": 6
+    },
+    {
+      "step": 49000,
+      "event": "reweight",
+      "violations": 19,
+      "best_violations": 8,
+      "weighted_violations": 47,
+      "maximum_weight": 6
+    },
+    {
+      "step": 50000,
+      "event": "reweight",
+      "violations": 19,
+      "best_violations": 8,
+      "weighted_violations": 46,
+      "maximum_weight": 6
+    },
+    {
+      "step": 51000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 8,
+      "weighted_violations": 42,
+      "maximum_weight": 6
+    },
+    {
+      "step": 52000,
+      "event": "reweight",
+      "violations": 17,
+      "best_violations": 8,
+      "weighted_violations": 40,
+      "maximum_weight": 6
+    },
+    {
+      "step": 53000,
+      "event": "reweight",
+      "violations": 22,
+      "best_violations": 8,
+      "weighted_violations": 51,
+      "maximum_weight": 6
+    },
+    {
+      "step": 54000,
+      "event": "reweight",
+      "violations": 22,
+      "best_violations": 8,
+      "weighted_violations": 59,
+      "maximum_weight": 6
+    },
+    {
+      "step": 55000,
+      "event": "reweight",
+      "violations": 22,
+      "best_violations": 8,
+      "weighted_violations": 51,
+      "maximum_weight": 6
+    },
+    {
+      "step": 56000,
+      "event": "reweight",
+      "violations": 18,
+      "best_violations": 8,
+      "weighted_violations": 43,
+      "maximum_weight": 6
+    },
+    {
+      "step": 57000,
+      "event": "reweight",
+      "violations": 17,
+      "best_violations": 8,
+      "weighted_violations": 43,
+      "maximum_weight": 6
+    },
+    {
+      "step": 58000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 8,
+      "weighted_violations": 36,
+      "maximum_weight": 6
+    },
+    {
+      "step": 59000,
+      "event": "reweight",
+      "violations": 18,
+      "best_violations": 8,
+      "weighted_violations": 47,
+      "maximum_weight": 6
+    },
+    {
+      "step": 60000,
+      "event": "reweight",
+      "violations": 24,
+      "best_violations": 8,
+      "weighted_violations": 58,
+      "maximum_weight": 6
+    },
+    {
+      "step": 61000,
+      "event": "reweight",
+      "violations": 17,
+      "best_violations": 8,
+      "weighted_violations": 45,
+      "maximum_weight": 6
+    },
+    {
+      "step": 62000,
+      "event": "reweight",
+      "violations": 18,
+      "best_violations": 8,
+      "weighted_violations": 52,
+      "maximum_weight": 6
+    },
+    {
+      "step": 63000,
+      "event": "reweight",
+      "violations": 19,
+      "best_violations": 8,
+      "weighted_violations": 53,
+      "maximum_weight": 6
+    },
+    {
+      "step": 64000,
+      "event": "reweight",
+      "violations": 25,
+      "best_violations": 8,
+      "weighted_violations": 64,
+      "maximum_weight": 6
+    },
+    {
+      "step": 65000,
+      "event": "reweight",
+      "violations": 24,
+      "best_violations": 8,
+      "weighted_violations": 61,
+      "maximum_weight": 6
+    },
+    {
+      "step": 66000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 8,
+      "weighted_violations": 39,
+      "maximum_weight": 6
+    },
+    {
+      "step": 67000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 8,
+      "weighted_violations": 40,
+      "maximum_weight": 6
+    },
+    {
+      "step": 68000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 8,
+      "weighted_violations": 36,
+      "maximum_weight": 6
+    },
+    {
+      "step": 69000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 8,
+      "weighted_violations": 30,
+      "maximum_weight": 6
+    },
+    {
+      "step": 70000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 8,
+      "weighted_violations": 31,
+      "maximum_weight": 6
+    },
+    {
+      "step": 71000,
+      "event": "reweight",
+      "violations": 17,
+      "best_violations": 8,
+      "weighted_violations": 42,
+      "maximum_weight": 6
+    },
+    {
+      "step": 72000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 8,
+      "weighted_violations": 29,
+      "maximum_weight": 6
+    },
+    {
+      "step": 73000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 8,
+      "weighted_violations": 32,
+      "maximum_weight": 6
+    },
+    {
+      "step": 74000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 8,
+      "weighted_violations": 36,
+      "maximum_weight": 6
+    },
+    {
+      "step": 74608,
+      "event": "improvement",
+      "violations": 7,
+      "best_violations": 7,
+      "weighted_violations": 20,
+      "maximum_weight": 6
+    },
+    {
+      "step": 75000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 7,
+      "weighted_violations": 33,
+      "maximum_weight": 6
+    },
+    {
+      "step": 75670,
+      "event": "improvement",
+      "violations": 6,
+      "best_violations": 6,
+      "weighted_violations": 18,
+      "maximum_weight": 6
+    },
+    {
+      "step": 76000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 6,
+      "weighted_violations": 30,
+      "maximum_weight": 6
+    },
+    {
+      "step": 77000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 6,
+      "weighted_violations": 34,
+      "maximum_weight": 6
+    },
+    {
+      "step": 78000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 6,
+      "weighted_violations": 32,
+      "maximum_weight": 6
+    },
+    {
+      "step": 79000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 6,
+      "weighted_violations": 41,
+      "maximum_weight": 6
+    },
+    {
+      "step": 80000,
+      "event": "reweight",
+      "violations": 19,
+      "best_violations": 6,
+      "weighted_violations": 44,
+      "maximum_weight": 6
+    },
+    {
+      "step": 81000,
+      "event": "reweight",
+      "violations": 18,
+      "best_violations": 6,
+      "weighted_violations": 46,
+      "maximum_weight": 6
+    },
+    {
+      "step": 82000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 6,
+      "weighted_violations": 47,
+      "maximum_weight": 6
+    },
+    {
+      "step": 83000,
+      "event": "reweight",
+      "violations": 18,
+      "best_violations": 6,
+      "weighted_violations": 48,
+      "maximum_weight": 6
+    },
+    {
+      "step": 84000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 6,
+      "weighted_violations": 33,
+      "maximum_weight": 6
+    },
+    {
+      "step": 85000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 6,
+      "weighted_violations": 30,
+      "maximum_weight": 6
+    },
+    {
+      "step": 86000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 6,
+      "weighted_violations": 38,
+      "maximum_weight": 6
+    },
+    {
+      "step": 87000,
+      "event": "reweight",
+      "violations": 23,
+      "best_violations": 6,
+      "weighted_violations": 54,
+      "maximum_weight": 6
+    },
+    {
+      "step": 88000,
+      "event": "reweight",
+      "violations": 19,
+      "best_violations": 6,
+      "weighted_violations": 53,
+      "maximum_weight": 7
+    },
+    {
+      "step": 89000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 6,
+      "weighted_violations": 37,
+      "maximum_weight": 8
+    },
+    {
+      "step": 90000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 6,
+      "weighted_violations": 46,
+      "maximum_weight": 8
+    },
+    {
+      "step": 91000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 6,
+      "weighted_violations": 35,
+      "maximum_weight": 9
+    },
+    {
+      "step": 92000,
+      "event": "reweight",
+      "violations": 20,
+      "best_violations": 6,
+      "weighted_violations": 46,
+      "maximum_weight": 9
+    },
+    {
+      "step": 93000,
+      "event": "reweight",
+      "violations": 17,
+      "best_violations": 6,
+      "weighted_violations": 47,
+      "maximum_weight": 9
+    },
+    {
+      "step": 94000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 6,
+      "weighted_violations": 46,
+      "maximum_weight": 9
+    },
+    {
+      "step": 95000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 6,
+      "weighted_violations": 50,
+      "maximum_weight": 9
+    },
+    {
+      "step": 96000,
+      "event": "reweight",
+      "violations": 17,
+      "best_violations": 6,
+      "weighted_violations": 43,
+      "maximum_weight": 9
+    },
+    {
+      "step": 97000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 6,
+      "weighted_violations": 35,
+      "maximum_weight": 9
+    },
+    {
+      "step": 98000,
+      "event": "reweight",
+      "violations": 17,
+      "best_violations": 6,
+      "weighted_violations": 43,
+      "maximum_weight": 9
+    },
+    {
+      "step": 99000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 6,
+      "weighted_violations": 36,
+      "maximum_weight": 9
+    },
+    {
+      "step": 100000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 6,
+      "weighted_violations": 44,
+      "maximum_weight": 9
+    },
+    {
+      "step": 101000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 6,
+      "weighted_violations": 33,
+      "maximum_weight": 9
+    },
+    {
+      "step": 102000,
+      "event": "reweight",
+      "violations": 22,
+      "best_violations": 6,
+      "weighted_violations": 65,
+      "maximum_weight": 9
+    },
+    {
+      "step": 103000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 6,
+      "weighted_violations": 35,
+      "maximum_weight": 9
+    },
+    {
+      "step": 104000,
+      "event": "reweight",
+      "violations": 17,
+      "best_violations": 6,
+      "weighted_violations": 51,
+      "maximum_weight": 9
+    },
+    {
+      "step": 105000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 6,
+      "weighted_violations": 39,
+      "maximum_weight": 9
+    },
+    {
+      "step": 106000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 6,
+      "weighted_violations": 34,
+      "maximum_weight": 9
+    },
+    {
+      "step": 107000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 6,
+      "weighted_violations": 47,
+      "maximum_weight": 9
+    },
+    {
+      "step": 108000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 6,
+      "weighted_violations": 37,
+      "maximum_weight": 9
+    },
+    {
+      "step": 109000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 6,
+      "weighted_violations": 37,
+      "maximum_weight": 9
+    },
+    {
+      "step": 110000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 6,
+      "weighted_violations": 39,
+      "maximum_weight": 9
+    },
+    {
+      "step": 111000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 6,
+      "weighted_violations": 41,
+      "maximum_weight": 9
+    },
+    {
+      "step": 112000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 6,
+      "weighted_violations": 36,
+      "maximum_weight": 9
+    },
+    {
+      "step": 113000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 6,
+      "weighted_violations": 39,
+      "maximum_weight": 9
+    },
+    {
+      "step": 114000,
+      "event": "reweight",
+      "violations": 20,
+      "best_violations": 6,
+      "weighted_violations": 48,
+      "maximum_weight": 9
+    },
+    {
+      "step": 115000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 6,
+      "weighted_violations": 39,
+      "maximum_weight": 9
+    },
+    {
+      "step": 116000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 6,
+      "weighted_violations": 38,
+      "maximum_weight": 9
+    },
+    {
+      "step": 117000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 6,
+      "weighted_violations": 43,
+      "maximum_weight": 9
+    },
+    {
+      "step": 118000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 6,
+      "weighted_violations": 40,
+      "maximum_weight": 9
+    },
+    {
+      "step": 119000,
+      "event": "reweight",
+      "violations": 24,
+      "best_violations": 6,
+      "weighted_violations": 59,
+      "maximum_weight": 9
+    },
+    {
+      "step": 120000,
+      "event": "reweight",
+      "violations": 17,
+      "best_violations": 6,
+      "weighted_violations": 48,
+      "maximum_weight": 9
+    },
+    {
+      "step": 121000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 6,
+      "weighted_violations": 49,
+      "maximum_weight": 9
+    },
+    {
+      "step": 122000,
+      "event": "reweight",
+      "violations": 41,
+      "best_violations": 6,
+      "weighted_violations": 102,
+      "maximum_weight": 9
+    },
+    {
+      "step": 123000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 6,
+      "weighted_violations": 56,
+      "maximum_weight": 9
+    },
+    {
+      "step": 124000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 6,
+      "weighted_violations": 50,
+      "maximum_weight": 9
+    },
+    {
+      "step": 125000,
+      "event": "reweight",
+      "violations": 19,
+      "best_violations": 6,
+      "weighted_violations": 70,
+      "maximum_weight": 9
+    },
+    {
+      "step": 126000,
+      "event": "reweight",
+      "violations": 18,
+      "best_violations": 6,
+      "weighted_violations": 57,
+      "maximum_weight": 9
+    },
+    {
+      "step": 127000,
+      "event": "reweight",
+      "violations": 24,
+      "best_violations": 6,
+      "weighted_violations": 61,
+      "maximum_weight": 9
+    },
+    {
+      "step": 128000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 6,
+      "weighted_violations": 44,
+      "maximum_weight": 9
+    },
+    {
+      "step": 129000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 6,
+      "weighted_violations": 40,
+      "maximum_weight": 9
+    },
+    {
+      "step": 130000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 6,
+      "weighted_violations": 45,
+      "maximum_weight": 9
+    },
+    {
+      "step": 131000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 6,
+      "weighted_violations": 42,
+      "maximum_weight": 9
+    },
+    {
+      "step": 132000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 6,
+      "weighted_violations": 47,
+      "maximum_weight": 9
+    },
+    {
+      "step": 133000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 6,
+      "weighted_violations": 43,
+      "maximum_weight": 9
+    },
+    {
+      "step": 134000,
+      "event": "reweight",
+      "violations": 17,
+      "best_violations": 6,
+      "weighted_violations": 50,
+      "maximum_weight": 9
+    },
+    {
+      "step": 135000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 6,
+      "weighted_violations": 40,
+      "maximum_weight": 9
+    },
+    {
+      "step": 136000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 6,
+      "weighted_violations": 36,
+      "maximum_weight": 9
+    },
+    {
+      "step": 137000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 6,
+      "weighted_violations": 34,
+      "maximum_weight": 9
+    },
+    {
+      "step": 138000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 6,
+      "weighted_violations": 30,
+      "maximum_weight": 9
+    },
+    {
+      "step": 139000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 6,
+      "weighted_violations": 43,
+      "maximum_weight": 9
+    },
+    {
+      "step": 140000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 6,
+      "weighted_violations": 34,
+      "maximum_weight": 9
+    },
+    {
+      "step": 141000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 6,
+      "weighted_violations": 31,
+      "maximum_weight": 9
+    },
+    {
+      "step": 142000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 6,
+      "weighted_violations": 39,
+      "maximum_weight": 9
+    },
+    {
+      "step": 143000,
+      "event": "reweight",
+      "violations": 19,
+      "best_violations": 6,
+      "weighted_violations": 46,
+      "maximum_weight": 9
+    },
+    {
+      "step": 144000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 6,
+      "weighted_violations": 43,
+      "maximum_weight": 9
+    },
+    {
+      "step": 145000,
+      "event": "reweight",
+      "violations": 21,
+      "best_violations": 6,
+      "weighted_violations": 66,
+      "maximum_weight": 9
+    },
+    {
+      "step": 146000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 6,
+      "weighted_violations": 38,
+      "maximum_weight": 9
+    },
+    {
+      "step": 147000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 6,
+      "weighted_violations": 36,
+      "maximum_weight": 9
+    },
+    {
+      "step": 148000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 6,
+      "weighted_violations": 35,
+      "maximum_weight": 9
+    },
+    {
+      "step": 149000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 6,
+      "weighted_violations": 36,
+      "maximum_weight": 9
+    },
+    {
+      "step": 150000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 6,
+      "weighted_violations": 39,
+      "maximum_weight": 9
+    },
+    {
+      "step": 151000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 6,
+      "weighted_violations": 44,
+      "maximum_weight": 9
+    },
+    {
+      "step": 152000,
+      "event": "reweight",
+      "violations": 17,
+      "best_violations": 6,
+      "weighted_violations": 47,
+      "maximum_weight": 9
+    },
+    {
+      "step": 153000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 6,
+      "weighted_violations": 28,
+      "maximum_weight": 9
+    },
+    {
+      "step": 154000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 6,
+      "weighted_violations": 37,
+      "maximum_weight": 9
+    },
+    {
+      "step": 155000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 6,
+      "weighted_violations": 37,
+      "maximum_weight": 9
+    },
+    {
+      "step": 156000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 6,
+      "weighted_violations": 30,
+      "maximum_weight": 9
+    },
+    {
+      "step": 157000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 6,
+      "weighted_violations": 29,
+      "maximum_weight": 9
+    },
+    {
+      "step": 158000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 6,
+      "weighted_violations": 39,
+      "maximum_weight": 9
+    },
+    {
+      "step": 159000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 6,
+      "weighted_violations": 25,
+      "maximum_weight": 9
+    },
+    {
+      "step": 160000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 6,
+      "weighted_violations": 30,
+      "maximum_weight": 9
+    },
+    {
+      "step": 161000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 6,
+      "weighted_violations": 29,
+      "maximum_weight": 9
+    },
+    {
+      "step": 162000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 6,
+      "weighted_violations": 27,
+      "maximum_weight": 9
+    },
+    {
+      "step": 163000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 6,
+      "weighted_violations": 37,
+      "maximum_weight": 9
+    },
+    {
+      "step": 163428,
+      "event": "improvement",
+      "violations": 5,
+      "best_violations": 5,
+      "weighted_violations": 21,
+      "maximum_weight": 9
+    },
+    {
+      "step": 164000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 5,
+      "weighted_violations": 28,
+      "maximum_weight": 9
+    },
+    {
+      "step": 165000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 5,
+      "weighted_violations": 28,
+      "maximum_weight": 9
+    },
+    {
+      "step": 166000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 5,
+      "weighted_violations": 29,
+      "maximum_weight": 9
+    },
+    {
+      "step": 167000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 5,
+      "weighted_violations": 20,
+      "maximum_weight": 9
+    },
+    {
+      "step": 167147,
+      "event": "improvement",
+      "violations": 4,
+      "best_violations": 4,
+      "weighted_violations": 18,
+      "maximum_weight": 9
+    },
+    {
+      "step": 168000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 4,
+      "weighted_violations": 28,
+      "maximum_weight": 9
+    },
+    {
+      "step": 169000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 4,
+      "weighted_violations": 22,
+      "maximum_weight": 9
+    },
+    {
+      "step": 170000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 4,
+      "weighted_violations": 25,
+      "maximum_weight": 9
+    },
+    {
+      "step": 171000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 4,
+      "weighted_violations": 25,
+      "maximum_weight": 9
+    },
+    {
+      "step": 172000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 4,
+      "weighted_violations": 29,
+      "maximum_weight": 9
+    },
+    {
+      "step": 173000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 4,
+      "weighted_violations": 26,
+      "maximum_weight": 9
+    },
+    {
+      "step": 174000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 4,
+      "weighted_violations": 34,
+      "maximum_weight": 9
+    },
+    {
+      "step": 174123,
+      "event": "improvement",
+      "violations": 3,
+      "best_violations": 3,
+      "weighted_violations": 22,
+      "maximum_weight": 9
+    },
+    {
+      "step": 175000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 3,
+      "weighted_violations": 29,
+      "maximum_weight": 9
+    },
+    {
+      "step": 176000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 3,
+      "weighted_violations": 29,
+      "maximum_weight": 9
+    },
+    {
+      "step": 177000,
+      "event": "reweight",
+      "violations": 26,
+      "best_violations": 3,
+      "weighted_violations": 82,
+      "maximum_weight": 9
+    },
+    {
+      "step": 178000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 3,
+      "weighted_violations": 29,
+      "maximum_weight": 9
+    },
+    {
+      "step": 179000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 3,
+      "weighted_violations": 34,
+      "maximum_weight": 9
+    },
+    {
+      "step": 180000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 3,
+      "weighted_violations": 22,
+      "maximum_weight": 9
+    },
+    {
+      "step": 181000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 3,
+      "weighted_violations": 27,
+      "maximum_weight": 9
+    },
+    {
+      "step": 182000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 3,
+      "weighted_violations": 28,
+      "maximum_weight": 10
+    },
+    {
+      "step": 183000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 3,
+      "weighted_violations": 28,
+      "maximum_weight": 10
+    },
+    {
+      "step": 184000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 3,
+      "weighted_violations": 30,
+      "maximum_weight": 10
+    },
+    {
+      "step": 185000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 3,
+      "weighted_violations": 41,
+      "maximum_weight": 10
+    },
+    {
+      "step": 186000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 3,
+      "weighted_violations": 31,
+      "maximum_weight": 10
+    },
+    {
+      "step": 187000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 3,
+      "weighted_violations": 39,
+      "maximum_weight": 10
+    },
+    {
+      "step": 188000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 3,
+      "weighted_violations": 41,
+      "maximum_weight": 10
+    },
+    {
+      "step": 189000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 3,
+      "weighted_violations": 49,
+      "maximum_weight": 10
+    },
+    {
+      "step": 190000,
+      "event": "reweight",
+      "violations": 20,
+      "best_violations": 3,
+      "weighted_violations": 58,
+      "maximum_weight": 10
+    },
+    {
+      "step": 191000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 3,
+      "weighted_violations": 40,
+      "maximum_weight": 10
+    },
+    {
+      "step": 192000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 3,
+      "weighted_violations": 50,
+      "maximum_weight": 10
+    },
+    {
+      "step": 193000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 3,
+      "weighted_violations": 26,
+      "maximum_weight": 10
+    },
+    {
+      "step": 194000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 3,
+      "weighted_violations": 15,
+      "maximum_weight": 10
+    },
+    {
+      "step": 195000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 3,
+      "weighted_violations": 14,
+      "maximum_weight": 10
+    },
+    {
+      "step": 196000,
+      "event": "reweight",
+      "violations": 3,
+      "best_violations": 3,
+      "weighted_violations": 12,
+      "maximum_weight": 10
+    },
+    {
+      "step": 197000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 3,
+      "weighted_violations": 22,
+      "maximum_weight": 10
+    },
+    {
+      "step": 197804,
+      "event": "improvement",
+      "violations": 2,
+      "best_violations": 2,
+      "weighted_violations": 10,
+      "maximum_weight": 10
+    },
+    {
+      "step": 198000,
+      "event": "reweight",
+      "violations": 2,
+      "best_violations": 2,
+      "weighted_violations": 12,
+      "maximum_weight": 10
+    },
+    {
+      "step": 199000,
+      "event": "reweight",
+      "violations": 2,
+      "best_violations": 2,
+      "weighted_violations": 11,
+      "maximum_weight": 10
+    },
+    {
+      "step": 200000,
+      "event": "reweight",
+      "violations": 3,
+      "best_violations": 2,
+      "weighted_violations": 16,
+      "maximum_weight": 10
+    },
+    {
+      "step": 201000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 17,
+      "maximum_weight": 10
+    },
+    {
+      "step": 202000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 23,
+      "maximum_weight": 10
+    },
+    {
+      "step": 203000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 15,
+      "maximum_weight": 10
+    },
+    {
+      "step": 204000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 19,
+      "maximum_weight": 10
+    },
+    {
+      "step": 205000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 21,
+      "maximum_weight": 10
+    },
+    {
+      "step": 206000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 19,
+      "maximum_weight": 10
+    },
+    {
+      "step": 207000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 19,
+      "maximum_weight": 10
+    },
+    {
+      "step": 208000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 18,
+      "maximum_weight": 10
+    },
+    {
+      "step": 209000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 24,
+      "maximum_weight": 10
+    },
+    {
+      "step": 210000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 20,
+      "maximum_weight": 10
+    },
+    {
+      "step": 211000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 25,
+      "maximum_weight": 10
+    },
+    {
+      "step": 212000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 25,
+      "maximum_weight": 10
+    },
+    {
+      "step": 213000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 26,
+      "maximum_weight": 10
+    },
+    {
+      "step": 214000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 29,
+      "maximum_weight": 10
+    },
+    {
+      "step": 215000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 27,
+      "maximum_weight": 10
+    },
+    {
+      "step": 216000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 24,
+      "maximum_weight": 10
+    },
+    {
+      "step": 217000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 27,
+      "maximum_weight": 10
+    },
+    {
+      "step": 218000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 19,
+      "maximum_weight": 10
+    },
+    {
+      "step": 219000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 22,
+      "maximum_weight": 10
+    },
+    {
+      "step": 220000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 20,
+      "maximum_weight": 10
+    },
+    {
+      "step": 221000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 21,
+      "maximum_weight": 10
+    },
+    {
+      "step": 222000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 2,
+      "weighted_violations": 34,
+      "maximum_weight": 10
+    },
+    {
+      "step": 223000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 27,
+      "maximum_weight": 10
+    },
+    {
+      "step": 224000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 25,
+      "maximum_weight": 10
+    },
+    {
+      "step": 225000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 22,
+      "maximum_weight": 10
+    },
+    {
+      "step": 226000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 26,
+      "maximum_weight": 10
+    },
+    {
+      "step": 227000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 32,
+      "maximum_weight": 10
+    },
+    {
+      "step": 228000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 23,
+      "maximum_weight": 10
+    },
+    {
+      "step": 229000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 26,
+      "maximum_weight": 10
+    },
+    {
+      "step": 230000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 24,
+      "maximum_weight": 10
+    },
+    {
+      "step": 231000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 26,
+      "maximum_weight": 10
+    },
+    {
+      "step": 232000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 27,
+      "maximum_weight": 10
+    },
+    {
+      "step": 233000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 22,
+      "maximum_weight": 10
+    },
+    {
+      "step": 234000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 29,
+      "maximum_weight": 10
+    },
+    {
+      "step": 235000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 2,
+      "weighted_violations": 40,
+      "maximum_weight": 10
+    },
+    {
+      "step": 236000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 29,
+      "maximum_weight": 10
+    },
+    {
+      "step": 237000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 28,
+      "maximum_weight": 10
+    },
+    {
+      "step": 238000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 2,
+      "weighted_violations": 33,
+      "maximum_weight": 10
+    },
+    {
+      "step": 239000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 24,
+      "maximum_weight": 10
+    },
+    {
+      "step": 240000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 21,
+      "maximum_weight": 10
+    },
+    {
+      "step": 241000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 23,
+      "maximum_weight": 10
+    },
+    {
+      "step": 242000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 21,
+      "maximum_weight": 10
+    },
+    {
+      "step": 243000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 29,
+      "maximum_weight": 10
+    },
+    {
+      "step": 244000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 31,
+      "maximum_weight": 10
+    },
+    {
+      "step": 245000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 2,
+      "weighted_violations": 37,
+      "maximum_weight": 11
+    },
+    {
+      "step": 246000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 36,
+      "maximum_weight": 11
+    },
+    {
+      "step": 247000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 2,
+      "weighted_violations": 43,
+      "maximum_weight": 11
+    },
+    {
+      "step": 248000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 2,
+      "weighted_violations": 40,
+      "maximum_weight": 11
+    },
+    {
+      "step": 249000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 2,
+      "weighted_violations": 35,
+      "maximum_weight": 11
+    },
+    {
+      "step": 250000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 21,
+      "maximum_weight": 11
+    },
+    {
+      "step": 251000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 31,
+      "maximum_weight": 11
+    },
+    {
+      "step": 252000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 30,
+      "maximum_weight": 11
+    },
+    {
+      "step": 253000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 25,
+      "maximum_weight": 11
+    },
+    {
+      "step": 254000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 29,
+      "maximum_weight": 11
+    },
+    {
+      "step": 255000,
+      "event": "reweight",
+      "violations": 3,
+      "best_violations": 2,
+      "weighted_violations": 30,
+      "maximum_weight": 12
+    },
+    {
+      "step": 256000,
+      "event": "reweight",
+      "violations": 3,
+      "best_violations": 2,
+      "weighted_violations": 29,
+      "maximum_weight": 12
+    },
+    {
+      "step": 257000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 25,
+      "maximum_weight": 12
+    },
+    {
+      "step": 258000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 29,
+      "maximum_weight": 12
+    },
+    {
+      "step": 259000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 28,
+      "maximum_weight": 12
+    },
+    {
+      "step": 260000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 29,
+      "maximum_weight": 12
+    },
+    {
+      "step": 261000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 26,
+      "maximum_weight": 12
+    },
+    {
+      "step": 262000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 29,
+      "maximum_weight": 12
+    },
+    {
+      "step": 263000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 2,
+      "weighted_violations": 37,
+      "maximum_weight": 12
+    },
+    {
+      "step": 264000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 28,
+      "maximum_weight": 12
+    },
+    {
+      "step": 265000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 32,
+      "maximum_weight": 12
+    },
+    {
+      "step": 266000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 29,
+      "maximum_weight": 12
+    },
+    {
+      "step": 267000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 26,
+      "maximum_weight": 12
+    },
+    {
+      "step": 268000,
+      "event": "reweight",
+      "violations": 2,
+      "best_violations": 2,
+      "weighted_violations": 24,
+      "maximum_weight": 13
+    },
+    {
+      "step": 269000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 26,
+      "maximum_weight": 13
+    },
+    {
+      "step": 270000,
+      "event": "reweight",
+      "violations": 3,
+      "best_violations": 2,
+      "weighted_violations": 21,
+      "maximum_weight": 13
+    },
+    {
+      "step": 271000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 2,
+      "weighted_violations": 44,
+      "maximum_weight": 13
+    },
+    {
+      "step": 272000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 26,
+      "maximum_weight": 13
+    },
+    {
+      "step": 273000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 24,
+      "maximum_weight": 13
+    },
+    {
+      "step": 274000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 24,
+      "maximum_weight": 13
+    },
+    {
+      "step": 275000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 30,
+      "maximum_weight": 13
+    },
+    {
+      "step": 276000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 31,
+      "maximum_weight": 13
+    },
+    {
+      "step": 277000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 2,
+      "weighted_violations": 39,
+      "maximum_weight": 13
+    },
+    {
+      "step": 278000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 2,
+      "weighted_violations": 39,
+      "maximum_weight": 13
+    },
+    {
+      "step": 279000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 2,
+      "weighted_violations": 34,
+      "maximum_weight": 13
+    },
+    {
+      "step": 280000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 29,
+      "maximum_weight": 13
+    },
+    {
+      "step": 281000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 32,
+      "maximum_weight": 13
+    },
+    {
+      "step": 282000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 35,
+      "maximum_weight": 13
+    },
+    {
+      "step": 283000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 38,
+      "maximum_weight": 13
+    },
+    {
+      "step": 284000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 2,
+      "weighted_violations": 40,
+      "maximum_weight": 13
+    },
+    {
+      "step": 285000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 29,
+      "maximum_weight": 14
+    },
+    {
+      "step": 286000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 28,
+      "maximum_weight": 14
+    },
+    {
+      "step": 287000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 2,
+      "weighted_violations": 38,
+      "maximum_weight": 14
+    },
+    {
+      "step": 288000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 28,
+      "maximum_weight": 14
+    },
+    {
+      "step": 289000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 33,
+      "maximum_weight": 14
+    },
+    {
+      "step": 290000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 2,
+      "weighted_violations": 44,
+      "maximum_weight": 15
+    },
+    {
+      "step": 291000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 37,
+      "maximum_weight": 15
+    },
+    {
+      "step": 292000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 31,
+      "maximum_weight": 15
+    },
+    {
+      "step": 293000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 34,
+      "maximum_weight": 15
+    },
+    {
+      "step": 294000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 36,
+      "maximum_weight": 15
+    },
+    {
+      "step": 295000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 35,
+      "maximum_weight": 15
+    },
+    {
+      "step": 296000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 2,
+      "weighted_violations": 46,
+      "maximum_weight": 15
+    },
+    {
+      "step": 297000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 30,
+      "maximum_weight": 15
+    },
+    {
+      "step": 298000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 34,
+      "maximum_weight": 15
+    },
+    {
+      "step": 299000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 36,
+      "maximum_weight": 15
+    },
+    {
+      "step": 300000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 27,
+      "maximum_weight": 15
+    },
+    {
+      "step": 301000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 31,
+      "maximum_weight": 15
+    },
+    {
+      "step": 302000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 28,
+      "maximum_weight": 15
+    },
+    {
+      "step": 303000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 29,
+      "maximum_weight": 15
+    },
+    {
+      "step": 304000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 33,
+      "maximum_weight": 15
+    },
+    {
+      "step": 305000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 39,
+      "maximum_weight": 15
+    },
+    {
+      "step": 306000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 34,
+      "maximum_weight": 15
+    },
+    {
+      "step": 307000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 25,
+      "maximum_weight": 15
+    },
+    {
+      "step": 308000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 2,
+      "weighted_violations": 49,
+      "maximum_weight": 15
+    },
+    {
+      "step": 309000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 2,
+      "weighted_violations": 33,
+      "maximum_weight": 15
+    },
+    {
+      "step": 310000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 27,
+      "maximum_weight": 15
+    },
+    {
+      "step": 311000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 2,
+      "weighted_violations": 44,
+      "maximum_weight": 15
+    },
+    {
+      "step": 312000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 36,
+      "maximum_weight": 15
+    },
+    {
+      "step": 313000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 36,
+      "maximum_weight": 15
+    },
+    {
+      "step": 314000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 31,
+      "maximum_weight": 15
+    },
+    {
+      "step": 315000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 35,
+      "maximum_weight": 15
+    },
+    {
+      "step": 316000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 32,
+      "maximum_weight": 15
+    },
+    {
+      "step": 317000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 58,
+      "maximum_weight": 15
+    },
+    {
+      "step": 318000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 30,
+      "maximum_weight": 15
+    },
+    {
+      "step": 319000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 41,
+      "maximum_weight": 15
+    },
+    {
+      "step": 320000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 33,
+      "maximum_weight": 15
+    },
+    {
+      "step": 321000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 33,
+      "maximum_weight": 15
+    },
+    {
+      "step": 322000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 39,
+      "maximum_weight": 15
+    },
+    {
+      "step": 323000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 38,
+      "maximum_weight": 15
+    },
+    {
+      "step": 324000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 2,
+      "weighted_violations": 48,
+      "maximum_weight": 15
+    },
+    {
+      "step": 325000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 2,
+      "weighted_violations": 51,
+      "maximum_weight": 15
+    },
+    {
+      "step": 326000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 2,
+      "weighted_violations": 49,
+      "maximum_weight": 15
+    },
+    {
+      "step": 327000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 38,
+      "maximum_weight": 15
+    },
+    {
+      "step": 328000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 42,
+      "maximum_weight": 15
+    },
+    {
+      "step": 329000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 45,
+      "maximum_weight": 15
+    },
+    {
+      "step": 330000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 2,
+      "weighted_violations": 36,
+      "maximum_weight": 15
+    },
+    {
+      "step": 331000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 2,
+      "weighted_violations": 43,
+      "maximum_weight": 15
+    },
+    {
+      "step": 332000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 33,
+      "maximum_weight": 15
+    },
+    {
+      "step": 333000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 34,
+      "maximum_weight": 15
+    },
+    {
+      "step": 334000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 2,
+      "weighted_violations": 46,
+      "maximum_weight": 15
+    },
+    {
+      "step": 335000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 35,
+      "maximum_weight": 15
+    },
+    {
+      "step": 336000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 36,
+      "maximum_weight": 16
+    },
+    {
+      "step": 337000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 38,
+      "maximum_weight": 17
+    },
+    {
+      "step": 338000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 31,
+      "maximum_weight": 17
+    },
+    {
+      "step": 339000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 34,
+      "maximum_weight": 17
+    },
+    {
+      "step": 340000,
+      "event": "reweight",
+      "violations": 3,
+      "best_violations": 2,
+      "weighted_violations": 33,
+      "maximum_weight": 17
+    },
+    {
+      "step": 341000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 2,
+      "weighted_violations": 47,
+      "maximum_weight": 17
+    },
+    {
+      "step": 342000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 36,
+      "maximum_weight": 17
+    },
+    {
+      "step": 343000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 2,
+      "weighted_violations": 43,
+      "maximum_weight": 17
+    },
+    {
+      "step": 344000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 2,
+      "weighted_violations": 50,
+      "maximum_weight": 17
+    },
+    {
+      "step": 345000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 2,
+      "weighted_violations": 57,
+      "maximum_weight": 17
+    },
+    {
+      "step": 346000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 2,
+      "weighted_violations": 52,
+      "maximum_weight": 17
+    },
+    {
+      "step": 347000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 2,
+      "weighted_violations": 42,
+      "maximum_weight": 17
+    },
+    {
+      "step": 348000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 32,
+      "maximum_weight": 17
+    },
+    {
+      "step": 349000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 34,
+      "maximum_weight": 17
+    },
+    {
+      "step": 350000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 2,
+      "weighted_violations": 36,
+      "maximum_weight": 17
+    },
+    {
+      "step": 351000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 2,
+      "weighted_violations": 43,
+      "maximum_weight": 17
+    },
+    {
+      "step": 352000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 2,
+      "weighted_violations": 42,
+      "maximum_weight": 17
+    },
+    {
+      "step": 353000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 2,
+      "weighted_violations": 45,
+      "maximum_weight": 17
+    },
+    {
+      "step": 354000,
+      "event": "reweight",
+      "violations": 21,
+      "best_violations": 2,
+      "weighted_violations": 67,
+      "maximum_weight": 17
+    },
+    {
+      "step": 355000,
+      "event": "reweight",
+      "violations": 20,
+      "best_violations": 2,
+      "weighted_violations": 64,
+      "maximum_weight": 17
+    },
+    {
+      "step": 356000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 2,
+      "weighted_violations": 41,
+      "maximum_weight": 17
+    },
+    {
+      "step": 357000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 2,
+      "weighted_violations": 44,
+      "maximum_weight": 17
+    },
+    {
+      "step": 358000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 2,
+      "weighted_violations": 45,
+      "maximum_weight": 17
+    },
+    {
+      "step": 359000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 2,
+      "weighted_violations": 56,
+      "maximum_weight": 17
+    },
+    {
+      "step": 360000,
+      "event": "reweight",
+      "violations": 17,
+      "best_violations": 2,
+      "weighted_violations": 53,
+      "maximum_weight": 17
+    },
+    {
+      "step": 361000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 43,
+      "maximum_weight": 17
+    },
+    {
+      "step": 362000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 2,
+      "weighted_violations": 53,
+      "maximum_weight": 17
+    },
+    {
+      "step": 363000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 42,
+      "maximum_weight": 17
+    },
+    {
+      "step": 364000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 2,
+      "weighted_violations": 51,
+      "maximum_weight": 17
+    },
+    {
+      "step": 365000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 42,
+      "maximum_weight": 17
+    },
+    {
+      "step": 366000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 2,
+      "weighted_violations": 59,
+      "maximum_weight": 17
+    },
+    {
+      "step": 367000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 2,
+      "weighted_violations": 53,
+      "maximum_weight": 17
+    },
+    {
+      "step": 368000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 43,
+      "maximum_weight": 17
+    },
+    {
+      "step": 369000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 2,
+      "weighted_violations": 65,
+      "maximum_weight": 17
+    },
+    {
+      "step": 370000,
+      "event": "reweight",
+      "violations": 19,
+      "best_violations": 2,
+      "weighted_violations": 60,
+      "maximum_weight": 17
+    },
+    {
+      "step": 371000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 2,
+      "weighted_violations": 52,
+      "maximum_weight": 17
+    },
+    {
+      "step": 372000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 2,
+      "weighted_violations": 38,
+      "maximum_weight": 17
+    },
+    {
+      "step": 373000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 32,
+      "maximum_weight": 17
+    },
+    {
+      "step": 374000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 25,
+      "maximum_weight": 17
+    },
+    {
+      "step": 375000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 29,
+      "maximum_weight": 17
+    },
+    {
+      "step": 376000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 34,
+      "maximum_weight": 17
+    },
+    {
+      "step": 377000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 31,
+      "maximum_weight": 17
+    },
+    {
+      "step": 378000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 34,
+      "maximum_weight": 17
+    },
+    {
+      "step": 379000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 23,
+      "maximum_weight": 17
+    },
+    {
+      "step": 380000,
+      "event": "reweight",
+      "violations": 3,
+      "best_violations": 2,
+      "weighted_violations": 25,
+      "maximum_weight": 17
+    },
+    {
+      "step": 381000,
+      "event": "reweight",
+      "violations": 3,
+      "best_violations": 2,
+      "weighted_violations": 26,
+      "maximum_weight": 17
+    },
+    {
+      "step": 382000,
+      "event": "reweight",
+      "violations": 3,
+      "best_violations": 2,
+      "weighted_violations": 29,
+      "maximum_weight": 17
+    },
+    {
+      "step": 383000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 30,
+      "maximum_weight": 17
+    },
+    {
+      "step": 384000,
+      "event": "reweight",
+      "violations": 3,
+      "best_violations": 2,
+      "weighted_violations": 29,
+      "maximum_weight": 17
+    },
+    {
+      "step": 385000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 37,
+      "maximum_weight": 17
+    },
+    {
+      "step": 386000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 38,
+      "maximum_weight": 17
+    },
+    {
+      "step": 387000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 37,
+      "maximum_weight": 17
+    },
+    {
+      "step": 388000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 30,
+      "maximum_weight": 17
+    },
+    {
+      "step": 389000,
+      "event": "reweight",
+      "violations": 3,
+      "best_violations": 2,
+      "weighted_violations": 28,
+      "maximum_weight": 17
+    },
+    {
+      "step": 390000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 36,
+      "maximum_weight": 17
+    },
+    {
+      "step": 391000,
+      "event": "reweight",
+      "violations": 2,
+      "best_violations": 2,
+      "weighted_violations": 32,
+      "maximum_weight": 18
+    },
+    {
+      "step": 392000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 35,
+      "maximum_weight": 18
+    },
+    {
+      "step": 393000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 2,
+      "weighted_violations": 43,
+      "maximum_weight": 18
+    },
+    {
+      "step": 394000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 41,
+      "maximum_weight": 18
+    },
+    {
+      "step": 395000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 2,
+      "weighted_violations": 42,
+      "maximum_weight": 18
+    },
+    {
+      "step": 396000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 35,
+      "maximum_weight": 18
+    },
+    {
+      "step": 397000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 36,
+      "maximum_weight": 18
+    },
+    {
+      "step": 398000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 2,
+      "weighted_violations": 55,
+      "maximum_weight": 18
+    },
+    {
+      "step": 399000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 38,
+      "maximum_weight": 18
+    },
+    {
+      "step": 400000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 40,
+      "maximum_weight": 18
+    },
+    {
+      "step": 401000,
+      "event": "reweight",
+      "violations": 3,
+      "best_violations": 2,
+      "weighted_violations": 38,
+      "maximum_weight": 19
+    },
+    {
+      "step": 402000,
+      "event": "reweight",
+      "violations": 3,
+      "best_violations": 2,
+      "weighted_violations": 29,
+      "maximum_weight": 19
+    },
+    {
+      "step": 403000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 35,
+      "maximum_weight": 19
+    },
+    {
+      "step": 404000,
+      "event": "reweight",
+      "violations": 2,
+      "best_violations": 2,
+      "weighted_violations": 31,
+      "maximum_weight": 20
+    },
+    {
+      "step": 405000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 32,
+      "maximum_weight": 20
+    },
+    {
+      "step": 406000,
+      "event": "reweight",
+      "violations": 3,
+      "best_violations": 2,
+      "weighted_violations": 32,
+      "maximum_weight": 20
+    },
+    {
+      "step": 407000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 36,
+      "maximum_weight": 20
+    },
+    {
+      "step": 408000,
+      "event": "reweight",
+      "violations": 3,
+      "best_violations": 2,
+      "weighted_violations": 33,
+      "maximum_weight": 20
+    },
+    {
+      "step": 409000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 36,
+      "maximum_weight": 20
+    },
+    {
+      "step": 410000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 40,
+      "maximum_weight": 20
+    },
+    {
+      "step": 411000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 34,
+      "maximum_weight": 20
+    },
+    {
+      "step": 412000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 35,
+      "maximum_weight": 20
+    },
+    {
+      "step": 413000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 41,
+      "maximum_weight": 20
+    },
+    {
+      "step": 414000,
+      "event": "reweight",
+      "violations": 17,
+      "best_violations": 2,
+      "weighted_violations": 64,
+      "maximum_weight": 20
+    },
+    {
+      "step": 415000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 2,
+      "weighted_violations": 52,
+      "maximum_weight": 20
+    },
+    {
+      "step": 416000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 60,
+      "maximum_weight": 21
+    },
+    {
+      "step": 417000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 33,
+      "maximum_weight": 21
+    },
+    {
+      "step": 418000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 2,
+      "weighted_violations": 43,
+      "maximum_weight": 21
+    },
+    {
+      "step": 419000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 41,
+      "maximum_weight": 21
+    },
+    {
+      "step": 420000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 2,
+      "weighted_violations": 53,
+      "maximum_weight": 21
+    },
+    {
+      "step": 421000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 2,
+      "weighted_violations": 55,
+      "maximum_weight": 21
+    },
+    {
+      "step": 422000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 2,
+      "weighted_violations": 56,
+      "maximum_weight": 21
+    },
+    {
+      "step": 423000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 2,
+      "weighted_violations": 43,
+      "maximum_weight": 21
+    },
+    {
+      "step": 424000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 2,
+      "weighted_violations": 79,
+      "maximum_weight": 21
+    },
+    {
+      "step": 425000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 2,
+      "weighted_violations": 53,
+      "maximum_weight": 21
+    },
+    {
+      "step": 426000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 2,
+      "weighted_violations": 43,
+      "maximum_weight": 21
+    },
+    {
+      "step": 427000,
+      "event": "reweight",
+      "violations": 18,
+      "best_violations": 2,
+      "weighted_violations": 63,
+      "maximum_weight": 21
+    },
+    {
+      "step": 428000,
+      "event": "reweight",
+      "violations": 17,
+      "best_violations": 2,
+      "weighted_violations": 60,
+      "maximum_weight": 21
+    },
+    {
+      "step": 429000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 54,
+      "maximum_weight": 21
+    },
+    {
+      "step": 430000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 47,
+      "maximum_weight": 21
+    },
+    {
+      "step": 431000,
+      "event": "reweight",
+      "violations": 22,
+      "best_violations": 2,
+      "weighted_violations": 66,
+      "maximum_weight": 21
+    },
+    {
+      "step": 432000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 2,
+      "weighted_violations": 52,
+      "maximum_weight": 21
+    },
+    {
+      "step": 433000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 48,
+      "maximum_weight": 21
+    },
+    {
+      "step": 434000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 38,
+      "maximum_weight": 21
+    },
+    {
+      "step": 435000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 40,
+      "maximum_weight": 21
+    },
+    {
+      "step": 436000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 2,
+      "weighted_violations": 53,
+      "maximum_weight": 21
+    },
+    {
+      "step": 437000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 36,
+      "maximum_weight": 21
+    },
+    {
+      "step": 438000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 37,
+      "maximum_weight": 21
+    },
+    {
+      "step": 439000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 45,
+      "maximum_weight": 21
+    },
+    {
+      "step": 440000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 2,
+      "weighted_violations": 57,
+      "maximum_weight": 21
+    },
+    {
+      "step": 441000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 2,
+      "weighted_violations": 46,
+      "maximum_weight": 21
+    },
+    {
+      "step": 442000,
+      "event": "reweight",
+      "violations": 6,
+      "best_violations": 2,
+      "weighted_violations": 48,
+      "maximum_weight": 21
+    },
+    {
+      "step": 443000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 44,
+      "maximum_weight": 21
+    },
+    {
+      "step": 444000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 52,
+      "maximum_weight": 21
+    },
+    {
+      "step": 445000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 2,
+      "weighted_violations": 53,
+      "maximum_weight": 21
+    },
+    {
+      "step": 446000,
+      "event": "reweight",
+      "violations": 17,
+      "best_violations": 2,
+      "weighted_violations": 58,
+      "maximum_weight": 21
+    },
+    {
+      "step": 447000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 44,
+      "maximum_weight": 21
+    },
+    {
+      "step": 448000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 2,
+      "weighted_violations": 50,
+      "maximum_weight": 21
+    },
+    {
+      "step": 449000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 2,
+      "weighted_violations": 51,
+      "maximum_weight": 21
+    },
+    {
+      "step": 450000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 2,
+      "weighted_violations": 70,
+      "maximum_weight": 21
+    },
+    {
+      "step": 451000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 45,
+      "maximum_weight": 21
+    },
+    {
+      "step": 452000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 2,
+      "weighted_violations": 57,
+      "maximum_weight": 21
+    },
+    {
+      "step": 453000,
+      "event": "reweight",
+      "violations": 16,
+      "best_violations": 2,
+      "weighted_violations": 61,
+      "maximum_weight": 21
+    },
+    {
+      "step": 454000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 38,
+      "maximum_weight": 21
+    },
+    {
+      "step": 455000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 36,
+      "maximum_weight": 21
+    },
+    {
+      "step": 456000,
+      "event": "reweight",
+      "violations": 4,
+      "best_violations": 2,
+      "weighted_violations": 35,
+      "maximum_weight": 21
+    },
+    {
+      "step": 457000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 2,
+      "weighted_violations": 48,
+      "maximum_weight": 21
+    },
+    {
+      "step": 458000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 2,
+      "weighted_violations": 50,
+      "maximum_weight": 21
+    },
+    {
+      "step": 459000,
+      "event": "reweight",
+      "violations": 19,
+      "best_violations": 2,
+      "weighted_violations": 73,
+      "maximum_weight": 21
+    },
+    {
+      "step": 460000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 2,
+      "weighted_violations": 53,
+      "maximum_weight": 21
+    },
+    {
+      "step": 461000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 44,
+      "maximum_weight": 21
+    },
+    {
+      "step": 462000,
+      "event": "reweight",
+      "violations": 20,
+      "best_violations": 2,
+      "weighted_violations": 75,
+      "maximum_weight": 21
+    },
+    {
+      "step": 463000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 52,
+      "maximum_weight": 21
+    },
+    {
+      "step": 464000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 2,
+      "weighted_violations": 64,
+      "maximum_weight": 21
+    },
+    {
+      "step": 465000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 2,
+      "weighted_violations": 58,
+      "maximum_weight": 21
+    },
+    {
+      "step": 466000,
+      "event": "reweight",
+      "violations": 20,
+      "best_violations": 2,
+      "weighted_violations": 74,
+      "maximum_weight": 21
+    },
+    {
+      "step": 467000,
+      "event": "reweight",
+      "violations": 20,
+      "best_violations": 2,
+      "weighted_violations": 73,
+      "maximum_weight": 21
+    },
+    {
+      "step": 468000,
+      "event": "reweight",
+      "violations": 7,
+      "best_violations": 2,
+      "weighted_violations": 51,
+      "maximum_weight": 21
+    },
+    {
+      "step": 469000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 2,
+      "weighted_violations": 65,
+      "maximum_weight": 21
+    },
+    {
+      "step": 470000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 62,
+      "maximum_weight": 21
+    },
+    {
+      "step": 471000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 2,
+      "weighted_violations": 50,
+      "maximum_weight": 21
+    },
+    {
+      "step": 472000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 47,
+      "maximum_weight": 21
+    },
+    {
+      "step": 473000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 2,
+      "weighted_violations": 54,
+      "maximum_weight": 21
+    },
+    {
+      "step": 474000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 47,
+      "maximum_weight": 21
+    },
+    {
+      "step": 475000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 2,
+      "weighted_violations": 54,
+      "maximum_weight": 21
+    },
+    {
+      "step": 476000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 48,
+      "maximum_weight": 21
+    },
+    {
+      "step": 477000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 50,
+      "maximum_weight": 21
+    },
+    {
+      "step": 478000,
+      "event": "reweight",
+      "violations": 5,
+      "best_violations": 2,
+      "weighted_violations": 53,
+      "maximum_weight": 21
+    },
+    {
+      "step": 479000,
+      "event": "reweight",
+      "violations": 9,
+      "best_violations": 2,
+      "weighted_violations": 57,
+      "maximum_weight": 21
+    },
+    {
+      "step": 480000,
+      "event": "reweight",
+      "violations": 20,
+      "best_violations": 2,
+      "weighted_violations": 76,
+      "maximum_weight": 21
+    },
+    {
+      "step": 481000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 58,
+      "maximum_weight": 21
+    },
+    {
+      "step": 482000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 53,
+      "maximum_weight": 21
+    },
+    {
+      "step": 483000,
+      "event": "reweight",
+      "violations": 17,
+      "best_violations": 2,
+      "weighted_violations": 65,
+      "maximum_weight": 21
+    },
+    {
+      "step": 484000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 2,
+      "weighted_violations": 56,
+      "maximum_weight": 21
+    },
+    {
+      "step": 485000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 2,
+      "weighted_violations": 59,
+      "maximum_weight": 21
+    },
+    {
+      "step": 486000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 2,
+      "weighted_violations": 46,
+      "maximum_weight": 21
+    },
+    {
+      "step": 487000,
+      "event": "reweight",
+      "violations": 8,
+      "best_violations": 2,
+      "weighted_violations": 46,
+      "maximum_weight": 21
+    },
+    {
+      "step": 488000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 2,
+      "weighted_violations": 56,
+      "maximum_weight": 21
+    },
+    {
+      "step": 489000,
+      "event": "reweight",
+      "violations": 10,
+      "best_violations": 2,
+      "weighted_violations": 62,
+      "maximum_weight": 21
+    },
+    {
+      "step": 490000,
+      "event": "reweight",
+      "violations": 12,
+      "best_violations": 2,
+      "weighted_violations": 57,
+      "maximum_weight": 21
+    },
+    {
+      "step": 491000,
+      "event": "reweight",
+      "violations": 11,
+      "best_violations": 2,
+      "weighted_violations": 46,
+      "maximum_weight": 21
+    },
+    {
+      "step": 492000,
+      "event": "reweight",
+      "violations": 13,
+      "best_violations": 2,
+      "weighted_violations": 54,
+      "maximum_weight": 21
+    },
+    {
+      "step": 493000,
+      "event": "reweight",
+      "violations": 20,
+      "best_violations": 2,
+      "weighted_violations": 70,
+      "maximum_weight": 21
+    },
+    {
+      "step": 494000,
+      "event": "reweight",
+      "violations": 20,
+      "best_violations": 2,
+      "weighted_violations": 69,
+      "maximum_weight": 21
+    },
+    {
+      "step": 495000,
+      "event": "reweight",
+      "violations": 14,
+      "best_violations": 2,
+      "weighted_violations": 66,
+      "maximum_weight": 21
+    },
+    {
+      "step": 496000,
+      "event": "reweight",
+      "violations": 22,
+      "best_violations": 2,
+      "weighted_violations": 85,
+      "maximum_weight": 21
+    },
+    {
+      "step": 497000,
+      "event": "reweight",
+      "violations": 19,
+      "best_violations": 2,
+      "weighted_violations": 77,
+      "maximum_weight": 21
+    },
+    {
+      "step": 498000,
+      "event": "reweight",
+      "violations": 15,
+      "best_violations": 2,
+      "weighted_violations": 70,
+      "maximum_weight": 21
+    },
+    {
+      "step": 499000,
+      "event": "reweight",
+      "violations": 17,
+      "best_violations": 2,
+      "weighted_violations": 72,
+      "maximum_weight": 21
+    },
+    {
+      "step": 500000,
+      "event": "reweight",
+      "violations": 17,
+      "best_violations": 2,
+      "weighted_violations": 62,
+      "maximum_weight": 21
+    },
+    {
+      "step": 500000,
+      "event": "finished",
+      "violations": 17,
+      "best_violations": 2,
+      "weighted_violations": 62,
+      "maximum_weight": 21
+    }
+  ],
+  "elapsed_seconds": 9.281345800030977,
+  "all_cells_mutable": true,
+  "independently_verified": false,
+  "nonexistence_certified": false,
+  "scope_note": "Heuristic candidate only; failure or residual violations do not prove UNSAT. Any zero-violation candidate requires the separate verifier before a lower-bound claim.",
+  "input_path": "C:\\WFLA\\College Applications\\Application Essays\\Activities\\Geology\\lfree_sat\\inputs\\paper20.json",
+  "exit_code": 0,
+  "process_seconds": 9.389515100046992,
+  "wall_limit_seconds": 20.0,
+  "argv": [
+    "C:\\Users\\ZhuanZ\\anaconda3\\python.exe",
+    "-X",
+    "utf8",
+    "C:\\WFLA\\College Applications\\Application Essays\\Activities\\Geology\\lfree_sat\\local_search.py",
+    "--n",
+    "21",
+    "--input",
+    "C:\\WFLA\\College Applications\\Application Essays\\Activities\\Geology\\lfree_sat\\inputs\\paper20.json",
+    "--seed",
+    "5",
+    "--steps",
+    "500000",
+    "--weight-interval",
+    "1000",
+    "--output",
+    "C:\\WFLA\\College Applications\\Application Essays\\Activities\\Geology\\lfree_sat\\results\\local_holdout01\\n21_s5_w1000.json"
+  ],
+  "independent_violations": 2
+}

@@ -1,0 +1,9303 @@
+{
+  "method": "blocked",
+  "n": 20,
+  "k": 3,
+  "orientation": "paper-lower-left",
+  "source_n": 19,
+  "candidate_input": false,
+  "initial_source_violations": 0,
+  "source_grid_sha256": "a152119ad4631aaf4bd3bba204e21b873d9bac4a6cc12c44cd4ce64c5cda7a5b",
+  "source_grid_hash_format": "UTF-8 compact JSON array, no whitespace or final newline",
+  "source_file_sha256": "de2bed6f4e493bd4a2de2227948552a41de6e05224b13b3f04f4519b287d8fb3",
+  "seed": 0,
+  "solver": "cadical195",
+  "policy": "blocked",
+  "anchor": "bottom_right",
+  "offset": [
+    1,
+    1
+  ],
+  "budget_conflicts": 10000,
+  "budget_kind": "backend_soft_conflict_limit_per_call",
+  "rounds_requested": 500,
+  "core_fraction": 0.15,
+  "timeout_fraction": 0.04,
+  "initial_frozen": 361,
+  "permanent_source_clauses": 0,
+  "same_solver_all_rounds": true,
+  "status": "TIMEOUT",
+  "grid": null,
+  "trace": [
+    {
+      "round": 1,
+      "frozen_before": 361,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 6,
+      "relaxed_count": 1,
+      "relaxed_cells": [
+        {
+          "row": 5,
+          "col": 10,
+          "color": 2,
+          "core_hits": 1
+        }
+      ],
+      "elapsed_seconds": 0.0005318999756127596,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 1,
+        "decisions": 0,
+        "propagations": 434
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 1,
+        "decisions": 0,
+        "propagations": 434
+      },
+      "core_cells": [
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          12
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 360
+    },
+    {
+      "round": 2,
+      "frozen_before": 360,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 6,
+      "relaxed_count": 1,
+      "relaxed_cells": [
+        {
+          "row": 6,
+          "col": 13,
+          "color": 1,
+          "core_hits": 1
+        }
+      ],
+      "elapsed_seconds": 0.00011549994815140963,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 251
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 1,
+        "decisions": 0,
+        "propagations": 685
+      },
+      "core_cells": [
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          15
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 359
+    },
+    {
+      "round": 3,
+      "frozen_before": 359,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 9,
+      "relaxed_count": 2,
+      "relaxed_cells": [
+        {
+          "row": 6,
+          "col": 9,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 8,
+          "col": 7,
+          "color": 0,
+          "core_hits": 2
+        }
+      ],
+      "elapsed_seconds": 6.310001481324434e-05,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 251
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 1,
+        "decisions": 0,
+        "propagations": 936
+      },
+      "core_cells": [
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          8,
+          7
+        ],
+        [
+          8,
+          15
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 357
+    },
+    {
+      "round": 4,
+      "frozen_before": 357,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 11,
+      "relaxed_count": 2,
+      "relaxed_cells": [
+        {
+          "row": 2,
+          "col": 5,
+          "color": 0,
+          "core_hits": 2
+        },
+        {
+          "row": 9,
+          "col": 12,
+          "color": 1,
+          "core_hits": 1
+        }
+      ],
+      "elapsed_seconds": 0.00010280008427798748,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 307
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 1,
+        "decisions": 0,
+        "propagations": 1243
+      },
+      "core_cells": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 355
+    },
+    {
+      "round": 5,
+      "frozen_before": 355,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 12,
+      "relaxed_count": 2,
+      "relaxed_cells": [
+        {
+          "row": 8,
+          "col": 11,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 8,
+          "col": 3,
+          "color": 0,
+          "core_hits": 1
+        }
+      ],
+      "elapsed_seconds": 7.680000271648169e-05,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 454
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 1,
+        "decisions": 0,
+        "propagations": 1697
+      },
+      "core_cells": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          8
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 353
+    },
+    {
+      "round": 6,
+      "frozen_before": 353,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 13,
+      "relaxed_count": 2,
+      "relaxed_cells": [
+        {
+          "row": 9,
+          "col": 8,
+          "color": 2,
+          "core_hits": 2
+        },
+        {
+          "row": 9,
+          "col": 4,
+          "color": 0,
+          "core_hits": 2
+        }
+      ],
+      "elapsed_seconds": 6.3000014051795e-05,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 1,
+        "decisions": 0,
+        "propagations": 318
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 2,
+        "decisions": 0,
+        "propagations": 2015
+      },
+      "core_cells": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          8
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 351
+    },
+    {
+      "round": 7,
+      "frozen_before": 351,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 31,
+      "relaxed_count": 5,
+      "relaxed_cells": [
+        {
+          "row": 10,
+          "col": 9,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 4,
+          "col": 8,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 7,
+          "col": 8,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 8,
+          "col": 4,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 6,
+          "col": 4,
+          "color": 2,
+          "core_hits": 1
+        }
+      ],
+      "elapsed_seconds": 0.0001241000136360526,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 366
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 2,
+        "decisions": 0,
+        "propagations": 2381
+      },
+      "core_cells": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          9
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 346
+    },
+    {
+      "round": 8,
+      "frozen_before": 346,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 34,
+      "relaxed_count": 6,
+      "relaxed_cells": [
+        {
+          "row": 8,
+          "col": 6,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 5,
+          "col": 9,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 4,
+          "col": 5,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 3,
+          "col": 8,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 10,
+          "col": 3,
+          "color": 2,
+          "core_hits": 2
+        }
+      ],
+      "elapsed_seconds": 7.38000962883234e-05,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 384
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 2,
+        "decisions": 0,
+        "propagations": 2765
+      },
+      "core_cells": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 340
+    },
+    {
+      "round": 9,
+      "frozen_before": 340,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 18,
+      "relaxed_count": 3,
+      "relaxed_cells": [
+        {
+          "row": 10,
+          "col": 12,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 10,
+          "col": 13,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 9,
+          "col": 10,
+          "color": 0,
+          "core_hits": 3
+        }
+      ],
+      "elapsed_seconds": 0.00010539998766034842,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 0,
+        "decisions": 0,
+        "propagations": 579
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 2,
+        "decisions": 0,
+        "propagations": 3344
+      },
+      "core_cells": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          10,
+          13
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 337
+    },
+    {
+      "round": 10,
+      "frozen_before": 337,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 86,
+      "relaxed_count": 13,
+      "relaxed_cells": [
+        {
+          "row": 2,
+          "col": 4,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 3,
+          "col": 10,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 1,
+          "col": 8,
+          "color": 2,
+          "core_hits": 3
+        },
+        {
+          "row": 3,
+          "col": 11,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 1,
+          "col": 7,
+          "color": 2,
+          "core_hits": 3
+        },
+        {
+          "row": 8,
+          "col": 9,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 8,
+          "col": 10,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 5,
+          "col": 6,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 7,
+          "col": 5,
+          "color": 1,
+          "core_hits": 3
+        },
+        {
+          "row": 8,
+          "col": 8,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 7,
+          "col": 4,
+          "color": 1,
+          "core_hits": 2
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "color": 1,
+          "core_hits": 1
+        }
+      ],
+      "elapsed_seconds": 0.00015089998487383127,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 2,
+        "decisions": 0,
+        "propagations": 498
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 4,
+        "decisions": 0,
+        "propagations": 3842
+      },
+      "core_cells": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          4
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 324
+    },
+    {
+      "round": 11,
+      "frozen_before": 324,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 55,
+      "relaxed_count": 9,
+      "relaxed_cells": [
+        {
+          "row": 2,
+          "col": 8,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 12,
+          "col": 4,
+          "color": 0,
+          "core_hits": 2
+        },
+        {
+          "row": 5,
+          "col": 11,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 8,
+          "col": 13,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 11,
+          "col": 6,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 4,
+          "col": 10,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 2,
+          "col": 6,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 2,
+          "col": 7,
+          "color": 0,
+          "core_hits": 3
+        },
+        {
+          "row": 4,
+          "col": 6,
+          "color": 2,
+          "core_hits": 2
+        }
+      ],
+      "elapsed_seconds": 0.0001238000113517046,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 2,
+        "decisions": 0,
+        "propagations": 666
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 6,
+        "decisions": 0,
+        "propagations": 4508
+      },
+      "core_cells": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          11
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          6
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          12,
+          4
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 315
+    },
+    {
+      "round": 12,
+      "frozen_before": 315,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 74,
+      "relaxed_count": 12,
+      "relaxed_cells": [
+        {
+          "row": 7,
+          "col": 11,
+          "color": 2,
+          "core_hits": 4
+        },
+        {
+          "row": 5,
+          "col": 13,
+          "color": 2,
+          "core_hits": 2
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 4,
+          "col": 7,
+          "color": 1,
+          "core_hits": 9
+        },
+        {
+          "row": 10,
+          "col": 7,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 10,
+          "col": 4,
+          "color": 2,
+          "core_hits": 2
+        },
+        {
+          "row": 9,
+          "col": 11,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 3,
+          "col": 6,
+          "color": 1,
+          "core_hits": 5
+        },
+        {
+          "row": 6,
+          "col": 7,
+          "color": 1,
+          "core_hits": 4
+        },
+        {
+          "row": 6,
+          "col": 6,
+          "color": 1,
+          "core_hits": 2
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "color": 0,
+          "core_hits": 8
+        },
+        {
+          "row": 1,
+          "col": 10,
+          "color": 0,
+          "core_hits": 3
+        }
+      ],
+      "elapsed_seconds": 0.00012630003038793802,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 4,
+        "decisions": 0,
+        "propagations": 720
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 10,
+        "decisions": 0,
+        "propagations": 5228
+      },
+      "core_cells": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          13
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          11,
+          18
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          2
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 303
+    },
+    {
+      "round": 13,
+      "frozen_before": 303,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 89,
+      "relaxed_count": 14,
+      "relaxed_cells": [
+        {
+          "row": 10,
+          "col": 10,
+          "color": 0,
+          "core_hits": 3
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "color": 0,
+          "core_hits": 5
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "color": 0,
+          "core_hits": 3
+        },
+        {
+          "row": 11,
+          "col": 14,
+          "color": 2,
+          "core_hits": 3
+        },
+        {
+          "row": 11,
+          "col": 13,
+          "color": 1,
+          "core_hits": 2
+        },
+        {
+          "row": 9,
+          "col": 7,
+          "color": 2,
+          "core_hits": 3
+        },
+        {
+          "row": 10,
+          "col": 8,
+          "color": 1,
+          "core_hits": 2
+        },
+        {
+          "row": 10,
+          "col": 16,
+          "color": 1,
+          "core_hits": 2
+        },
+        {
+          "row": 11,
+          "col": 19,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 9,
+          "col": 14,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 6,
+          "col": 10,
+          "color": 2,
+          "core_hits": 6
+        },
+        {
+          "row": 11,
+          "col": 8,
+          "color": 0,
+          "core_hits": 2
+        },
+        {
+          "row": 11,
+          "col": 18,
+          "color": 0,
+          "core_hits": 2
+        },
+        {
+          "row": 7,
+          "col": 9,
+          "color": 2,
+          "core_hits": 1
+        }
+      ],
+      "elapsed_seconds": 0.0002804999239742756,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 6,
+        "decisions": 0,
+        "propagations": 787
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 16,
+        "decisions": 0,
+        "propagations": 6015
+      },
+      "core_cells": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          14
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          10,
+          19
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          8
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          11,
+          18
+        ],
+        [
+          11,
+          19
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          3
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 289
+    },
+    {
+      "round": 14,
+      "frozen_before": 289,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 75,
+      "relaxed_count": 12,
+      "relaxed_cells": [
+        {
+          "row": 11,
+          "col": 4,
+          "color": 0,
+          "core_hits": 3
+        },
+        {
+          "row": 12,
+          "col": 8,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 6,
+          "col": 14,
+          "color": 1,
+          "core_hits": 5
+        },
+        {
+          "row": 12,
+          "col": 6,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 11,
+          "col": 9,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 7,
+          "col": 10,
+          "color": 0,
+          "core_hits": 2
+        },
+        {
+          "row": 7,
+          "col": 7,
+          "color": 0,
+          "core_hits": 5
+        },
+        {
+          "row": 3,
+          "col": 12,
+          "color": 1,
+          "core_hits": 3
+        },
+        {
+          "row": 10,
+          "col": 19,
+          "color": 1,
+          "core_hits": 2
+        },
+        {
+          "row": 2,
+          "col": 10,
+          "color": 1,
+          "core_hits": 2
+        },
+        {
+          "row": 8,
+          "col": 14,
+          "color": 0,
+          "core_hits": 4
+        },
+        {
+          "row": 6,
+          "col": 11,
+          "color": 0,
+          "core_hits": 6
+        }
+      ],
+      "elapsed_seconds": 0.00013700011186301708,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 2,
+        "decisions": 0,
+        "propagations": 505
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 18,
+        "decisions": 0,
+        "propagations": 6520
+      },
+      "core_cells": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          10,
+          19
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          4
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          6
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          12,
+          8
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 277
+    },
+    {
+      "round": 15,
+      "frozen_before": 277,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 60,
+      "relaxed_count": 9,
+      "relaxed_cells": [
+        {
+          "row": 13,
+          "col": 4,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 13,
+          "col": 7,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 12,
+          "col": 10,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 10,
+          "col": 15,
+          "color": 2,
+          "core_hits": 4
+        },
+        {
+          "row": 6,
+          "col": 15,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 12,
+          "col": 15,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 10,
+          "col": 1,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 6,
+          "col": 12,
+          "color": 2,
+          "core_hits": 6
+        },
+        {
+          "row": 8,
+          "col": 1,
+          "color": 0,
+          "core_hits": 7
+        }
+      ],
+      "elapsed_seconds": 0.00018319999799132347,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 3,
+        "decisions": 0,
+        "propagations": 658
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 21,
+        "decisions": 0,
+        "propagations": 7178
+      },
+      "core_cells": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          6,
+          17
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          12,
+          15
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          12,
+          18
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          13,
+          4
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          13,
+          7
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 268
+    },
+    {
+      "round": 16,
+      "frozen_before": 268,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 81,
+      "relaxed_count": 13,
+      "relaxed_cells": [
+        {
+          "row": 12,
+          "col": 17,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 13,
+          "col": 6,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 13,
+          "col": 8,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 12,
+          "col": 14,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 6,
+          "col": 16,
+          "color": 0,
+          "core_hits": 5
+        },
+        {
+          "row": 11,
+          "col": 12,
+          "color": 1,
+          "core_hits": 3
+        },
+        {
+          "row": 13,
+          "col": 17,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 5,
+          "col": 14,
+          "color": 1,
+          "core_hits": 6
+        },
+        {
+          "row": 8,
+          "col": 17,
+          "color": 1,
+          "core_hits": 2
+        },
+        {
+          "row": 6,
+          "col": 17,
+          "color": 2,
+          "core_hits": 2
+        },
+        {
+          "row": 3,
+          "col": 14,
+          "color": 2,
+          "core_hits": 2
+        },
+        {
+          "row": 5,
+          "col": 3,
+          "color": 2,
+          "core_hits": 13
+        },
+        {
+          "row": 5,
+          "col": 5,
+          "color": 2,
+          "core_hits": 12
+        }
+      ],
+      "elapsed_seconds": 0.0002106999745592475,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 2,
+        "decisions": 0,
+        "propagations": 633
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 23,
+        "decisions": 0,
+        "propagations": 7811
+      },
+      "core_cells": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          13
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          14
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          16
+        ],
+        [
+          6,
+          17
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          12,
+          18
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          13,
+          6
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          13,
+          17
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 255
+    },
+    {
+      "round": 17,
+      "frozen_before": 255,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 75,
+      "relaxed_count": 12,
+      "relaxed_cells": [
+        {
+          "row": 13,
+          "col": 9,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 7,
+          "col": 18,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 13,
+          "col": 16,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 1,
+          "col": 14,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 13,
+          "col": 12,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 6,
+          "col": 18,
+          "color": 0,
+          "core_hits": 3
+        },
+        {
+          "row": 11,
+          "col": 11,
+          "color": 2,
+          "core_hits": 3
+        },
+        {
+          "row": 13,
+          "col": 14,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 5,
+          "col": 17,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 14,
+          "col": 4,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 13,
+          "col": 10,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 10,
+          "col": 6,
+          "color": 0,
+          "core_hits": 6
+        }
+      ],
+      "elapsed_seconds": 0.0002731999848037958,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 5,
+        "decisions": 0,
+        "propagations": 1010
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 28,
+        "decisions": 0,
+        "propagations": 8821
+      },
+      "core_cells": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          16
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          17
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          18
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          7,
+          18
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          13,
+          10
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          13,
+          16
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          14,
+          3
+        ],
+        [
+          14,
+          4
+        ],
+        [
+          14,
+          5
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 243
+    },
+    {
+      "round": 18,
+      "frozen_before": 243,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 72,
+      "relaxed_count": 11,
+      "relaxed_cells": [
+        {
+          "row": 14,
+          "col": 12,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 14,
+          "col": 15,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 14,
+          "col": 9,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 4,
+          "col": 14,
+          "color": 2,
+          "core_hits": 2
+        },
+        {
+          "row": 4,
+          "col": 1,
+          "color": 0,
+          "core_hits": 9
+        },
+        {
+          "row": 8,
+          "col": 16,
+          "color": 2,
+          "core_hits": 7
+        },
+        {
+          "row": 13,
+          "col": 1,
+          "color": 0,
+          "core_hits": 3
+        },
+        {
+          "row": 10,
+          "col": 14,
+          "color": 0,
+          "core_hits": 3
+        },
+        {
+          "row": 14,
+          "col": 3,
+          "color": 0,
+          "core_hits": 2
+        },
+        {
+          "row": 5,
+          "col": 15,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 12,
+          "col": 12,
+          "color": 1,
+          "core_hits": 4
+        }
+      ],
+      "elapsed_seconds": 0.00017419992946088314,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 1,
+        "decisions": 0,
+        "propagations": 648
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 29,
+        "decisions": 0,
+        "propagations": 9469
+      },
+      "core_cells": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          4,
+          14
+        ],
+        [
+          4,
+          17
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          15
+        ],
+        [
+          5,
+          18
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          19
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          13,
+          19
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          14,
+          3
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          14,
+          7
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          14,
+          15
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 232
+    },
+    {
+      "round": 19,
+      "frozen_before": 232,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 74,
+      "relaxed_count": 12,
+      "relaxed_cells": [
+        {
+          "row": 14,
+          "col": 11,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 15,
+          "col": 10,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 15,
+          "col": 4,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 4,
+          "col": 9,
+          "color": 1,
+          "core_hits": 9
+        },
+        {
+          "row": 15,
+          "col": 8,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 7,
+          "col": 12,
+          "color": 1,
+          "core_hits": 9
+        },
+        {
+          "row": 13,
+          "col": 2,
+          "color": 1,
+          "core_hits": 5
+        },
+        {
+          "row": 15,
+          "col": 5,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 15,
+          "col": 7,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 14,
+          "col": 17,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 13,
+          "col": 11,
+          "color": 1,
+          "core_hits": 3
+        },
+        {
+          "row": 14,
+          "col": 14,
+          "color": 2,
+          "core_hits": 2
+        }
+      ],
+      "elapsed_seconds": 0.00019779999274760485,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 1,
+        "decisions": 0,
+        "propagations": 609
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 30,
+        "decisions": 0,
+        "propagations": 10078
+      },
+      "core_cells": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          14,
+          7
+        ],
+        [
+          14,
+          11
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          14,
+          17
+        ],
+        [
+          14,
+          19
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          15,
+          5
+        ],
+        [
+          15,
+          7
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          15,
+          10
+        ],
+        [
+          15,
+          13
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 220
+    },
+    {
+      "round": 20,
+      "frozen_before": 220,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 58,
+      "relaxed_count": 9,
+      "relaxed_cells": [
+        {
+          "row": 16,
+          "col": 11,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 15,
+          "col": 18,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "color": 2,
+          "core_hits": 8
+        },
+        {
+          "row": 16,
+          "col": 3,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 16,
+          "col": 5,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 16,
+          "col": 9,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 12,
+          "col": 1,
+          "color": 2,
+          "core_hits": 7
+        },
+        {
+          "row": 16,
+          "col": 4,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 15,
+          "col": 3,
+          "color": 1,
+          "core_hits": 1
+        }
+      ],
+      "elapsed_seconds": 0.00020659994333982468,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 6,
+        "decisions": 0,
+        "propagations": 726
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 36,
+        "decisions": 0,
+        "propagations": 10804
+      },
+      "core_cells": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          15,
+          3
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          15,
+          11
+        ],
+        [
+          15,
+          12
+        ],
+        [
+          15,
+          13
+        ],
+        [
+          15,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          16,
+          5
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          16,
+          9
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          16,
+          11
+        ],
+        [
+          16,
+          13
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 211
+    },
+    {
+      "round": 21,
+      "frozen_before": 211,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 87,
+      "relaxed_count": 14,
+      "relaxed_cells": [
+        {
+          "row": 17,
+          "col": 4,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 18,
+          "col": 3,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 16,
+          "col": 16,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 17,
+          "col": 17,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 18,
+          "col": 1,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 16,
+          "col": 8,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 16,
+          "col": 2,
+          "color": 1,
+          "core_hits": 2
+        },
+        {
+          "row": 16,
+          "col": 19,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 16,
+          "col": 14,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 15,
+          "col": 19,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 16,
+          "col": 17,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 7,
+          "col": 14,
+          "color": 1,
+          "core_hits": 7
+        },
+        {
+          "row": 17,
+          "col": 1,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 15,
+          "col": 11,
+          "color": 2,
+          "core_hits": 2
+        }
+      ],
+      "elapsed_seconds": 0.00038240000139921904,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 1,
+        "decisions": 0,
+        "propagations": 834
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 37,
+        "decisions": 0,
+        "propagations": 11638
+      },
+      "core_cells": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          14,
+          7
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          14,
+          19
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          15,
+          11
+        ],
+        [
+          15,
+          13
+        ],
+        [
+          15,
+          14
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          16,
+          7
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          16,
+          13
+        ],
+        [
+          16,
+          14
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          17,
+          4
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          1
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          18,
+          3
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 197
+    },
+    {
+      "round": 22,
+      "frozen_before": 197,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 83,
+      "relaxed_count": 13,
+      "relaxed_cells": [
+        {
+          "row": 17,
+          "col": 15,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 18,
+          "col": 4,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 17,
+          "col": 2,
+          "color": 0,
+          "core_hits": 2
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "color": 1,
+          "core_hits": 10
+        },
+        {
+          "row": 11,
+          "col": 1,
+          "color": 1,
+          "core_hits": 11
+        },
+        {
+          "row": 14,
+          "col": 1,
+          "color": 1,
+          "core_hits": 5
+        },
+        {
+          "row": 15,
+          "col": 14,
+          "color": 1,
+          "core_hits": 3
+        },
+        {
+          "row": 18,
+          "col": 8,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 9,
+          "col": 1,
+          "color": 2,
+          "core_hits": 8
+        },
+        {
+          "row": 14,
+          "col": 13,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 11,
+          "col": 2,
+          "color": 2,
+          "core_hits": 8
+        },
+        {
+          "row": 7,
+          "col": 15,
+          "color": 0,
+          "core_hits": 4
+        },
+        {
+          "row": 16,
+          "col": 7,
+          "color": 2,
+          "core_hits": 2
+        }
+      ],
+      "elapsed_seconds": 0.0003549999091774225,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 9,
+        "decisions": 0,
+        "propagations": 1196
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 46,
+        "decisions": 0,
+        "propagations": 12834
+      },
+      "core_cells": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          14,
+          7
+        ],
+        [
+          14,
+          13
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          15,
+          12
+        ],
+        [
+          15,
+          13
+        ],
+        [
+          15,
+          14
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          16,
+          7
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          16,
+          13
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          17,
+          6
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          18,
+          4
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          18,
+          6
+        ],
+        [
+          18,
+          8
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 184
+    },
+    {
+      "round": 23,
+      "frozen_before": 184,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 86,
+      "relaxed_count": 13,
+      "relaxed_cells": [
+        {
+          "row": 19,
+          "col": 4,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 18,
+          "col": 10,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 18,
+          "col": 16,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 15,
+          "col": 6,
+          "color": 0,
+          "core_hits": 3
+        },
+        {
+          "row": 9,
+          "col": 13,
+          "color": 0,
+          "core_hits": 5
+        },
+        {
+          "row": 18,
+          "col": 18,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 19,
+          "col": 3,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 18,
+          "col": 7,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 15,
+          "col": 2,
+          "color": 0,
+          "core_hits": 3
+        },
+        {
+          "row": 17,
+          "col": 16,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 19,
+          "col": 1,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 17,
+          "col": 19,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 18,
+          "col": 9,
+          "color": 1,
+          "core_hits": 1
+        }
+      ],
+      "elapsed_seconds": 0.00026700005400925875,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 3,
+        "decisions": 0,
+        "propagations": 865
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 49,
+        "decisions": 0,
+        "propagations": 13699
+      },
+      "core_cells": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          19
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          14,
+          7
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          15,
+          2
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          15,
+          12
+        ],
+        [
+          15,
+          13
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          16,
+          13
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          17,
+          6
+        ],
+        [
+          17,
+          9
+        ],
+        [
+          17,
+          10
+        ],
+        [
+          17,
+          12
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          17,
+          19
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          18,
+          6
+        ],
+        [
+          18,
+          7
+        ],
+        [
+          18,
+          9
+        ],
+        [
+          18,
+          10
+        ],
+        [
+          18,
+          11
+        ],
+        [
+          18,
+          12
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          19,
+          3
+        ],
+        [
+          19,
+          4
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 171
+    },
+    {
+      "round": 24,
+      "frozen_before": 171,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 81,
+      "relaxed_count": 13,
+      "relaxed_cells": [
+        {
+          "row": 19,
+          "col": 14,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 18,
+          "col": 14,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 19,
+          "col": 9,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 19,
+          "col": 17,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 6,
+          "col": 1,
+          "color": 2,
+          "core_hits": 11
+        },
+        {
+          "row": 14,
+          "col": 10,
+          "color": 0,
+          "core_hits": 2
+        },
+        {
+          "row": 17,
+          "col": 18,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 19,
+          "col": 6,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 18,
+          "col": 17,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 12,
+          "col": 7,
+          "color": 1,
+          "core_hits": 8
+        },
+        {
+          "row": 9,
+          "col": 5,
+          "color": 1,
+          "core_hits": 19
+        },
+        {
+          "row": 3,
+          "col": 5,
+          "color": 0,
+          "core_hits": 8
+        },
+        {
+          "row": 12,
+          "col": 2,
+          "color": 0,
+          "core_hits": 15
+        }
+      ],
+      "elapsed_seconds": 0.00030890002381056547,
+      "stats_delta": {
+        "restarts": 0,
+        "conflicts": 8,
+        "decisions": 4,
+        "propagations": 1049
+      },
+      "stats_cumulative": {
+        "restarts": 0,
+        "conflicts": 57,
+        "decisions": 4,
+        "propagations": 14748
+      },
+      "core_cells": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          12,
+          2
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          7
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          15,
+          12
+        ],
+        [
+          15,
+          13
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          17,
+          6
+        ],
+        [
+          17,
+          8
+        ],
+        [
+          17,
+          10
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          18,
+          6
+        ],
+        [
+          18,
+          11
+        ],
+        [
+          18,
+          12
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          19,
+          5
+        ],
+        [
+          19,
+          6
+        ],
+        [
+          19,
+          7
+        ],
+        [
+          19,
+          8
+        ],
+        [
+          19,
+          9
+        ],
+        [
+          19,
+          10
+        ],
+        [
+          19,
+          14
+        ],
+        [
+          19,
+          17
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 158
+    },
+    {
+      "round": 25,
+      "frozen_before": 158,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 97,
+      "relaxed_count": 15,
+      "relaxed_cells": [
+        {
+          "row": 19,
+          "col": 19,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 9,
+          "col": 9,
+          "color": 1,
+          "core_hits": 16
+        },
+        {
+          "row": 12,
+          "col": 9,
+          "color": 0,
+          "core_hits": 9
+        },
+        {
+          "row": 15,
+          "col": 13,
+          "color": 2,
+          "core_hits": 7
+        },
+        {
+          "row": 1,
+          "col": 3,
+          "color": 1,
+          "core_hits": 11
+        },
+        {
+          "row": 18,
+          "col": 12,
+          "color": 1,
+          "core_hits": 3
+        },
+        {
+          "row": 11,
+          "col": 7,
+          "color": 2,
+          "core_hits": 10
+        },
+        {
+          "row": 14,
+          "col": 7,
+          "color": 2,
+          "core_hits": 6
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "color": 2,
+          "core_hits": 21
+        },
+        {
+          "row": 19,
+          "col": 18,
+          "color": 2,
+          "core_hits": 1
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "color": 0,
+          "core_hits": 18
+        },
+        {
+          "row": 9,
+          "col": 2,
+          "color": 0,
+          "core_hits": 17
+        },
+        {
+          "row": 6,
+          "col": 2,
+          "color": 0,
+          "core_hits": 13
+        },
+        {
+          "row": 12,
+          "col": 13,
+          "color": 0,
+          "core_hits": 7
+        },
+        {
+          "row": 6,
+          "col": 8,
+          "color": 0,
+          "core_hits": 6
+        }
+      ],
+      "elapsed_seconds": 0.0009837999241426587,
+      "stats_delta": {
+        "restarts": 7,
+        "conflicts": 36,
+        "decisions": 71,
+        "propagations": 3707
+      },
+      "stats_cumulative": {
+        "restarts": 7,
+        "conflicts": 93,
+        "decisions": 75,
+        "propagations": 18455
+      },
+      "core_cells": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          19
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          12,
+          18
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          14,
+          7
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          15,
+          12
+        ],
+        [
+          15,
+          13
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          16,
+          13
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          17,
+          6
+        ],
+        [
+          17,
+          7
+        ],
+        [
+          17,
+          8
+        ],
+        [
+          17,
+          9
+        ],
+        [
+          17,
+          10
+        ],
+        [
+          17,
+          11
+        ],
+        [
+          17,
+          12
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          18,
+          6
+        ],
+        [
+          18,
+          11
+        ],
+        [
+          18,
+          12
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          19,
+          5
+        ],
+        [
+          19,
+          7
+        ],
+        [
+          19,
+          8
+        ],
+        [
+          19,
+          10
+        ],
+        [
+          19,
+          11
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          19,
+          18
+        ],
+        [
+          19,
+          19
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 143
+    },
+    {
+      "round": 26,
+      "frozen_before": 143,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 98,
+      "relaxed_count": 15,
+      "relaxed_cells": [
+        {
+          "row": 12,
+          "col": 11,
+          "color": 1,
+          "core_hits": 2
+        },
+        {
+          "row": 6,
+          "col": 3,
+          "color": 1,
+          "core_hits": 12
+        },
+        {
+          "row": 19,
+          "col": 7,
+          "color": 0,
+          "core_hits": 3
+        },
+        {
+          "row": 19,
+          "col": 15,
+          "color": 0,
+          "core_hits": 2
+        },
+        {
+          "row": 12,
+          "col": 3,
+          "color": 1,
+          "core_hits": 10
+        },
+        {
+          "row": 17,
+          "col": 13,
+          "color": 1,
+          "core_hits": 4
+        },
+        {
+          "row": 17,
+          "col": 7,
+          "color": 1,
+          "core_hits": 2
+        },
+        {
+          "row": 2,
+          "col": 9,
+          "color": 2,
+          "core_hits": 12
+        },
+        {
+          "row": 13,
+          "col": 5,
+          "color": 2,
+          "core_hits": 9
+        },
+        {
+          "row": 12,
+          "col": 19,
+          "color": 2,
+          "core_hits": 7
+        },
+        {
+          "row": 16,
+          "col": 15,
+          "color": 0,
+          "core_hits": 4
+        },
+        {
+          "row": 19,
+          "col": 11,
+          "color": 1,
+          "core_hits": 2
+        },
+        {
+          "row": 7,
+          "col": 6,
+          "color": 1,
+          "core_hits": 13
+        },
+        {
+          "row": 6,
+          "col": 5,
+          "color": 2,
+          "core_hits": 17
+        },
+        {
+          "row": 13,
+          "col": 3,
+          "color": 2,
+          "core_hits": 12
+        }
+      ],
+      "elapsed_seconds": 0.00505959999281913,
+      "stats_delta": {
+        "restarts": 35,
+        "conflicts": 198,
+        "decisions": 519,
+        "propagations": 19163
+      },
+      "stats_cumulative": {
+        "restarts": 42,
+        "conflicts": 291,
+        "decisions": 594,
+        "propagations": 37618
+      },
+      "core_cells": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          7,
+          19
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          9,
+          17
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          12,
+          3
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          12,
+          18
+        ],
+        [
+          12,
+          19
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          13,
+          19
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          15,
+          12
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          16,
+          13
+        ],
+        [
+          16,
+          15
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          17,
+          6
+        ],
+        [
+          17,
+          7
+        ],
+        [
+          17,
+          8
+        ],
+        [
+          17,
+          9
+        ],
+        [
+          17,
+          10
+        ],
+        [
+          17,
+          11
+        ],
+        [
+          17,
+          12
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          18,
+          6
+        ],
+        [
+          18,
+          11
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          19,
+          5
+        ],
+        [
+          19,
+          7
+        ],
+        [
+          19,
+          8
+        ],
+        [
+          19,
+          10
+        ],
+        [
+          19,
+          11
+        ],
+        [
+          19,
+          15
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 128
+    },
+    {
+      "round": 27,
+      "frozen_before": 128,
+      "outcome": "FROZEN_UNSAT",
+      "core_size": 95,
+      "relaxed_count": 15,
+      "relaxed_cells": [
+        {
+          "row": 16,
+          "col": 10,
+          "color": 1,
+          "core_hits": 8
+        },
+        {
+          "row": 9,
+          "col": 3,
+          "color": 1,
+          "core_hits": 24
+        },
+        {
+          "row": 12,
+          "col": 16,
+          "color": 1,
+          "core_hits": 9
+        },
+        {
+          "row": 11,
+          "col": 15,
+          "color": 1,
+          "core_hits": 7
+        },
+        {
+          "row": 17,
+          "col": 3,
+          "color": 1,
+          "core_hits": 7
+        },
+        {
+          "row": 9,
+          "col": 16,
+          "color": 1,
+          "core_hits": 6
+        },
+        {
+          "row": 15,
+          "col": 15,
+          "color": 1,
+          "core_hits": 6
+        },
+        {
+          "row": 18,
+          "col": 5,
+          "color": 0,
+          "core_hits": 6
+        },
+        {
+          "row": 1,
+          "col": 11,
+          "color": 1,
+          "core_hits": 5
+        },
+        {
+          "row": 14,
+          "col": 16,
+          "color": 1,
+          "core_hits": 5
+        },
+        {
+          "row": 9,
+          "col": 19,
+          "color": 1,
+          "core_hits": 2
+        },
+        {
+          "row": 11,
+          "col": 5,
+          "color": 0,
+          "core_hits": 17
+        },
+        {
+          "row": 4,
+          "col": 12,
+          "color": 0,
+          "core_hits": 5
+        },
+        {
+          "row": 14,
+          "col": 5,
+          "color": 0,
+          "core_hits": 10
+        },
+        {
+          "row": 5,
+          "col": 12,
+          "color": 0,
+          "core_hits": 16
+        }
+      ],
+      "elapsed_seconds": 0.32337899995036423,
+      "stats_delta": {
+        "restarts": 558,
+        "conflicts": 8043,
+        "decisions": 14483,
+        "propagations": 673570
+      },
+      "stats_cumulative": {
+        "restarts": 600,
+        "conflicts": 8334,
+        "decisions": 15077,
+        "propagations": 711188
+      },
+      "core_cells": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          2,
+          12
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          4,
+          15
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          2
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          7,
+          19
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          9,
+          17
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          11,
+          5
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          12,
+          5
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          12,
+          18
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          13,
+          18
+        ],
+        [
+          13,
+          19
+        ],
+        [
+          14,
+          2
+        ],
+        [
+          14,
+          5
+        ],
+        [
+          14,
+          6
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          14,
+          18
+        ],
+        [
+          14,
+          19
+        ],
+        [
+          15,
+          1
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          15,
+          12
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          16,
+          1
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          16,
+          13
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          17,
+          3
+        ],
+        [
+          17,
+          5
+        ],
+        [
+          17,
+          6
+        ],
+        [
+          17,
+          8
+        ],
+        [
+          17,
+          9
+        ],
+        [
+          17,
+          10
+        ],
+        [
+          17,
+          11
+        ],
+        [
+          17,
+          12
+        ],
+        [
+          17,
+          14
+        ],
+        [
+          18,
+          2
+        ],
+        [
+          18,
+          5
+        ],
+        [
+          18,
+          6
+        ],
+        [
+          18,
+          11
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          19,
+          5
+        ],
+        [
+          19,
+          8
+        ],
+        [
+          19,
+          10
+        ]
+      ],
+      "relaxation_reason": "unsat_core",
+      "frozen_after": 113
+    },
+    {
+      "round": 28,
+      "frozen_before": 113,
+      "outcome": "BUDGET_EXHAUSTED",
+      "core_size": null,
+      "relaxed_count": 5,
+      "relaxed_cells": [
+        {
+          "row": 9,
+          "col": 18,
+          "color": 2,
+          "core_hits": 0
+        },
+        {
+          "row": 17,
+          "col": 5,
+          "color": 2,
+          "core_hits": 7
+        },
+        {
+          "row": 8,
+          "col": 15,
+          "color": 0,
+          "core_hits": 17
+        },
+        {
+          "row": 9,
+          "col": 15,
+          "color": 0,
+          "core_hits": 9
+        },
+        {
+          "row": 3,
+          "col": 13,
+          "color": 0,
+          "core_hits": 5
+        }
+      ],
+      "elapsed_seconds": 0.4651609000284225,
+      "stats_delta": {
+        "restarts": 241,
+        "conflicts": 10000,
+        "decisions": 15092,
+        "propagations": 550478
+      },
+      "stats_cumulative": {
+        "restarts": 841,
+        "conflicts": 18334,
+        "decisions": 30169,
+        "propagations": 1261666
+      },
+      "relaxation_reason": "budget_relaxation",
+      "frozen_after": 108
+    },
+    {
+      "round": 29,
+      "frozen_before": 108,
+      "outcome": "BUDGET_EXHAUSTED",
+      "core_size": null,
+      "relaxed_count": 5,
+      "relaxed_cells": [
+        {
+          "row": 1,
+          "col": 15,
+          "color": 0,
+          "core_hits": 0
+        },
+        {
+          "row": 1,
+          "col": 16,
+          "color": 0,
+          "core_hits": 0
+        },
+        {
+          "row": 17,
+          "col": 12,
+          "color": 0,
+          "core_hits": 4
+        },
+        {
+          "row": 7,
+          "col": 1,
+          "color": 0,
+          "core_hits": 11
+        },
+        {
+          "row": 15,
+          "col": 12,
+          "color": 0,
+          "core_hits": 7
+        }
+      ],
+      "elapsed_seconds": 0.44034899992402643,
+      "stats_delta": {
+        "restarts": 118,
+        "conflicts": 10001,
+        "decisions": 12944,
+        "propagations": 524317
+      },
+      "stats_cumulative": {
+        "restarts": 959,
+        "conflicts": 28335,
+        "decisions": 43113,
+        "propagations": 1785983
+      },
+      "relaxation_reason": "budget_relaxation",
+      "frozen_after": 103
+    },
+    {
+      "round": 30,
+      "frozen_before": 103,
+      "outcome": "BUDGET_EXHAUSTED",
+      "core_size": null,
+      "relaxed_count": 5,
+      "relaxed_cells": [
+        {
+          "row": 2,
+          "col": 16,
+          "color": 2,
+          "core_hits": 0
+        },
+        {
+          "row": 2,
+          "col": 17,
+          "color": 2,
+          "core_hits": 0
+        },
+        {
+          "row": 2,
+          "col": 15,
+          "color": 2,
+          "core_hits": 0
+        },
+        {
+          "row": 15,
+          "col": 9,
+          "color": 2,
+          "core_hits": 7
+        },
+        {
+          "row": 16,
+          "col": 6,
+          "color": 0,
+          "core_hits": 6
+        }
+      ],
+      "elapsed_seconds": 0.47935369994957,
+      "stats_delta": {
+        "restarts": 72,
+        "conflicts": 10000,
+        "decisions": 11938,
+        "propagations": 524942
+      },
+      "stats_cumulative": {
+        "restarts": 1031,
+        "conflicts": 38335,
+        "decisions": 55051,
+        "propagations": 2310925
+      },
+      "relaxation_reason": "budget_relaxation",
+      "frozen_after": 98
+    },
+    {
+      "round": 31,
+      "frozen_before": 98,
+      "outcome": "BUDGET_EXHAUSTED",
+      "core_size": null,
+      "relaxed_count": 4,
+      "relaxed_cells": [
+        {
+          "row": 13,
+          "col": 15,
+          "color": 2,
+          "core_hits": 5
+        },
+        {
+          "row": 4,
+          "col": 18,
+          "color": 1,
+          "core_hits": 0
+        },
+        {
+          "row": 17,
+          "col": 11,
+          "color": 2,
+          "core_hits": 3
+        },
+        {
+          "row": 17,
+          "col": 14,
+          "color": 2,
+          "core_hits": 1
+        }
+      ],
+      "elapsed_seconds": 0.42815000005066395,
+      "stats_delta": {
+        "restarts": 178,
+        "conflicts": 10001,
+        "decisions": 14750,
+        "propagations": 520270
+      },
+      "stats_cumulative": {
+        "restarts": 1209,
+        "conflicts": 48336,
+        "decisions": 69801,
+        "propagations": 2831195
+      },
+      "relaxation_reason": "budget_relaxation",
+      "frozen_after": 94
+    },
+    {
+      "round": 32,
+      "frozen_before": 94,
+      "outcome": "BUDGET_EXHAUSTED",
+      "core_size": null,
+      "relaxed_count": 4,
+      "relaxed_cells": [
+        {
+          "row": 11,
+          "col": 16,
+          "color": 0,
+          "core_hits": 12
+        },
+        {
+          "row": 8,
+          "col": 5,
+          "color": 1,
+          "core_hits": 12
+        },
+        {
+          "row": 14,
+          "col": 2,
+          "color": 2,
+          "core_hits": 8
+        },
+        {
+          "row": 16,
+          "col": 13,
+          "color": 1,
+          "core_hits": 7
+        }
+      ],
+      "elapsed_seconds": 0.357062799972482,
+      "stats_delta": {
+        "restarts": 163,
+        "conflicts": 10000,
+        "decisions": 15481,
+        "propagations": 502053
+      },
+      "stats_cumulative": {
+        "restarts": 1372,
+        "conflicts": 58336,
+        "decisions": 85282,
+        "propagations": 3333248
+      },
+      "relaxation_reason": "budget_relaxation",
+      "frozen_after": 90
+    },
+    {
+      "round": 33,
+      "frozen_before": 90,
+      "outcome": "BUDGET_EXHAUSTED",
+      "core_size": null,
+      "relaxed_count": 4,
+      "relaxed_cells": [
+        {
+          "row": 18,
+          "col": 2,
+          "color": 1,
+          "core_hits": 7
+        },
+        {
+          "row": 19,
+          "col": 5,
+          "color": 1,
+          "core_hits": 4
+        },
+        {
+          "row": 19,
+          "col": 13,
+          "color": 0,
+          "core_hits": 0
+        },
+        {
+          "row": 5,
+          "col": 2,
+          "color": 2,
+          "core_hits": 18
+        }
+      ],
+      "elapsed_seconds": 0.41871230001561344,
+      "stats_delta": {
+        "restarts": 70,
+        "conflicts": 10000,
+        "decisions": 12983,
+        "propagations": 534184
+      },
+      "stats_cumulative": {
+        "restarts": 1442,
+        "conflicts": 68336,
+        "decisions": 98265,
+        "propagations": 3867432
+      },
+      "relaxation_reason": "budget_relaxation",
+      "frozen_after": 86
+    },
+    {
+      "round": 34,
+      "frozen_before": 86,
+      "outcome": "BUDGET_EXHAUSTED",
+      "core_size": null,
+      "relaxed_count": 4,
+      "relaxed_cells": [
+        {
+          "row": 19,
+          "col": 2,
+          "color": 2,
+          "core_hits": 5
+        },
+        {
+          "row": 8,
+          "col": 2,
+          "color": 2,
+          "core_hits": 17
+        },
+        {
+          "row": 19,
+          "col": 8,
+          "color": 1,
+          "core_hits": 4
+        },
+        {
+          "row": 14,
+          "col": 8,
+          "color": 1,
+          "core_hits": 0
+        }
+      ],
+      "elapsed_seconds": 0.4461616000626236,
+      "stats_delta": {
+        "restarts": 28,
+        "conflicts": 10002,
+        "decisions": 12067,
+        "propagations": 571003
+      },
+      "stats_cumulative": {
+        "restarts": 1470,
+        "conflicts": 78338,
+        "decisions": 110332,
+        "propagations": 4438435
+      },
+      "relaxation_reason": "budget_relaxation",
+      "frozen_after": 82
+    },
+    {
+      "round": 35,
+      "frozen_before": 82,
+      "outcome": "BUDGET_EXHAUSTED",
+      "core_size": null,
+      "relaxed_count": 4,
+      "relaxed_cells": [
+        {
+          "row": 2,
+          "col": 14,
+          "color": 0,
+          "core_hits": 7
+        },
+        {
+          "row": 2,
+          "col": 12,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 3,
+          "col": 7,
+          "color": 2,
+          "core_hits": 15
+        },
+        {
+          "row": 12,
+          "col": 5,
+          "color": 2,
+          "core_hits": 14
+        }
+      ],
+      "elapsed_seconds": 0.40240819996688515,
+      "stats_delta": {
+        "restarts": 28,
+        "conflicts": 10000,
+        "decisions": 12052,
+        "propagations": 513622
+      },
+      "stats_cumulative": {
+        "restarts": 1498,
+        "conflicts": 88338,
+        "decisions": 122384,
+        "propagations": 4952057
+      },
+      "relaxation_reason": "budget_relaxation",
+      "frozen_after": 78
+    },
+    {
+      "round": 36,
+      "frozen_before": 78,
+      "outcome": "BUDGET_EXHAUSTED",
+      "core_size": null,
+      "relaxed_count": 4,
+      "relaxed_cells": [
+        {
+          "row": 9,
+          "col": 6,
+          "color": 2,
+          "core_hits": 13
+        },
+        {
+          "row": 11,
+          "col": 3,
+          "color": 0,
+          "core_hits": 12
+        },
+        {
+          "row": 15,
+          "col": 16,
+          "color": 0,
+          "core_hits": 7
+        },
+        {
+          "row": 14,
+          "col": 6,
+          "color": 2,
+          "core_hits": 5
+        }
+      ],
+      "elapsed_seconds": 0.3758271000115201,
+      "stats_delta": {
+        "restarts": 16,
+        "conflicts": 10002,
+        "decisions": 11599,
+        "propagations": 500643
+      },
+      "stats_cumulative": {
+        "restarts": 1514,
+        "conflicts": 98340,
+        "decisions": 133983,
+        "propagations": 5452700
+      },
+      "relaxation_reason": "budget_relaxation",
+      "frozen_after": 74
+    },
+    {
+      "round": 37,
+      "frozen_before": 74,
+      "outcome": "BUDGET_EXHAUSTED",
+      "core_size": null,
+      "relaxed_count": 3,
+      "relaxed_cells": [
+        {
+          "row": 18,
+          "col": 6,
+          "color": 1,
+          "core_hits": 6
+        },
+        {
+          "row": 7,
+          "col": 16,
+          "color": 2,
+          "core_hits": 4
+        },
+        {
+          "row": 18,
+          "col": 15,
+          "color": 1,
+          "core_hits": 4
+        }
+      ],
+      "elapsed_seconds": 0.4312457999913022,
+      "stats_delta": {
+        "restarts": 3,
+        "conflicts": 10001,
+        "decisions": 11361,
+        "propagations": 494452
+      },
+      "stats_cumulative": {
+        "restarts": 1517,
+        "conflicts": 108341,
+        "decisions": 145344,
+        "propagations": 5947152
+      },
+      "relaxation_reason": "budget_relaxation",
+      "frozen_after": 71
+    },
+    {
+      "round": 38,
+      "frozen_before": 71,
+      "outcome": "BUDGET_EXHAUSTED",
+      "core_size": null,
+      "relaxed_count": 3,
+      "relaxed_cells": [
+        {
+          "row": 8,
+          "col": 18,
+          "color": 2,
+          "core_hits": 2
+        },
+        {
+          "row": 1,
+          "col": 12,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 5,
+          "col": 18,
+          "color": 0,
+          "core_hits": 1
+        }
+      ],
+      "elapsed_seconds": 0.35457860003225505,
+      "stats_delta": {
+        "restarts": 11,
+        "conflicts": 10000,
+        "decisions": 11368,
+        "propagations": 498027
+      },
+      "stats_cumulative": {
+        "restarts": 1528,
+        "conflicts": 118341,
+        "decisions": 156712,
+        "propagations": 6445179
+      },
+      "relaxation_reason": "budget_relaxation",
+      "frozen_after": 68
+    },
+    {
+      "round": 39,
+      "frozen_before": 68,
+      "outcome": "BUDGET_EXHAUSTED",
+      "core_size": null,
+      "relaxed_count": 3,
+      "relaxed_cells": [
+        {
+          "row": 3,
+          "col": 15,
+          "color": 2,
+          "core_hits": 0
+        },
+        {
+          "row": 3,
+          "col": 18,
+          "color": 2,
+          "core_hits": 0
+        },
+        {
+          "row": 1,
+          "col": 17,
+          "color": 0,
+          "core_hits": 0
+        }
+      ],
+      "elapsed_seconds": 0.4031463999999687,
+      "stats_delta": {
+        "restarts": 4,
+        "conflicts": 10000,
+        "decisions": 11382,
+        "propagations": 503036
+      },
+      "stats_cumulative": {
+        "restarts": 1532,
+        "conflicts": 128341,
+        "decisions": 168094,
+        "propagations": 6948215
+      },
+      "relaxation_reason": "budget_relaxation",
+      "frozen_after": 65
+    },
+    {
+      "round": 40,
+      "frozen_before": 65,
+      "outcome": "BUDGET_EXHAUSTED",
+      "core_size": null,
+      "relaxed_count": 3,
+      "relaxed_cells": [
+        {
+          "row": 4,
+          "col": 15,
+          "color": 1,
+          "core_hits": 1
+        },
+        {
+          "row": 4,
+          "col": 16,
+          "color": 1,
+          "core_hits": 0
+        },
+        {
+          "row": 7,
+          "col": 13,
+          "color": 2,
+          "core_hits": 10
+        }
+      ],
+      "elapsed_seconds": 0.4205439999932423,
+      "stats_delta": {
+        "restarts": 41,
+        "conflicts": 10001,
+        "decisions": 12478,
+        "propagations": 495739
+      },
+      "stats_cumulative": {
+        "restarts": 1573,
+        "conflicts": 138342,
+        "decisions": 180572,
+        "propagations": 7443954
+      },
+      "relaxation_reason": "budget_relaxation",
+      "frozen_after": 62
+    },
+    {
+      "round": 41,
+      "frozen_before": 62,
+      "outcome": "BUDGET_EXHAUSTED",
+      "core_size": null,
+      "relaxed_count": 3,
+      "relaxed_cells": [
+        {
+          "row": 1,
+          "col": 13,
+          "color": 0,
+          "core_hits": 1
+        },
+        {
+          "row": 7,
+          "col": 19,
+          "color": 0,
+          "core_hits": 4
+        },
+        {
+          "row": 18,
+          "col": 19,
+          "color": 2,
+          "core_hits": 4
+        }
+      ],
+      "elapsed_seconds": 0.5571334999985993,
+      "stats_delta": {
+        "restarts": 9,
+        "conflicts": 10002,
+        "decisions": 11341,
+        "propagations": 512483
+      },
+      "stats_cumulative": {
+        "restarts": 1582,
+        "conflicts": 148344,
+        "decisions": 191913,
+        "propagations": 7956437
+      },
+      "relaxation_reason": "budget_relaxation",
+      "frozen_after": 59
+    },
+    {
+      "round": 42,
+      "frozen_before": 59,
+      "outcome": "BUDGET_EXHAUSTED",
+      "core_size": null,
+      "relaxed_count": 3,
+      "relaxed_cells": [
+        {
+          "row": 1,
+          "col": 6,
+          "color": 0,
+          "core_hits": 10
+        },
+        {
+          "row": 17,
+          "col": 6,
+          "color": 0,
+          "core_hits": 6
+        },
+        {
+          "row": 17,
+          "col": 9,
+          "color": 0,
+          "core_hits": 4
+        }
+      ],
+      "elapsed_seconds": 0.43965299997944385,
+      "stats_delta": {
+        "restarts": 24,
+        "conflicts": 10000,
+        "decisions": 11733,
+        "propagations": 517494
+      },
+      "stats_cumulative": {
+        "restarts": 1606,
+        "conflicts": 158344,
+        "decisions": 203646,
+        "propagations": 8473931
+      },
+      "relaxation_reason": "budget_relaxation",
+      "frozen_after": 56
+    },
+    {
+      "round": 43,
+      "frozen_before": 56,
+      "outcome": "BUDGET_EXHAUSTED",
+      "core_size": null,
+      "relaxed_count": 3,
+      "relaxed_cells": [
+        {
+          "row": 5,
+          "col": 1,
+          "color": 1,
+          "core_hits": 22
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "color": 1,
+          "core_hits": 19
+        },
+        {
+          "row": 1,
+          "col": 4,
+          "color": 0,
+          "core_hits": 18
+        }
+      ],
+      "elapsed_seconds": 0.38977420004084706,
+      "stats_delta": {
+        "restarts": 22,
+        "conflicts": 10000,
+        "decisions": 11877,
+        "propagations": 472007
+      },
+      "stats_cumulative": {
+        "restarts": 1628,
+        "conflicts": 168344,
+        "decisions": 215523,
+        "propagations": 8945938
+      },
+      "relaxation_reason": "budget_relaxation",
+      "frozen_after": 53
+    },
+    {
+      "round": 44,
+      "frozen_before": 53,
+      "outcome": "BUDGET_EXHAUSTED",
+      "core_size": null,
+      "relaxed_count": 3,
+      "relaxed_cells": [
+        {
+          "row": 10,
+          "col": 5,
+          "color": 0,
+          "core_hits": 16
+        },
+        {
+          "row": 7,
+          "col": 3,
+          "color": 2,
+          "core_hits": 16
+        },
+        {
+          "row": 1,
+          "col": 5,
+          "color": 1,
+          "core_hits": 16
+        }
+      ],
+      "elapsed_seconds": 0.38562369998544455,
+      "stats_delta": {
+        "restarts": 21,
+        "conflicts": 10003,
+        "decisions": 11662,
+        "propagations": 458726
+      },
+      "stats_cumulative": {
+        "restarts": 1649,
+        "conflicts": 178347,
+        "decisions": 227185,
+        "propagations": 9404664
+      },
+      "relaxation_reason": "budget_relaxation",
+      "frozen_after": 50
+    }
+  ],
+  "nonexistence_certified": false,
+  "scope_note": "UNSAT with assumptions concerns only that frozen subproblem; budgets do not establish nonexistence.",
+  "elapsed_seconds": 7.733920999919064,
+  "remaining_frozen": 50,
+  "worker_status_at_checkpoint": "RUNNING",
+  "process_seconds": 8.01994220004417,
+  "wall_limit_seconds": 8.0,
+  "argv": [
+    "C:\\Users\\ZhuanZ\\anaconda3\\python.exe",
+    "-X",
+    "utf8",
+    "C:\\WFLA\\College Applications\\Application Essays\\Activities\\Geology\\lfree_sat\\repair.py",
+    "--n",
+    "20",
+    "--solver",
+    "cadical195",
+    "--seed",
+    "0",
+    "--output",
+    "C:\\WFLA\\College Applications\\Application Essays\\Activities\\Geology\\lfree_sat\\results\\extension01\\n20_blocked_bottom_right_s0.json",
+    "--input",
+    "C:\\WFLA\\College Applications\\Application Essays\\Activities\\Geology\\lfree_sat\\results\\extension01\\source19.json",
+    "--anchor",
+    "bottom_right",
+    "--budget-conflicts",
+    "10000",
+    "--rounds",
+    "500",
+    "--policy",
+    "blocked"
+  ]
+}

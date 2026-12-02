@@ -1,0 +1,3 @@
+{"verdict": "PASS: finite witness validity, candidate residual counts and archived hashes", "largest_certified_grid": 20, "new_21_grid_found": false}
+CLAIM: published grid is valid | MY VALUE: 0 violations | THEIR VALUE: 0 violations | VERDICT: PASS | METHOD: independent vertical-pair enumeration of saved JSON
+CLAIM: weighted holdout wins/ties/losses | MY VALUE: 3/1/0 | THEIR VALUE: 3/1/0 | VERDICT: PASS | METHOD: exact comparison of independently recounted four paired candidates

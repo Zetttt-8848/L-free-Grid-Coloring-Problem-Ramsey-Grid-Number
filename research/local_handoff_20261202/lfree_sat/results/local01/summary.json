@@ -1,0 +1,94 @@
+{
+  "rows": [
+    {
+      "seed": 2,
+      "weight_interval": 1000,
+      "status": "HEURISTIC_NEAR_SOLUTION",
+      "initial_violations": 46,
+      "best_violations": 8,
+      "best_step": 5441,
+      "process_seconds": 0.5409764000214636
+    },
+    {
+      "seed": 1,
+      "weight_interval": 0,
+      "status": "HEURISTIC_NEAR_SOLUTION",
+      "initial_violations": 47,
+      "best_violations": 7,
+      "best_step": 1616,
+      "process_seconds": 0.527902300003916
+    },
+    {
+      "seed": 0,
+      "weight_interval": 1000,
+      "status": "HEURISTIC_NEAR_SOLUTION",
+      "initial_violations": 51,
+      "best_violations": 4,
+      "best_step": 19506,
+      "process_seconds": 0.5498233999824151
+    },
+    {
+      "seed": 1,
+      "weight_interval": 1000,
+      "status": "HEURISTIC_NEAR_SOLUTION",
+      "initial_violations": 47,
+      "best_violations": 8,
+      "best_step": 324,
+      "process_seconds": 0.5276870999950916
+    },
+    {
+      "seed": 3,
+      "weight_interval": 1000,
+      "status": "HEURISTIC_NEAR_SOLUTION",
+      "initial_violations": 41,
+      "best_violations": 6,
+      "best_step": 18067,
+      "process_seconds": 0.5339687999803573
+    },
+    {
+      "seed": 2,
+      "weight_interval": 0,
+      "status": "HEURISTIC_NEAR_SOLUTION",
+      "initial_violations": 46,
+      "best_violations": 9,
+      "best_step": 354,
+      "process_seconds": 0.5358842000132427
+    },
+    {
+      "seed": 0,
+      "weight_interval": 0,
+      "status": "HEURISTIC_NEAR_SOLUTION",
+      "initial_violations": 51,
+      "best_violations": 5,
+      "best_step": 2442,
+      "process_seconds": 0.49969339999370277
+    },
+    {
+      "seed": 3,
+      "weight_interval": 0,
+      "status": "HEURISTIC_NEAR_SOLUTION",
+      "initial_violations": 41,
+      "best_violations": 7,
+      "best_step": 1845,
+      "process_seconds": 0.5410092999227345
+    }
+  ],
+  "source_hashes": {
+    "local_search.py": "f3f94cb13d8fefa38ccd87b115c6aae15537817e32a5ca11b681ad600b8c4eed",
+    "local_benchmark.py": "13f0b122f56a8633e98bafc923506f600c0827bb16bc60fdae84b5160212ec1e",
+    "benchmark.py": "7c5b291e5344630ffb8d3014a180f88ede387cfb9aaa67c8707c2144136f3d38",
+    "verifier.py": "03050532c99e369113da29dcf933a34ed700fedbdf80e6ad7b262c0b747fc4e5",
+    "inputs/paper20.json": "ca23e0e0866b3e09e3536261b10ca920ab7b7458dd10935feee4b160f0ad4f53"
+  },
+  "sources_unchanged": true,
+  "scope": "Fixed-step weighted versus unweighted local search; residual violations are invalid grids",
+  "argv": [
+    "local_benchmark.py",
+    "--steps",
+    "30000",
+    "--seconds",
+    "15",
+    "--run-id",
+    "local01"
+  ]
+}

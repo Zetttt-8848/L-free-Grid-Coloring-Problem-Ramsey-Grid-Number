@@ -1,0 +1,130 @@
+{
+  "rows": [
+    {
+      "n": 20,
+      "seed": 0,
+      "anchor": "bottom_right",
+      "method": "hs",
+      "status": "TIMEOUT",
+      "process_seconds": 8.023789200000465,
+      "rounds_completed": 2216,
+      "remaining_frozen": 354,
+      "conflicts_last_checkpoint": 217,
+      "frozen_unsat_calls": 2216
+    },
+    {
+      "n": 20,
+      "seed": 0,
+      "anchor": "bottom_left",
+      "method": "hs_greedy",
+      "status": "TIMEOUT",
+      "process_seconds": 8.023366599925794,
+      "rounds_completed": 1093,
+      "remaining_frozen": 354,
+      "conflicts_last_checkpoint": 111,
+      "frozen_unsat_calls": 1093
+    },
+    {
+      "n": 20,
+      "seed": 0,
+      "anchor": "top_left",
+      "method": "hs",
+      "status": "SAT_VERIFIED",
+      "process_seconds": 0.3972018000204116,
+      "rounds_completed": 1,
+      "remaining_frozen": 361,
+      "conflicts_last_checkpoint": 7,
+      "frozen_unsat_calls": 0
+    },
+    {
+      "n": 20,
+      "seed": 0,
+      "anchor": "bottom_left",
+      "method": "hs",
+      "status": "TIMEOUT",
+      "process_seconds": 8.025450400076807,
+      "rounds_completed": 2232,
+      "remaining_frozen": 354,
+      "conflicts_last_checkpoint": 258,
+      "frozen_unsat_calls": 2232
+    },
+    {
+      "n": 20,
+      "seed": 0,
+      "anchor": "bottom_right",
+      "method": "hs_greedy",
+      "status": "TIMEOUT",
+      "process_seconds": 8.02554569998756,
+      "rounds_completed": 1077,
+      "remaining_frozen": 354,
+      "conflicts_last_checkpoint": 100,
+      "frozen_unsat_calls": 1077
+    },
+    {
+      "n": 20,
+      "seed": 0,
+      "anchor": "top_right",
+      "method": "hs",
+      "status": "TIMEOUT",
+      "process_seconds": 8.056348200072534,
+      "rounds_completed": 1147,
+      "remaining_frozen": 358,
+      "conflicts_last_checkpoint": 66,
+      "frozen_unsat_calls": 1147
+    },
+    {
+      "n": 20,
+      "seed": 0,
+      "anchor": "top_right",
+      "method": "hs_greedy",
+      "status": "TIMEOUT",
+      "process_seconds": 8.084952699951828,
+      "rounds_completed": 657,
+      "remaining_frozen": 358,
+      "conflicts_last_checkpoint": 56,
+      "frozen_unsat_calls": 657
+    },
+    {
+      "n": 20,
+      "seed": 0,
+      "anchor": "top_left",
+      "method": "hs_greedy",
+      "status": "SAT_VERIFIED",
+      "process_seconds": 0.201371300034225,
+      "rounds_completed": 1,
+      "remaining_frozen": 361,
+      "conflicts_last_checkpoint": 7,
+      "frozen_unsat_calls": 0
+    }
+  ],
+  "source_hashes": {
+    "solver.py": "3458ea55c1de84810c47ed90239dbdb37e1567792f42e5ec166f136d3b279592",
+    "verifier.py": "03050532c99e369113da29dcf933a34ed700fedbdf80e6ad7b262c0b747fc4e5",
+    "repair.py": "9bf1606f7619443536f473c7aa1ad97358bf539736c1638df7d31d905baba064",
+    "hs_repair.py": "6f6f41de9be8a7bde6123822cbda33d58fae49d32ae5c2d11b772f4a92c21125",
+    "benchmark.py": "c4676e1eb2e670dccfc5bb0ab9d7ea01db2e500b80f92ebe516b5a6814d2a414",
+    "extension_benchmark.py": "cefcff5367fd83cbfff66695ea0a9be8a2675787c454e0978bfed922c2a79d64",
+    "inputs/paper20.json": "ca23e0e0866b3e09e3536261b10ca920ab7b7458dd10935feee4b160f0ad4f53"
+  },
+  "sources_unchanged": true,
+  "wall_limit_seconds": 8.0,
+  "solver": "cadical195",
+  "scope": "warm extension of published crops; not cold-solving performance",
+  "argv": [
+    "extension_benchmark.py",
+    "--sizes",
+    "20",
+    "--seeds",
+    "0",
+    "--methods",
+    "hs,hs_greedy",
+    "--seconds",
+    "8",
+    "--conflicts",
+    "1000000",
+    "--rounds",
+    "10000",
+    "--run-id",
+    "extension02"
+  ]
+}

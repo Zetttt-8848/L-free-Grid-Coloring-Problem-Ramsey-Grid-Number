@@ -1,0 +1,28 @@
+{
+  "status": "TIMEOUT",
+  "grid": null,
+  "process_seconds": 8.02289409993682,
+  "wall_limit_seconds": 8.0,
+  "argv": [
+    "C:\\Users\\ZhuanZ\\anaconda3\\python.exe",
+    "-X",
+    "utf8",
+    "C:\\WFLA\\College Applications\\Application Essays\\Activities\\Geology\\lfree_sat\\solver.py",
+    "--n",
+    "20",
+    "--solver",
+    "cadical195",
+    "--seed",
+    "0",
+    "--output",
+    "C:\\WFLA\\College Applications\\Application Essays\\Activities\\Geology\\lfree_sat\\results\\extension01\\n20_phase_top_right_s0.json",
+    "--hint",
+    "C:\\WFLA\\College Applications\\Application Essays\\Activities\\Geology\\lfree_sat\\results\\extension01\\n20_phase_top_right_s0.hint.json",
+    "--budget-conflicts",
+    "100000000"
+  ],
+  "n": 20,
+  "seed": 0,
+  "anchor": "top_right",
+  "method": "phase"
+}

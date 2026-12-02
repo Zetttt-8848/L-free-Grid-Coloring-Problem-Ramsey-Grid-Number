@@ -1,0 +1,29 @@
+{
+  "status": "TIMEOUT",
+  "grid": null,
+  "process_seconds": 5.018186599947512,
+  "wall_limit_seconds": 5.0,
+  "argv": [
+    "C:\\Users\\ZhuanZ\\anaconda3\\python.exe",
+    "-X",
+    "utf8",
+    "C:\\WFLA\\College Applications\\Application Essays\\Activities\\Geology\\lfree_sat\\solver.py",
+    "--n",
+    "17",
+    "--solver",
+    "g4",
+    "--order",
+    "random",
+    "--seed",
+    "4",
+    "--budget-conflicts",
+    "10000000",
+    "--output",
+    "C:\\WFLA\\College Applications\\Application Essays\\Activities\\Geology\\lfree_sat\\results\\paired01\\n17_g4_exact_s4.json"
+  ],
+  "n": 17,
+  "k": 3,
+  "variant": "exact",
+  "seed": 4,
+  "solver": "g4"
+}

@@ -1,0 +1,55 @@
+{
+  "rows": [
+    {
+      "source_candidate": "results/local_holdout01/n21_s7_w1000.json",
+      "source_violations": 2,
+      "method": "hs",
+      "status": "TIMEOUT",
+      "process_seconds": 30.036084199906327,
+      "remaining_frozen": 437,
+      "hitting_set_size": 4,
+      "core_count": 1455,
+      "rounds_completed": 1455,
+      "conflicts_last_checkpoint": 66
+    },
+    {
+      "source_candidate": "results/local_holdout01/n21_s5_w1000.json",
+      "source_violations": 2,
+      "method": "hs",
+      "status": "TIMEOUT",
+      "process_seconds": 30.02736199996434,
+      "remaining_frozen": 436,
+      "hitting_set_size": 5,
+      "core_count": 1819,
+      "rounds_completed": 1819,
+      "conflicts_last_checkpoint": 52
+    }
+  ],
+  "source_hashes": {
+    "solver.py": "3458ea55c1de84810c47ed90239dbdb37e1567792f42e5ec166f136d3b279592",
+    "repair.py": "9bf1606f7619443536f473c7aa1ad97358bf539736c1638df7d31d905baba064",
+    "hs_repair.py": "a6cbdccdc2471fef8aefcfe51c62db36edba1d944bd97ceb20aee471b9b971e8",
+    "verifier.py": "03050532c99e369113da29dcf933a34ed700fedbdf80e6ad7b262c0b747fc4e5",
+    "benchmark.py": "fc864fa9c3c72cf71eaf7d55ddb146ab28b3a88ce6f20e6b576e232ea9b94318",
+    "candidate_benchmark.py": "c96173aa871bde52f4c908b9faf71b9a2ec6f035848b64eb4a29c5f1dee4de7c",
+    "results/local_holdout01/n21_s5_w1000.json": "8683b0402552e91fba332e0fabb14cfff925bfce7cf4d3ff2c6cd13b21538fda",
+    "results/local_holdout01/n21_s7_w1000.json": "3de8f10a26b9af60cc79a77443193e035a1db840146564f16efb6385023f732a"
+  },
+  "sources_unchanged": true,
+  "wall_limit_seconds": 30.0,
+  "scope": "Exploratory frontier repair of selected near-solutions",
+  "argv": [
+    "candidate_benchmark.py",
+    "--inputs",
+    "results/local_holdout01/n21_s5_w1000.json",
+    "results/local_holdout01/n21_s7_w1000.json",
+    "--methods",
+    "hs",
+    "--seconds",
+    "30",
+    "--rounds",
+    "10000",
+    "--run-id",
+    "candidate02"
+  ]
+}
