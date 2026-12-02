@@ -1,0 +1,114 @@
+{
+  "assignments_enumerated": 729,
+  "assignments_satisfying_all_four": 0,
+  "assignments_satisfying_first_three": 6,
+  "cell_order": [
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "u"
+  ],
+  "core_cells": [
+    [
+      10,
+      0
+    ],
+    [
+      11,
+      0
+    ],
+    [
+      11,
+      1
+    ],
+    [
+      12,
+      0
+    ],
+    [
+      12,
+      1
+    ],
+    [
+      12,
+      2
+    ]
+  ],
+  "fixed_support_has_proper_coloring": false,
+  "forced_patterns": [
+    "012201",
+    "021102",
+    "102210",
+    "120012",
+    "201120",
+    "210021"
+  ],
+  "proper_assignments_satisfying_all_four": 0,
+  "required_bichromatic": {
+    "332": [
+      [
+        11,
+        1
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        2
+      ]
+    ]
+  },
+  "required_rainbows": {
+    "300": [
+      [
+        10,
+        0
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        1
+      ]
+    ],
+    "301": [
+      [
+        10,
+        0
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "330": [
+      [
+        11,
+        0
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        12,
+        1
+      ]
+    ]
+  },
+  "schema": "lgrid-round4-fixed-support-core-v1",
+  "scope": "Only the saved fixed support; other supports and the full equality type are not decided.",
+  "status": "PROVED_FINITE_CORE",
+  "support_sha256": "6ff6013d81e916d7c973cb3fedca2da9427aa2596c5997ff63f51f9dbbdce9c1",
+  "symbolic_forced_pattern": "(A,B,C,C,A,B) up to color permutation"
+}

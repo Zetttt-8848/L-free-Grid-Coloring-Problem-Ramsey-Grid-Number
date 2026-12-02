@@ -1,0 +1,59 @@
+{
+  "R3_change": false,
+  "R4_change": false,
+  "T15_extension_status": "NOT_ACTIVATED_NO_PARENT",
+  "equality_predicate_status": "UNDECIDED_OTHER_SUPPORTS_NOT_TESTED",
+  "evidence_sha256": {
+    "control_checks.json": "fde75204dd7fdc3de95e534b571561efeafb8f1d0b306e8fe05236a50ca02ecd",
+    "equality_experiment.json": "78f786a9242ff93ec57fced7d8d31ad4fb7b95d3d0101474838ac3d597678dce",
+    "fixed_support_core.json": "ed979312fe1c82ed3ae3ae2bcc7a9294d4a2c0d167b1050c085351d04cb0eb2a",
+    "support_candidate.json": "5349c11b4f0ed0787df27b3e63985174bf227f30978c17fa7710b2ac2573add0",
+    "support_checker_controls.json": "d34f299c322b7498f3752cfa1f2b5c90cba0321fa0bf283415342f6418d5412e",
+    "support_controls.json": "763e3039929746a98a102e4d40ad80e02cc719a00e7714530b18ea239e329045",
+    "support_verification.json": "994c2f925d6f653334957bf3302ef613fc36b5361bae624ca9ead8f84986e003"
+  },
+  "fixed_support_core_indices": {
+    "bichromatic": [
+      332
+    ],
+    "rainbow": [
+      300,
+      301,
+      330
+    ]
+  },
+  "fixed_support_infeasibility_method": "Four literal Ls on six cells; all 729 assignments checked, six satisfy the first three rainbows and zero satisfy all four prescriptions.",
+  "fixed_support_unsat_independently_proved": true,
+  "full_coloring_check": null,
+  "full_coloring_witness_found": false,
+  "host_ls_sha256": "8c5fe8d3e39852633c797f2520f6a89f2b1f0cad9ecb194cf3df78cf7645c416",
+  "independent_comparisons": {
+    "aggregate_checks": true,
+    "aggregate_values": true,
+    "central_count": true,
+    "equality_support": true,
+    "facet_counts": true,
+    "fixed_support_core": true,
+    "multiplicities": true,
+    "pair_exclusion_counts": true,
+    "support_size": true,
+    "translated_copy_counts": true,
+    "translated_floors": true
+  },
+  "new_Ramsey_bound": false,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.12.16 (main, Nov 24 2026, 16:59:49) [MSC v.1944 64 bit (AMD64)]",
+  "raw_fixed_support_solver_return": "UNSAT",
+  "schema": "lgrid-round4-verification-v1",
+  "scope": "One valid support is proved infeasible for a proper prescribed coloring by a four-L core; all other supports and the full equality type remain undecided.",
+  "solver_invoked_by_this_verifier": false,
+  "source_sha256": {
+    "ORDER14_EXTENSIONS.md": "5350fa2599c2c5d22013b4990f5d14a6df33399f69a159eba90f95a89d031c7b",
+    "triangle_literal_examples.json": "ab8f711d5d3f41ea6cfa45bbf06cd0d8b234a760c0ac209e2ca8f3dff9db0d71"
+  },
+  "status": "PASS_SUPPORT_AND_FIXED_SUPPORT_CORE",
+  "support_indices_sha256": "6ff6013d81e916d7c973cb3fedca2da9427aa2596c5997ff63f51f9dbbdce9c1",
+  "support_is_a_proper_coloring": false,
+  "support_is_valid": true,
+  "unrestricted_T14_parent_status": "UNDECIDED"
+}

@@ -1,0 +1,145 @@
+{
+  "candidate_word": null,
+  "color_stage": {
+    "clause_count": 3691,
+    "formula_sha256": "6b4e14f64fcd4eb170b97a02ee135f963ffe779c54a8634769283b494ed2a87f",
+    "interrupted": false,
+    "normalization": {
+      "corner": [
+        [
+          9,
+          2
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "corner_index": 272,
+      "ordered_colors": [
+        0,
+        1,
+        2
+      ]
+    },
+    "solver_return": "UNSAT",
+    "solver_seconds": 0.0,
+    "stats": {
+      "conflicts": 7,
+      "decisions": 7,
+      "propagations": 198,
+      "restarts": 0
+    },
+    "variable_count": 273,
+    "wall_seconds": 0.0
+  },
+  "combined_target_wall_limit_seconds": 120,
+  "combined_target_wall_seconds": 0.5780000000013388,
+  "controls_file": "results/support_controls.json",
+  "equality_predicate_status": "UNDECIDED_OTHER_SUPPORTS_NOT_TESTED",
+  "nonclaim": "Any UNSAT is unverified without a checked proof; one fixed-support outcome does not decide other supports. UNKNOWN is undecided.",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "proof_trace_independently_checked": false,
+  "proof_trace_recorded": false,
+  "python_sat_version": "1.9.dev25",
+  "python_version": "3.12.16 (main, Nov 24 2026, 16:59:49) [MSC v.1944 64 bit (AMD64)]",
+  "schema": "lgrid-round4-support-experiment-v1",
+  "scope": "One equality-type support and at most one fixed-support color model; not all supports, not all T14 parents, and not a full square.",
+  "solver": "Cadical195",
+  "status": "UNVERIFIED_FIXED_SUPPORT_SOLVER_UNSAT",
+  "support_candidate": [
+    272,
+    276,
+    280,
+    284,
+    288,
+    292,
+    296,
+    300,
+    301,
+    324,
+    327,
+    330,
+    350,
+    360,
+    361,
+    362
+  ],
+  "support_metrics": {
+    "aggregate_checks": {
+      "A2_at_least_9": true,
+      "A3_at_least_12": true,
+      "A_B_A3_at_least_63": true,
+      "A_at_least_30": true
+    },
+    "aggregate_values": {
+      "A": 33,
+      "A2": 14,
+      "A3": 19,
+      "B": 27
+    },
+    "equality_support": true,
+    "facet_counts": [
+      13,
+      13,
+      13
+    ],
+    "groups": {
+      "n3": 7,
+      "v0": 3,
+      "v1": 3,
+      "v2": 3
+    },
+    "multiplicities": {
+      "n0": 0,
+      "n1": 0,
+      "n2": 9,
+      "n3": 7
+    },
+    "support_size": 16,
+    "translated_copy_counts": {
+      "T11:(0, 0, 3)": 7,
+      "T11:(0, 1, 2)": 9,
+      "T11:(0, 2, 1)": 10,
+      "T11:(0, 3, 0)": 12,
+      "T11:(1, 0, 2)": 8,
+      "T11:(1, 1, 1)": 7,
+      "T11:(1, 2, 0)": 10,
+      "T11:(2, 0, 1)": 8,
+      "T11:(2, 1, 0)": 7,
+      "T11:(3, 0, 0)": 8,
+      "T12:(0, 0, 2)": 10,
+      "T12:(0, 1, 1)": 10,
+      "T12:(0, 2, 0)": 13,
+      "T12:(1, 0, 1)": 10,
+      "T12:(1, 1, 0)": 10,
+      "T12:(2, 0, 0)": 10
+    },
+    "translated_floors_satisfied": true
+  },
+  "support_stage": {
+    "clause_count": 50940,
+    "exact_bounds": {
+      "n3": 7,
+      "v0": 3,
+      "v1": 3,
+      "v2": 3
+    },
+    "formula_sha256": "0ec3fb3dc90a9e42a9bb4abd2c8a2f6d1d24cc4c8530f3f7768e05ddfdb57659",
+    "interrupted": false,
+    "solver_return": "SAT",
+    "solver_seconds": 0.0,
+    "stats": {
+      "conflicts": 0,
+      "decisions": 0,
+      "propagations": 218,
+      "restarts": 0
+    },
+    "variable_count": 27172,
+    "wall_seconds": 0.030999999999039574
+  }
+}

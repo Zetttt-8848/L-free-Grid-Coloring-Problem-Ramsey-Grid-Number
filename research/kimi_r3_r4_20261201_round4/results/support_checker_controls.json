@@ -1,0 +1,23 @@
+{
+  "empty_support_rejected": true,
+  "host_ls_sha256": "8c5fe8d3e39852633c797f2520f6a89f2b1f0cad9ecb194cf3df78cf7645c416",
+  "malformed_supports_rejected": [
+    [
+      0,
+      0
+    ],
+    [
+      -1
+    ],
+    [
+      364
+    ],
+    [
+      0.0
+    ]
+  ],
+  "note": "Controls only; no target support has been certified.",
+  "status": "PASS",
+  "w0_equality_support": false,
+  "w0_support_size": 17
+}

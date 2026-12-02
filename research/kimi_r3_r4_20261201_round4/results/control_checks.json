@@ -1,0 +1,66 @@
+{
+  "equality_witness_found": false,
+  "geometry": {
+    "cell_count": 91,
+    "central_l_count": 165,
+    "facet_l_counts": [
+      286,
+      286,
+      286
+    ],
+    "host_l_count": 364,
+    "host_multiplicities": [
+      1,
+      33,
+      165,
+      165
+    ]
+  },
+  "invalid_inputs_rejected": [
+    "empty",
+    "90_cells",
+    "invalid_color"
+  ],
+  "known_17_rainbow_control": {
+    "count_identity_residual": 0,
+    "counts": {
+      "n0": 0,
+      "n1": 1,
+      "n2": 0,
+      "n3": 16,
+      "t": 17,
+      "t0": 16,
+      "t1": 17,
+      "t2": 16,
+      "v0": 0,
+      "v1": 0,
+      "v2": 0
+    },
+    "equality_predicate": false,
+    "exclusion_identity_residuals": [
+      0,
+      0,
+      0
+    ],
+    "extreme_l_bichromatic": true,
+    "facet_incidence_residuals": [
+      0,
+      0,
+      0
+    ],
+    "proper": true,
+    "word": "0100012012111000121112221212120221000002021112210021022121011210202210210210201201001122001"
+  },
+  "monochrome_negative_control": {
+    "equality_predicate": false,
+    "monochromatic_l_count": 364,
+    "proper": false
+  },
+  "note": "These controls validate coordinates and rejection behavior only; they do not decide the equality predicate.",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.12.16 (main, Nov 24 2026, 16:59:49) [MSC v.1944 64 bit (AMD64)]",
+  "schema": "lgrid-round4-controls-v1",
+  "source": "research/boundary_certificates_20261115/triangle_literal_examples.json",
+  "source_sha256": "ab8f711d5d3f41ea6cfa45bbf06cd0d8b234a760c0ac209e2ca8f3dff9db0d71",
+  "status": "PASS"
+}

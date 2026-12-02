@@ -1,0 +1,22 @@
+{
+  "candidate_only_not_a_coloring": true,
+  "schema": "lgrid-round4-support-candidate-v1",
+  "selected_l_indices": [
+    272,
+    276,
+    280,
+    284,
+    288,
+    292,
+    296,
+    300,
+    301,
+    324,
+    327,
+    330,
+    350,
+    360,
+    361,
+    362
+  ]
+}

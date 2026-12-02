@@ -1,0 +1,27 @@
+{
+  "archived_controls": {
+    "empty_support_rejected": true,
+    "monochrome_rejected": true,
+    "source": "research/boundary_certificates_20261115/triangle_literal_examples.json",
+    "source_sha256": "ab8f711d5d3f41ea6cfa45bbf06cd0d8b234a760c0ac209e2ca8f3dff9db0d71",
+    "w0_decoding_exact": true,
+    "w0_equality_support": false,
+    "w0_exact_support_color_model_accepted": true,
+    "w0_rejected_by_target_support": true,
+    "w0_support_size": 17
+  },
+  "cardinality_checks": 448,
+  "cell_count": 91,
+  "host_l_count": 364,
+  "literal_margin_membership_checks": 16,
+  "local_color_checks": 54,
+  "note": "Controls validate the implementation only; they do not decide the target predicate.",
+  "python_sat_version": "1.9.dev25",
+  "python_version": "3.12.16 (main, Nov 24 2026, 16:59:49) [MSC v.1944 64 bit (AMD64)]",
+  "schema": "lgrid-round4-support-controls-v1",
+  "solver": "Cadical195",
+  "status": "PASS",
+  "target_witness_found": false,
+  "translated_T11_count": 10,
+  "translated_T12_count": 6
+}

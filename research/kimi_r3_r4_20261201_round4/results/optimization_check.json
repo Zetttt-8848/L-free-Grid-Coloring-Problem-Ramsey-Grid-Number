@@ -1,0 +1,8 @@
+{
+  "equality_predicate_status": "UNDECIDED_OTHER_SUPPORTS_NOT_TESTED",
+  "fixed_support_unsat_independently_proved": true,
+  "normal_sha256": "751ef316a9ab228c993d107f4af3cf79cfb0c76e6d6f82852d7ded2e60c70a76",
+  "optimized_sha256": "751ef316a9ab228c993d107f4af3cf79cfb0c76e6d6f82852d7ded2e60c70a76",
+  "status": "PASS",
+  "verification_status": "PASS_SUPPORT_AND_FIXED_SUPPORT_CORE"
+}

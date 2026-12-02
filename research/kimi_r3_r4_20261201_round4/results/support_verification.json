@@ -1,0 +1,77 @@
+{
+  "aggregate_checks": {
+    "A2_at_least_9": true,
+    "A3_at_least_12": true,
+    "A_B_A3_at_least_63": true,
+    "A_at_least_30": true
+  },
+  "aggregate_values": {
+    "A": 33,
+    "A2": 14,
+    "A3": 19,
+    "B": 27
+  },
+  "central_count": 7,
+  "count_identity_residual": 0,
+  "counts": {
+    "n0": 0,
+    "n1": 0,
+    "n2": 9,
+    "n3": 7
+  },
+  "equality_support": true,
+  "facet_counts": [
+    13,
+    13,
+    13
+  ],
+  "host_ls_sha256": "8c5fe8d3e39852633c797f2520f6a89f2b1f0cad9ecb194cf3df78cf7645c416",
+  "proper_coloring_claim": false,
+  "schema": "lgrid-round4-independent-support-check-v1",
+  "scope_note": "This checks positions only; it neither constructs nor excludes a proper coloring beyond this exact support input.",
+  "selected_l_indices": [
+    272,
+    276,
+    280,
+    284,
+    288,
+    292,
+    296,
+    300,
+    301,
+    324,
+    327,
+    330,
+    350,
+    360,
+    361,
+    362
+  ],
+  "support_sha256": "6ff6013d81e916d7c973cb3fedca2da9427aa2596c5997ff63f51f9dbbdce9c1",
+  "t": 16,
+  "translated_copy_counts": {
+    "T11:(0, 0, 3)": 7,
+    "T11:(0, 1, 2)": 9,
+    "T11:(0, 2, 1)": 10,
+    "T11:(0, 3, 0)": 12,
+    "T11:(1, 0, 2)": 8,
+    "T11:(1, 1, 1)": 7,
+    "T11:(1, 2, 0)": 10,
+    "T11:(2, 0, 1)": 8,
+    "T11:(2, 1, 0)": 7,
+    "T11:(3, 0, 0)": 8,
+    "T12:(0, 0, 2)": 10,
+    "T12:(0, 1, 1)": 10,
+    "T12:(0, 2, 0)": 13,
+    "T12:(1, 0, 1)": 10,
+    "T12:(1, 1, 0)": 10,
+    "T12:(2, 0, 0)": 10
+  },
+  "translated_floors_satisfied": true,
+  "v": [
+    3,
+    3,
+    3
+  ],
+  "valid_equality_support_with_translated_floors": true
+}
