@@ -2932,5 +2932,17 @@
     "source": "README.md",
     "destination": "research/local_handoff_20261202/legacy_working_tree/README.md",
     "bytes": 6838
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/audit_158_20261114/lean_check.log",
+    "destination": "research/audit_158_20261114/lean_check.txt",
+    "bytes": 309
+  },
+  {
+    "group": "extra-audit",
+    "source": "research/audit_158_20261114/patch_replay.log",
+    "destination": "research/audit_158_20261114/patch_replay.txt",
+    "bytes": 333
   }
 ]

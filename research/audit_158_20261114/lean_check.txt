@@ -1,0 +1,5 @@
+'Audit158.exact_margin' does not depend on any axioms
+'Audit158.strict_gap' does not depend on any axioms
+'Audit158.rainbow_ceiling' does not depend on any axioms
+'Audit158.ramsey_monotone' depends on axioms: [propext, Quot.sound]
+'Audit158.ramsey158_of_score_bounds' depends on axioms: [propext, Quot.sound]
