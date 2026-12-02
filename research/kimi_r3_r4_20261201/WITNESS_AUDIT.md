@@ -31,9 +31,16 @@ included as a positive control and must produce a violation.
 PYTHONDONTWRITEBYTECODE=1 python3 \
   research/kimi_r3_r4_20261201/verify_binary_witnesses.py \
   > research/kimi_r3_r4_20261201/witness_check_results.json
+
+PYTHONDONTWRITEBYTECODE=1 python3 -O \
+  research/kimi_r3_r4_20261201/verify_binary_witnesses.py \
+  > research/kimi_r3_r4_20261201/witness_check_results_optimized.json
 ```
 
-The checker uses only the Python standard library and imports no upstream
+Both final runs completed with exit code zero and produced byte-identical JSON.
+The optimized-mode run confirms that acceptance does not depend on Python
+`assert` statements. The checker uses only the Python standard library and
+imports no upstream
 research code. The input SHA-256 is
 `03e229624c8919ec046769cc14ec4d575de25967c480d3e79776d44efb3069ea`.
 
@@ -58,10 +65,12 @@ not completed in this session and is not claimed by this audit.
 The R4 README at the base commit displays a sequence ending in `26` for
 `e_2..e_16`. The dedicated binary-source README, its `e_k` table, and the
 machine-readable 16-mark witness all give `27`. The independent witness check
-confirms that the displayed span-27 object exists and is proper. Therefore the
-R4 README's `26` should be corrected to `27` by the package owner. This is a
-presentation correction; no proof weakening or numerical Ramsey improvement is
-inferred.
+confirms only that the displayed span-27 object exists and is proper; by itself
+it does not exclude a span-26 witness. To align the R4 README with the exact
+value asserted and separately certified by the dedicated package, its `26`
+should be changed to `27` by the package owner. This documentary correction
+uses the upstream exact-span claim and is not an independent minimality proof
+by this audit. No proof weakening or numerical Ramsey improvement is inferred.
 
 ## Explicit non-claims
 

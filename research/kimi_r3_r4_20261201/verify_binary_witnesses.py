@@ -15,6 +15,12 @@ ROOT = Path(__file__).resolve().parents[2]
 INPUT = ROOT / "research" / "binary_source_spans_20261126" / "witnesses_k2_k16.json"
 
 
+def need(condition, message):
+    """Semantic check that remains active under python -O."""
+    if not condition:
+        raise ValueError(message)
+
+
 def source_l_violations(marks, coloring):
     """Return all monochromatic Ls on V(A), enumerated from the definition."""
     mark_set = set(marks)
@@ -37,17 +43,23 @@ def check_record(record, claimed_e):
     k = record["k"]
     marks = record["witness_A"]
     coloring = [tuple(item) for item in record["witness_coloring"]]
-    assert k == len(marks) >= 2
-    assert marks == sorted(set(marks))
-    assert marks[0] == 0
-    assert marks[-1] == record["min_span_e_k"] == claimed_e[str(k)]
+    need(k == len(marks) >= 2, "mark count mismatch")
+    need(marks == sorted(set(marks)), "marks are not sorted and unique")
+    need(marks[0] == 0, "minimum mark is not zero")
+    need(
+        marks[-1] == record["min_span_e_k"] == claimed_e[str(k)],
+        "span metadata mismatch",
+    )
     expected = {(v, u) for u, v in itertools.combinations(marks, 2)}
     actual = [(v, u) for v, u, _ in coloring]
-    assert len(actual) == len(set(actual)) == k * (k - 1) // 2
-    assert set(actual) == expected
-    assert all(c in (0, 1) for _, _, c in coloring)
+    need(
+        len(actual) == len(set(actual)) == k * (k - 1) // 2,
+        "duplicate or missing source cells",
+    )
+    need(set(actual) == expected, "source cell domain mismatch")
+    need(all(c in (0, 1) for _, _, c in coloring), "non-binary color")
     checked, violations = source_l_violations(marks, coloring)
-    assert not violations, (k, violations[:3])
+    need(not violations, (k, violations[:3]))
     return {
         "k": k,
         "marks": marks,
@@ -61,9 +73,21 @@ def check_record(record, claimed_e):
 def self_test():
     # On A={0,1,2}, the all-zero source coloring has the L with u=0,v=1,t=1.
     marks = [0, 1, 2]
-    coloring = [(1, 0, 0), (2, 0, 0), (2, 1, 0)]
+    coloring = [[1, 0, 0], [2, 0, 0], [2, 1, 0]]
     checked, violations = source_l_violations(marks, coloring)
-    assert checked == 1 and len(violations) == 1
+    need(checked == 1 and len(violations) == 1, "missed synthetic monochromatic L")
+    bad_record = {
+        "k": 3,
+        "min_span_e_k": 2,
+        "witness_A": marks,
+        "witness_coloring": coloring,
+    }
+    try:
+        check_record(bad_record, {"3": 2})
+    except ValueError:
+        pass
+    else:
+        need(False, "invalid record passed the semantic checks")
 
 
 def main():
@@ -71,7 +95,7 @@ def main():
     raw = INPUT.read_bytes()
     data = json.loads(raw)
     records = data["witnesses"]
-    assert [r["k"] for r in records] == list(range(2, 17))
+    need([r["k"] for r in records] == list(range(2, 17)), "expected k=2..16")
     checked = [check_record(record, data["e_k"]) for record in records]
     result = {
         "status": "PASS",
@@ -79,7 +103,7 @@ def main():
         "not_checked": "Minimum-span refutations, exact e_k, exact C(n), and full-square Ramsey bounds",
         "input": INPUT.relative_to(ROOT).as_posix(),
         "input_sha256": hashlib.sha256(raw).hexdigest(),
-        "self_test": "A synthetic monochromatic L was detected",
+        "self_test": "A synthetic monochromatic L and an invalid record were rejected",
         "witnesses_checked": len(checked),
         "source_cells_checked": sum(r["colored_source_cells"] for r in checked),
         "L_triples_checked": sum(r["L_triples_checked"] for r in checked),

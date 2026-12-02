@@ -46,19 +46,20 @@ separately for route duplication before WP2 is activated.
 The inherited bounds are therefore used only as the base research context.
 No new bound is inferred from the partial local reruns.
 
-## Confirmed documentation erratum for handoff
+## Documentation inconsistency for handoff
 
 PR 20's summary and the base state table give the exact binary-source sequence
 through `e_16` ending in `27`, while the R4 README section 2.1 and its section
 3 table print the sequence ending in `26`. The dedicated binary-source README
 gives `e_16 = 27`, and `witnesses_k2_k16.json` explicitly records
-`"k": 16` with `"min_span_e_k": 27`. Thus the R4 README's displayed `26` is a
-stale documentation value, not a competing exact-span theorem. The local
-default checker additionally confirmed the digest/self-diagnostic stage and all
-15 proper witness colorings before stopping because no C99 compiler is
-installed; the complete refutation-tree check remains unfinished locally. The
-upstream package is left unchanged, and this documentation correction is a
-handoff item rather than a new mathematical result.
+`"k": 16` with `"min_span_e_k": 27`. The independent witness audit in
+`WITNESS_AUDIT.md` verifies existence and properness of the displayed span-27
+object, hence `e_16 <= 27`, but does not exclude a span-26 object. Aligning the
+R4 README with `27` is therefore a correction to match the upstream package's
+separately certified exact-span claim, not an independent minimality result of
+this audit. The complete refutation-tree check remains unfinished locally. The
+upstream package is left unchanged, and this documentation handoff is not a new
+mathematical result.
 
 ## Route ledger and exclusions
 
