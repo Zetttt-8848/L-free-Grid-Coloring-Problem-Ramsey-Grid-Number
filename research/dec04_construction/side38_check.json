@@ -1,0 +1,15 @@
+{
+  "domain": "square",
+  "k": 4,
+  "cells": 1444,
+  "corners": 17575,
+  "monochromatic": 0,
+  "rainbows": 5470,
+  "mixed_parallel_inputs": 13569,
+  "proper": true,
+  "first_monochromatic_corners": [],
+  "n": 38,
+  "implied_Rk_lower_bound": 39,
+  "input_sha256": "88aa02ec77026329722c0128bf3895d88607c0aa72d13384f442fd0b035429f5",
+  "checker_sha256": "d8a12772c97a8321d93f228c665a12ad960db5c9021954261cb9c2beb561d3aa"
+}
