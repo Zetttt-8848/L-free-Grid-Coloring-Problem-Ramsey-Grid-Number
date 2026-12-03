@@ -1,0 +1,2 @@
+{"stars":276390,"frustrated":2926,"raw":111388414554,"paid":25554711587,"selected":562}
+{"selected":583,"gain":27551732795,"cover":31158009707,"margin":-1672270067623,"minimum_remaining_deficit":1668663790711,"denominator":16}
