@@ -1,0 +1,21 @@
+{
+  "denominator": 64,
+  "lower": 69554919023858,
+  "separate_upper": 73007711960894,
+  "separate_margin": -3452792937036,
+  "ten_cell_savings": 11957430093,
+  "upper": 72995754530801,
+  "margin": -3440835506943,
+  "cap_cost": 67117728879186,
+  "coupon_credit": 13596942368221,
+  "local_sum": 19486925449929,
+  "load_sha256": "8ac0b56d2fdfe23f68bba8cdece8808b9fa8816e01ad149a7d9322c554607bf7",
+  "active_inherited": 47647,
+  "active_extended": 3088,
+  "active_caps": 112,
+  "cap_dilations": {
+    "1": 112
+  },
+  "active_inherited_cliques": 2046,
+  "active_new_cliques": 1381
+}
