@@ -1,6 +1,10 @@
 # Current proposition and proof index
 
-## Later verified research
+## December 4 research frontier
+
+The full-square intervals are $21 \le R_3 \le 138$ and $39 \le R_4 \le 21{,}927{,}256$. The side-137 contradiction margin is still negative. [Bounds and exact replay](../research/dec04_frontier/HANDOFF.md) · [Branches, PRs and merge commits](../research/dec04_frontier/PUBLICATION_LEDGER.md) · [Source toolkit](../research/dec04_frontier/TOOLKIT.md)
+
+## Earlier verified research
 
 The [joint boundary occupancy theorem](../research/dec04_joint/HANDOFF.md) proves a four-color upper bound of 21,944,828. The [cross-lag theorem](../research/dec04_cross_lag/HANDOFF.md) improves it to 21,940,916. The [coverage-dual bound](../research/dec04_coverage_dual/HANDOFF.md) gives 21,939,448, and [pooling its coverage loss across lags](../research/dec04_pooled_dual/HANDOFF.md) gives 21,933,546. [Pooling the binary and Golomb fibers at both lags](../research/dec04_two_lags/HANDOFF.md) gives 21,927,573.
 

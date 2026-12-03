@@ -1,0 +1,8 @@
+[1] Verified window_tables/{G,H,p}.txt SHA-256, correlations, excess, and 401 coverages (2.28s).
+[2] Verified g_2..g_10, e_2..e_16 RUP proofs, Golomb (56,000) & nonuniform binary (22,000, max=375,461) spans (135.28s).
+[3] Verified 18 inner + 38 exact-B binary MCF Farkas bands, 201 Golomb thresholds, and 570 binary rows (15.31s).
+[4] Verified outer KD-tree DP tiers (102566 boxes, main S=39->loss>=99) (43.62s).
+[5] Side 21,947,741: blocks=562 ({'39': 562, '32': 0, '28': 0, '26': 0, '20': 0}), exact margin = 67,076,013,380,690,640,788,136,578,854,518,589,429,308,720
+[5] Side 21,947,740: blocks=562 ({'39': 562, '32': 0, '28': 0, '26': 0, '20': 0}), exact margin = -916,940,407,726,135,389,747,853,775,262,441,260,974,083,408
+[6] Verified zero-rainbow proper 4-color square witnesses S_6..S_10 (rho_6^(4)=...=rho_10^(4)=0).
+VERIFIED: R_4(L) <= 21,947,741 (total time 196.94s).
