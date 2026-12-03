@@ -20,6 +20,8 @@ Research-checkpoint improvements must be read with their explicit dependencies.
 Each statement retains the hypotheses in its linked theorem. Consult the
 proof before applying a result to a different source or domain.
 
+- Every four-color square of side 21,944,828 contains a monochromatic directed L. [Joint boundary occupancy proof and exact verifiers](research/dec04_joint/HANDOFF.md)
+
 - Exact counts: $`T=\sum_{d>0}\binom{r_d}{2}`$ and $`E=2n^2-n+4T`$. A bound $`T\le CM`$ implies $`M\le(2C+1)L`$.
 - Two disjoint Golomb classes satisfy $`T\le\min(2M,M+5\rho)`$, with explicit imbalance and fiber-moment refinements. A bound on individual fibers is not a bound on the entire source.
 - A properly two-colored strict source contains no complete injective five-dimensional cube. A complete 120-cell coloring of a separated four-dimensional cube attains dimension four.

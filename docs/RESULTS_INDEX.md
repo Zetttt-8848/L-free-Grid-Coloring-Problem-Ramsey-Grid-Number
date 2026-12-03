@@ -1,5 +1,9 @@
 # Current proposition and proof index
 
+## Later verified research
+
+The [joint boundary occupancy theorem](../research/dec04_joint/HANDOFF.md) proves an unconditional four-color upper bound of 21,944,828.
+
 This index points to the current mathematical manuscript. Open assertions are unresolved hypotheses and External theorem are literature inputs. Historical Lean coverage records are not a substitute for item-by-item correspondence of the current draft.
 
 | Type | Title | Tags and text position |

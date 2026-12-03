@@ -1,5 +1,7 @@
 # Open issues and failed routes
 
+The exact four-color number remains open. The [joint boundary occupancy proof](../research/dec04_joint/HANDOFF.md) gives 21,944,828 as an unconditional upper bound. The analogous pooling of twenty-four Golomb classes at the inner lag is a next question.
+
 Prioritization see [Short-term vs. Long-term Roadmap](ROADMAP.md): Advance and solve R3 first, and then systematically study R4. These source realms are candidate routes, not destinations that must all be proven.
 
 The general source world is currently unresolved. The following assertions are taken verbatim from the current text and are all open hypotheses. Do not rely on qualified inferences as proof of these assumptions.
