@@ -1,0 +1,2 @@
+2187 draws; 120 pairs; all 9 ordered labels occur 243 times per pair
+All ten directed triples of steps 1 and 3 bichromatic on every draw
