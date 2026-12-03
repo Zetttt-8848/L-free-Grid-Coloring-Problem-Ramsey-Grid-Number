@@ -1,0 +1,14 @@
+{
+  "test_count": 1126823,
+  "positive_row_prices": 1845,
+  "paid_primal_entries": 2157,
+  "extra_lower": 674791502077,
+  "extra_upper": 8143934187,
+  "optimal_saving_over_64": 333323783945,
+  "ten_cell_copies": 418,
+  "ten_cell_saving": 23780119161,
+  "denominator": 128,
+  "lower": 139784629549793,
+  "upper": 145999787736814,
+  "margin": -6215158187021
+}
