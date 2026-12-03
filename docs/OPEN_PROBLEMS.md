@@ -1,6 +1,6 @@
 # Open issues and failed routes
 
-The exact four-color number remains open. The [joint boundary occupancy proof](../research/dec04_joint/HANDOFF.md) gives 21,944,828 as an unconditional upper bound. The analogous pooling of twenty-four Golomb classes at the inner lag is a next question.
+The exact four-color number remains open. The [cross-lag proof](../research/dec04_cross_lag/HANDOFF.md) gives 21,940,916 as an unconditional upper bound. The analogous pooling of twenty-four Golomb classes at the inner lag is a next question.
 
 Prioritization see [Short-term vs. Long-term Roadmap](ROADMAP.md): Advance and solve R3 first, and then systematically study R4. These source realms are candidate routes, not destinations that must all be proven.
 

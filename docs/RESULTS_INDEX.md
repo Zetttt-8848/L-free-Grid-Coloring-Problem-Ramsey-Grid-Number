@@ -2,7 +2,7 @@
 
 ## Later verified research
 
-The [joint boundary occupancy theorem](../research/dec04_joint/HANDOFF.md) proves an unconditional four-color upper bound of 21,944,828.
+The [joint boundary occupancy theorem](../research/dec04_joint/HANDOFF.md) proves a four-color upper bound of 21,944,828. The [cross-lag theorem](../research/dec04_cross_lag/HANDOFF.md) improves it to 21,940,916.
 
 This index points to the current mathematical manuscript. Open assertions are unresolved hypotheses and External theorem are literature inputs. Historical Lean coverage records are not a substitute for item-by-item correspondence of the current draft.
 
