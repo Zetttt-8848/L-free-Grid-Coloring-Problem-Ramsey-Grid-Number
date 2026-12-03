@@ -2,7 +2,7 @@
 
 ## Later verified research
 
-The [joint boundary occupancy theorem](../research/dec04_joint/HANDOFF.md) proves a four-color upper bound of 21,944,828. The [cross-lag theorem](../research/dec04_cross_lag/HANDOFF.md) improves it to 21,940,916.
+The [joint boundary occupancy theorem](../research/dec04_joint/HANDOFF.md) proves a four-color upper bound of 21,944,828. The [cross-lag theorem](../research/dec04_cross_lag/HANDOFF.md) improves it to 21,940,916. The [coverage-dual bound](../research/dec04_coverage_dual/HANDOFF.md) gives 21,939,448, and [pooling its coverage loss across lags](../research/dec04_pooled_dual/HANDOFF.md) gives 21,933,546.
 
 This index points to the current mathematical manuscript. Open assertions are unresolved hypotheses and External theorem are literature inputs. Historical Lean coverage records are not a substitute for item-by-item correspondence of the current draft.
 
