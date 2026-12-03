@@ -1,0 +1,6 @@
+Individual window witnesses: 4851 windows, 528 normalized models
+Common width-20 model 0: 46 marks, 1035 cells, 994 corners
+Common width-20 model 1: 46 marks, 1035 cells, 1126 corners
+Common width-20 model 2: 45 marks, 990 cells, 914 corners
+Width-21 refutation: 34 marks, 561 cells, 643 corners, 1159 checked additions
+Width-43 refutation: 16 marks, 120 cells, 206 corners, 417 checked additions
