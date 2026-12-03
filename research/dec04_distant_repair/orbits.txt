@@ -1,0 +1,2 @@
+distinct centers 36 minimum pair distance 171
+disjoint radius-32 balls, total ternary boards 808848218265642250268073262487014232055337433502998086288620
