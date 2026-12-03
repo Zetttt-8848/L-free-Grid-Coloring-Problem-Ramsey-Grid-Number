@@ -1,0 +1,6 @@
+Width 20 row positions [0, 1, 2, 3, 4, 16, 17, 18, 19] physical triples 380
+No extension of this nine-row witness. Single-site exclusions: 6 first (10, 0)
+Width 21 row positions [0, 1, 2, 5, 13, 14, 17, 18, 19] physical triples 424
+No extension of this nine-row witness. Single-site exclusions: 18 first (3, 0)
+Five-row normalized difference graphs checked 2333
+Published full side-20 square (distinct row and column orbits, maximum multiplicity) (20, 1) (20, 1)
