@@ -1,0 +1,12 @@
+{
+  "denominator": 128,
+  "lower": 139736783758748,
+  "separate_upper": 145555715692060,
+  "cap_cost": 133881383823032,
+  "clique_credit": 27116088826250,
+  "corner_maxima": 38790420695278,
+  "packed": 355,
+  "packing_gain": 24397246043,
+  "upper": 145531318446017,
+  "margin": -5794534687269
+}
