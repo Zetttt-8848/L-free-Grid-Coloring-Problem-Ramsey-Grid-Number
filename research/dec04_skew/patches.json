@@ -1,0 +1,18 @@
+{
+  "footprint_dominance": {
+    "('empty', 'dominated')": 296,
+    "('empty', 'exception')": 4,
+    "('empty', 'square_domination')": 7588,
+    "('profile', 'dominated')": 636,
+    "('profile', 'exception')": 244,
+    "('profile', 'square_domination')": 21408
+  },
+  "all_origin_grid": {
+    "all_placements": 231398,
+    "strictly_raised_floor": 0,
+    "m13_newly_profile_eligible_skew_placement": 0
+  },
+  "active_placements_scanned": 101594,
+  "placements_with_strictly_higher_cardinality_floor": {},
+  "transitions": []
+}
