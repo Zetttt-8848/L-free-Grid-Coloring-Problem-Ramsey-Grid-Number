@@ -1,0 +1,1 @@
+Literal replay: 542 disjoint copies; gain numerator 43268878769
