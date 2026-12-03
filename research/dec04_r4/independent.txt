@@ -1,0 +1,4 @@
+Seven endpoint variance estimates passed with the weaker zero-discrepancy scalar.
+All 570 rows passed by summing the contributions of individual Golomb thresholds.
+21947731 936525691682134438484918646616529826730468944
+21947730 -46893032033700989088655322591050555285020240
