@@ -10,7 +10,15 @@ The latest upper proof keeps track of the unique parent of a matched pair on the
     python -B research/dec04_layer_caps/verify.py
     python -B research/dec04_layer_caps/independent.py
 
-## Three-color restart
+## Three-color continuation from 784b8e5
+
+The live main ref was `784b8e536bc068073195416f17bca941e1bbe442` before this continuation. There were 51 branches and 19 open PRs. At this checkpoint the full-square side-137 lower and upper scores from PR 44 are 139,784,629,549,793/128 and 145,999,787,736,814/128. Their ratio V/J is 1.044462386. Distinct certificates change the score normalization, so the ratio measures progress across these rounds. A contradiction requires V/J below one. At fixed PR 43 prices, every translated or dilated triangle cardinality inequality through order 40 combined has exact maximum gain 333,323,783,945/64 over the separate-corner price. The [primal and dual witnesses](../dec04_all_triangle_floors/HANDOFF.md) attain that maximum.
+
+The [exact 9-square catalog](../dec04_nine_square/HANDOFF.md) identifies ten possible equality supports with two rainbows. The [enclosing-square certificate](../dec04_square_clearance/HANDOFF.md) forces a third at a specified placement in a 16-square, and gives a proper 15-square with exactly two in its center. For a separate route, [the diagonal with mixed-cell constraints](../dec04_r3_mixed_cells/README.md) shows what complete single-class sources miss. The new [row orbit bound](../dec04_translation_words/HANDOFF.md) requires three distinct row patterns and three distinct column patterns in any proper 21-square, even allowing palette permutations.
+
+For pricing, use the PR 44 replay commands and keep the original December 2 inputs. For the square-local route run `python -B enumerate_cores.py` and `python -B verify.py` in dec04_square_clearance. The signed scores below document the earlier round.
+
+## Earlier three-color restart
 
 The signed side-137 margin progressed from -4,631,663,495,299/16 in the December 2 consumer to -1,672,270,067,623/16. The latter uses independent prices on 60,367 physical placement pairs, reprices 8,099 line constraints, and enforces actual proper color outcomes on 583 ten-cell triangles whose Ls are disjoint. An explicit dual cover of the physical Ls proves that *even the optimal fractional packing of these same savings at these prices* leaves a deficit of at least 1,668,663,790,711/16. To improve this part, a candidate has to change the prices, add constraints, or use shared outcomes across overlapping triangles. The result does not decide colorability of side 137. For the exact input pin, all commands, and the 1,625-entry cover see the [packing and cover certificate](../dec04_repriced_t5/HANDOFF.md).
 
