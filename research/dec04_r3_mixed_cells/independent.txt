@@ -1,0 +1,6 @@
+Color 0: 20 marks, 190 cells, 378 corners
+Color 1: 20 marks, 190 cells, 326 corners
+Color 2: 21 marks, 210 cells, 371 corners
+prefix48.txt: 1176 cells, 5184 corners
+suffix48.txt: 1176 cells, 5177 corners
+49-letter obstruction: 3675 variables, 21849 clauses, 25322 RUP additions
