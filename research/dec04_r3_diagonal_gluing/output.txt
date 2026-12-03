@@ -1,0 +1,4 @@
+Maximal arithmetic windows and normalized witnesses: 4851 528
+Common models at width 20 (marks, cells, corners): [(46, 1035, 994), (46, 1035, 1126), (45, 990, 914)]
+Width 21 refutation (marks, cells, corners, RUP additions): 34 561 643 1159
+Single width-43 refutation (marks, cells, corners, RUP additions): 16 120 206 417
