@@ -1,6 +1,6 @@
 # Open issues and failed routes
 
-The exact four-color number remains open. The [pooled coverage proof](../research/dec04_pooled_dual/HANDOFF.md) gives 21,933,546 as an unconditional upper bound. The analogous pooling of twenty-four Golomb classes at the inner lag is a next question.
+The exact four-color number remains open. The [double-lag proof](../research/dec04_two_lags/HANDOFF.md) gives 21,927,573 as an unconditional upper bound by pooling twenty-four Golomb classes. Sharper partner-density bounds remain open.
 
 Prioritization see [Short-term vs. Long-term Roadmap](ROADMAP.md): Advance and solve R3 first, and then systematically study R4. These source realms are candidate routes, not destinations that must all be proven.
 
