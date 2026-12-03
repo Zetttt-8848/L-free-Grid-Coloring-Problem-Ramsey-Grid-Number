@@ -1,0 +1,13 @@
+{
+  "side": 137,
+  "denominator": 16,
+  "lower": 17807796255558,
+  "upper": 19936460086251,
+  "margin": -2128663830693,
+  "old_margin": -4631663495299,
+  "exact_improvement": 2502999664606,
+  "block_count": 3650,
+  "block_gain_over_48": 1970348332884,
+  "pair_barrier_over_48": 99533134866,
+  "positive_multipliers": 48101
+}
