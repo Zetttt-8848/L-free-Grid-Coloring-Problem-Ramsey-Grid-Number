@@ -1,0 +1,16 @@
+{
+  "side": 137,
+  "denominator": 16,
+  "patterns": 72,
+  "geometric_stars": 419220,
+  "signed_frustrated_stars": 246,
+  "signed_coupons": 234,
+  "signed_gain": 67008380,
+  "signed_gain_ceiling_times_three": 74858623803,
+  "channel_frustrated_stars": 1448,
+  "disjoint_channel_stars": 842,
+  "channel_gain": 24140208397,
+  "margin_after_disjoint_channel_stars": -2104523622296,
+  "maximum_possible_channel_gain_at_fixed_prices": 551088465358,
+  "remaining_deficit_at_least": 1577575365335
+}
