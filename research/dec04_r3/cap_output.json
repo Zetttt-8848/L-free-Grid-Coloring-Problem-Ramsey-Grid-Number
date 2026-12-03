@@ -1,0 +1,9 @@
+{
+  "side": 137,
+  "cap_cost": 1074011949347,
+  "cap_placements": 23,
+  "expected_original_equality_cost": 492127877921,
+  "original_deficit_lower_bound": 94476774693,
+  "ten_tier_deficit_numerator": 1041819783674,
+  "ten_tier_denominator": 16
+}
