@@ -1,0 +1,5 @@
+{"all": {"maximum": 61, "minimum": 2, "placements": 441}, "any_interior": {"maximum": 61, "minimum": 9, "placements": 437}, "both_interior": {"maximum": 61, "minimum": 16, "placements": 361}, "disjoint_obstructions": 20239}
+search.json 12 unrestricted runs; literal minimum defects 3
+search2.json 40 unrestricted runs; literal minimum defects 3
+search3.json 64 unrestricted runs; literal minimum defects 2
+Best board: 2 defects; minimum distance from the 12 specified local71 images 257
