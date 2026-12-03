@@ -1,0 +1,10 @@
+{
+  "side": 15,
+  "maximumModulus": 50,
+  "coefficientTriples": 42925,
+  "shortPeriodCases": 3973,
+  "proofRecords": 945,
+  "branchNodes": 5951616,
+  "singletonRecords": 0,
+  "uncompressedSha256": "65298f23ec01447b138be0a83704466b45405ab898013d4edb71f25481fb5f43"
+}
