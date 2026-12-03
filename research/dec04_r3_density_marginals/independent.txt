@@ -1,0 +1,4 @@
+torus15.txt: 75 of 225 sites are occupied
+square27.txt: 245 of 729 sites are occupied
+231577 labeled linear systems, 32 isomorphism classes, 10 negative classes excluded
+8 geometric atom inequalities sum to 53/158 - m1
