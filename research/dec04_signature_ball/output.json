@@ -1,0 +1,23 @@
+{
+  "seed_sha256": "4bfc729a4d2a06a601a2b3f0f8b17153a4564f821219eab2b49aec7d99462557",
+  "coordinates": 437,
+  "single_move_gauge_fixed_cell_distances": [
+    1,
+    436
+  ],
+  "tested_slope_fibers_by_exact_radius": [
+    3,
+    2622,
+    1143192
+  ],
+  "proper_slope_fibers_by_exact_radius": [
+    0,
+    0,
+    0
+  ],
+  "minimum_defects_by_exact_radius": [
+    1,
+    1,
+    1
+  ]
+}
